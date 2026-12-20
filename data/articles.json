@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:05:48.259Z",
+ "updated": "2026-12-20T00:40:28.561Z",
  "feedStatus": [
   {
    "name": "Gazzetta dello Sport",
@@ -12,14 +12,14 @@
    "name": "Corriere dello Sport",
    "tag": "altro",
    "ok": true,
-   "newItems": 13,
+   "newItems": 7,
    "filteredOut": 0
   },
   {
    "name": "Tuttosport",
    "tag": "altro",
    "ok": true,
-   "newItems": 8,
+   "newItems": 5,
    "filteredOut": 0
   },
   {
@@ -38,74 +38,170 @@
    "name": "ANSA Calcio",
    "tag": "altro",
    "ok": true,
-   "newItems": 16,
+   "newItems": 5,
    "filteredOut": 0
   },
   {
    "name": "Google News (Serie A 全体)",
-   "tag": "altro",
-   "ok": true,
-   "newItems": 16,
-   "filteredOut": 50
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Milan)",
-   "tag": "milan",
-   "ok": true,
-   "newItems": 2,
-   "filteredOut": 51
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Inter)",
-   "tag": "inter",
-   "ok": true,
-   "newItems": 1,
-   "filteredOut": 12
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Juventus)",
-   "tag": "juventus",
-   "ok": true,
-   "newItems": 7,
-   "filteredOut": 29
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Roma)",
-   "tag": "roma",
-   "ok": true,
-   "newItems": 0,
-   "filteredOut": 26
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Lazio)",
-   "tag": "lazio",
-   "ok": true,
-   "newItems": 0,
-   "filteredOut": 31
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Atalanta)",
-   "tag": "atalanta",
-   "ok": true,
-   "newItems": 4,
-   "filteredOut": 27
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Fiorentina)",
-   "tag": "fiorentina",
-   "ok": true,
-   "newItems": 2,
-   "filteredOut": 27
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Napoli)",
-   "tag": "napoli",
-   "ok": true,
-   "newItems": 0,
-   "filteredOut": 23
+   "ok": false,
+   "error": "Status code 503"
   }
  ],
  "articles": [
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-19-dicembre-2305438",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-19-dicembre-2305438"
+    }
+   ],
+   "titleKey": "calciomercatonostopindiscrezionitrattativeeretroscenadel19dicembre",
+   "club": "napoli",
+   "clubLabel": "ナポリ",
+   "confidence": "medium",
+   "confidenceReason": "交渉中・電話連絡段階",
+   "headline": "アッレグリ会長と再接触、アタランタ戦を前に",
+   "summary": "ナポリのマッシミリアーノ・アッレグリ監督とアウレリオ・デ・ラウレンティス会長が電話で連絡を取り合っている。アタランタ戦前日およびコッパ・イタリア（フィオレンティーナ）敗退後のやり取りで、両者は同じホテルに宿泊するなど再統一の動きが見られている。オンザピッチではナポリは苦しい状況にあり、リーグ4位との差は13ポイント。アッレグリと技術部門にとってアタランタへのアウェイ戦が試金石となる。シニアアドバイザー職としてのクラウディオ・ラニエーリ提案もテーブルに上がっている。",
+   "publishedAt": "2026-12-20T00:00:01.000Z",
+   "addedAt": "2026-12-20T00:39:42.279Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/rrahmani-squarcia-vigilia-atalanta-napoli-difensore-besiktas-italiano-2305551",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/rrahmani-squarcia-vigilia-atalanta-napoli-difensore-besiktas-italiano-2305551"
+    }
+   ],
+   "titleKey": "ilcasorrahmanisquarcialavigiliadiatalantanapolisuldifensoreilbesiktasdiitaliano",
+   "club": "napoli",
+   "clubLabel": "ナポリ",
+   "confidence": "high",
+   "confidenceReason": "監督が選外決定、移籍交渉進行中",
+   "headline": "ラーマニ、ベシクタシュへ移籍検討。アタランタ戦招集外",
+   "summary": "ナポリのDFアミル・ラーマニがアタランタ戦の招集外となった。アッレグリ監督の明示的な決定で、ラーマニが気が散っていることが原因とされている。背景にあるのはトルコのベシクタシュからのアプローチで、イタリアーノ監督率いるベシクタシュはナポリクラブとラーマニのエージェントの両方と接触を進めており、クローズ成立を目指している。これはナポリの3番目の市場課題で、デ・ブライネ（PSV）とルッカ（レアル・ソシエダら複数クラブ）の移籍動向と併行して進んでいる。",
+   "publishedAt": "2026-12-19T23:45:04.000Z",
+   "addedAt": "2026-12-20T00:39:42.279Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/roma-calciatore-2305519",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/roma-calciatore-2305519"
+    }
+   ],
+   "titleKey": "romasvilarilrigorecambiasopotevaspaccarmilafaccialarbitromihadettochecèconfusione",
+   "club": "roma",
+   "clubLabel": "ローマ",
+   "confidence": "official",
+   "confidenceReason": "試合後の公式会見内容",
+   "headline": "ズビラル、ユベ戦のPK判定に言及。審判の判断基準に疑問",
+   "summary": "ローマ対ユベントス戦後、ローマのGKズビラルが公式会見で試合内容を語った。試合で与えられたPKについて、ズビラルは「カンビアーソが顔を割くほどのコンタクトがあった」と主張しながらも、審判が「混乱がある」と説明したことを明かした。ズビラルは、ポルテーロとストライカーの接触について、到着が遅れればルール上はPKだが、ロヴェッラとのプレーでは異なる判断基準が適用されたと指摘。イタリアサッカーでの審判基準の一貫性に疑問を呈した。",
+   "publishedAt": "2026-12-19T23:32:03.000Z",
+   "addedAt": "2026-12-20T00:40:02.152Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/carmine-gautieri-roma-sconfitta-pesa-lecce-liverani-scelta-intelligente-napoli-giochi-tanto-2305556",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/carmine-gautieri-roma-sconfitta-pesa-lecce-liverani-scelta-intelligente-napoli-giochi-tanto-2305556"
+    }
+   ],
+   "titleKey": "carminegautieriromasconfittachepesalecceliveranisceltaintelligentenapolioggitigiochitanto",
+   "club": "altro",
+   "clubLabel": "セリエA",
+   "confidence": "medium",
+   "confidenceReason": "専門家の論評・分析段階",
+   "headline": "ガウティエリ、ローマ敗戦は「環境に悪影響」。ナポリ対アタランタの重要性指摘",
+   "summary": "解説者カルミネ・ガウティエリがTuttoMercatoWebで、ユベントス対ローマ戦を分析。ユベ勝利を「コンパクトでよく組織された」と評価する一方、ローマについて「フィジカル面で困難」と指摘した。ガウティエリは、ローマのダービー敗北に続く今回の敗戦が「環境を落ち込ませるリスク」があると懸念。また、レッチェ監督交代についてはディ・フランチェスコ退任を容認しながらも、後任リーベラーニについて「信頼性がある」と評価。最後に、アッレグリが窮地にあるナポリ対アタランタ戦は「今日のナポリにとって重要な試合」と指摘した。",
+   "publishedAt": "2026-12-19T23:22:18.000Z",
+   "addedAt": "2026-12-20T00:40:02.152Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/trevisani-attacca-allegri-esonero-de-laurentiis-peggior-scelta-ultimi-20-anni-2305496",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/trevisani-attacca-allegri-esonero-de-laurentiis-peggior-scelta-ultimi-20-anni-2305496"
+    }
+   ],
+   "titleKey": "trevisaniattaccaallegridaesoneromadelaurentiishafattolapeggiorsceltadegliultimi20anni",
+   "club": "napoli",
+   "clubLabel": "ナポリ",
+   "confidence": "medium",
+   "confidenceReason": "記者の論評・批評段階",
+   "headline": "トレヴィサーニ、ナポリのアッレグリ選任は「過去20年間で最悪の決断」",
+   "summary": "記者リカルド・トレヴィサーニがポッドキャスト『Controcalcio』でナポリの危機を論評。トレヴィサーニはアッレグリについて、成績・プレースタイル・グループ管理・コミュニケーションすべての面で解任に値すると指摘した。しかし責任は主にナポリ経営陣にあると主張し、デ・ラウレンティス会長と補強部門責任者マンナが夏に下したアッレグリ選任は「過去20年間で最悪の決断」と厳しく批判。後任候補にはモンテッラを推奨し、イタリアーノらよりも有力と見なした。",
+   "publishedAt": "2026-12-19T23:21:01.000Z",
+   "addedAt": "2026-12-20T00:40:02.152Z"
+  },
+  {
+   "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153419784/spalletti_legge_roma-juve_con_kolo_e_nico_puoi_tirare_le_pallate_nick_mette_a_posto_tante_cose/",
+   "source": "Tuttosport",
+   "sources": [
+    {
+     "name": "Tuttosport",
+     "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153419784/spalletti_legge_roma-juve_con_kolo_e_nico_puoi_tirare_le_pallate_nick_mette_a_posto_tante_cose/"
+    }
+   ],
+   "titleKey": "spallettileggeromajuveconkoloenicopuoitirarelepallatenickmetteapostotantecose",
+   "club": "juventus",
+   "clubLabel": "ユベントス",
+   "confidence": "official",
+   "confidenceReason": "監督の試合後コメント",
+   "headline": "スパッレッティ、ローマ戦勝利後に語る。攻撃陣の役割と課題を指摘",
+   "summary": "ユベントスのルチャーノ・スパッレッティ監督は、ローマとのアウェイ戦3-0勝利後にスカイスポーツのインタビューに応じた。監督は「潜在能力はあるが、時折それを発揮できない」と述べ、高いレベルを維持することの難しさを強調。コロ・ムアニとニコラス・ゴンサレスについて攻撃的な判断を評価し、セリクが「実行的に重要な選手」と位置付けた。モンツァでの敗戦後の反応が出た試合となった。",
+   "publishedAt": "2026-12-19T22:49:32.000Z",
+   "addedAt": "2026-12-20T00:40:18.298Z"
+  },
   {
    "url": "https://www.tuttomercatoweb.com/serie-a/gila-ultimo-infortunati-casa-milan-gabbia-saelemaekers-2305499",
    "source": "TUTTOmercatoWEB",
@@ -582,12 +678,16 @@
     {
      "name": "TUTTOmercatoWEB",
      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/juventus-spalletti-ritrova-kolo-muani-rischia-perdere-yildiz-scherza-renne-2305171"
+    },
+    {
+     "name": "Corriere dello Sport",
+     "url": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153420072/spalletti_spiega_ecco_come_abbiamo_reagito_dopo_il_monza_e_sulla_roma_/"
     }
    ],
    "titleKey": "juventusspallettiritrovakolomuanimarischiadiperdereyildizescherzasullerenne",
    "club": "juventus",
    "clubLabel": "ユベ",
-   "confidence": "medium",
+   "confidence": "high",
    "confidenceReason": "試合前の負傷情報報道",
    "headline": "ユベ、コロ・ムアニ復帰もユルドゥズの出場危機。ローマ戦へ",
    "summary": "ユベのスパレッティ監督は、コロ・ムアニが2試合の出場停止を終えて復帰できることを明かした。一方、エース候補のユルドゥズは負傷の可能性があり、ローマとのダービーへの出場が危ぶまれている。同監督はモンツァでの敗戦について「痛い敗北」と振り返りつつ、ローマ戦について「ユベンティーニュスとしての責任がある」とコメント。モンツァ戦での不調から立て直すことが重要な課題となっている。",
@@ -601,12 +701,16 @@
     {
      "name": "Sky Sport",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnJ2dlRrRzJKS0h6NGZ5RXpnMlowV3Z2dWttRFRNYTRlX3FnVlhFMGZFT3o4SmE0Z01zb29KRWRPYWsxNEZ6OGlZSkdvNU00NVpwQU9TNFJBblhhNko3ZVlESG1PMFNsQlRCbF9Xd1dxZXNYQnduZkZ2WFB3dE01dUVobFJ4bFpZcWpN?oc=5"
+    },
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/francesco-passo-lascia-lecce-sostituirlo-favorito-liverani-2305549"
     }
    ],
    "titleKey": "illecceriflettesulfuturodelsuoallenatoreeusebiodifrancescolenews",
    "club": "altro",
    "clubLabel": "セリエA",
-   "confidence": "medium",
+   "confidence": "high",
    "confidenceReason": "監督進退についての報道",
    "headline": "レッチェ、ディ・フランチェスコ監督の進退を検討",
    "summary": "レッチェはユーセビオ・ディ・フランチェスコ監督の今後について検討中とのこと。クラブの公式な方針や決定は明らかになっていないが、直近の成績などを背景に進退についての議論が生じている段階である。詳細な判断基準や決定時期については未発表。",
@@ -6287,202 +6391,9 @@
    "summary": "ユベントスはコモとのアウェイ戦で3-0と大敗を喫した。試合は5分、フォワードのコーロ・ムアニが相手DFヴァレと接触した際にスラップアクションで一発退場となり、数的不利を強いられた。その後、ニコ・パスとドゥヴィカスのゴールでコモが次々と先制。ユベントスは数的優位を持ちながらも有効な攻撃を組み立てられず、スパレッティ監督は試合後「あるまじき行為」とコーロ・ムアニの判断を批判した。ユベントスは13試合で未だ連勝を達成できていない状況が続いている。",
    "publishedAt": "2026-11-29T23:52:00.000Z",
    "addedAt": "2026-11-29T23:53:44.021Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/soule-malen-castro-poker-roma-monza-rispondere-lazio-intee-2298945",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/soule-malen-castro-poker-roma-monza-rispondere-lazio-intee-2298945"
-    },
-    {
-     "name": "Corriere dello Sport",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTE5iRFdxaW5GRUxZQ3BiNTNRbGhpaGxBV2k5STJ6S2VHbkg0YnpDczJuSVNaZ2tTZTBKUEtOMHlJUkhiZXF5cHRZTUZoQUVZMFRfYnFET0ozWjBNc2VfSHpMcS0yNGtWTXh5VnhLYTFqYlRZSnNDNE9NNWpNRERYOERBYTAyNEh3Y1FsdTJCSDViNFNFMzd0WldDelBvdHEzRklYUUxlTTV4cGxTM05DX2pWaWt2QVBtMk5sQVNtV3FrYUtxSldpWHVUaWpobE1FX3V1S3BVZWNRMVdnZTlRdHBkT1FLMUNKVW1PUExacDllWWlQSG1wUXJGdnfSAf8BQVVfeXFMT1lkbzE1aGk4RHVzSTBxcXlORU54a1VHbk1nMUI2bmJaeFdDLTBUV3ZyTXo1dkVrOGI5c3lLbExOY21kVmtKdk9rczZtTGtTa1FtczdBY3lQaFowejBQX2o4SU9kY1J1THVxTnRyUV95b3hjTDZWVWR1M0syYTFLVDctS2hBVG41MldnclI5b081WHZzOEliS3pTYkJoZkdTODNqRFBmQ3BERUZDd1liMDQ4cXhIRE4zV1hPanVxcHFIb2xhNjVnSVFsYi0teWNxVmlxWVotMjBvVkRuZWR2RDFHcWwyRjl5SFJPSksyTE9OOWFzSWRGX0xZX21WelpB?oc=5"
-    },
-    {
-     "name": "Sky Sport",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnVHVDJ2dGdFQUJxdHFGbDNRbGtTZGVELTk2YS11STlVYmFVdkpaaWFDa2w1ZlIxR2FmWTZocXlnU0JMdGhrU0ZJdG9HSDA5bjl2bDVvbm9ZdHpXM3RZUkRSeW8xT1c5NUZmMzhYMkY5RVhrcXNBd3J2bk96QzZXa2VVdk5rbkczdG1XRDRTNmp0YUNWUzNSYVVB?oc=5"
-    }
-   ],
-   "titleKey": "doppiosoulemalenecastropokerdellaromaalmonzaperrisponderealazioeinter",
-   "club": "roma",
-   "clubLabel": "ローマ",
-   "confidence": "official",
-   "confidenceReason": "試合結果が確定した報道",
-   "headline": "ローマ、モンツァ戦で4-0完勝。ラッツィオ、インテルに追従",
-   "summary": "ローマはホームでモンツァを4-0の大勝で下し、前週のラッツィオ、インテルの勝利に続き、順位表で上位に返り咲いた。マーレン、ソウレ（2得点）、カストロが得点を記録。マーレンは試合中に足首への打撲により前半終了時に交代を余儀なくされた。ガスペリーニ監督は試合後、金曜のパリ・サンジェルマン戦での引き分けから気持ちを切り替え、リーグの競争に戻ることができたと語った。ローマはラッツィオに2ポイント差、インテルに1ポイント差の2位に浮上した。",
-   "publishedAt": "2026-11-29T23:49:00.000Z",
-   "addedAt": "2026-11-29T23:53:44.021Z"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzBNaENiMTBfbGVZQ19vUk9BcmF2dV9SZ3JyYm5UNUhDcnVyTWFtYThsNVNfbGthZ1lFekRyclB1a0Y0OXVGOV8wSUM5anRKTThZemZLZ0hpS0N2ZzAtTkdqSEdReEZmdEZVZUkzQzJBc0xRYm5pNmxZZUF1TFRLbTY5Q3ZwbUg4Y0Z0OFZZMA?oc=5",
-   "source": "Sky Sport",
-   "sources": [
-    {
-     "name": "Sky Sport",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzBNaENiMTBfbGVZQ19vUk9BcmF2dV9SZ3JyYm5UNUhDcnVyTWFtYThsNVNfbGthZ1lFekRyclB1a0Y0OXVGOV8wSUM5anRKTThZemZLZ0hpS0N2ZzAtTkdqSEdReEZmdEZVZUkzQzJBc0xRYm5pNmxZZUF1TFRLbTY5Q3ZwbUg4Y0Z0OFZZMA?oc=5"
-    },
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/como-ricci-festeggia-vittoria-juve-bravi-rendere-gara-tranquilla-2298988"
-    }
-   ],
-   "titleKey": "comojuventusfabregascontinuiamoacrescerecongrandeumiltà",
-   "club": "altro",
-   "clubLabel": "コモ",
-   "confidence": "official",
-   "confidenceReason": "監督の公式コメント",
-   "headline": "ファブレガス監督、ユベ戦勝利後に謙虚姿勢。ニコ・パスの適応力を称賛",
-   "summary": "コモのファブレガス監督は、ユベントス戦での3-0の勝利後にコメントした。ニコ・パスについて、タレントある選手が逆境にどう成長するかが重要であり、同選手は週3試合という状況下でも適応できる人格を持っていると評価。クラブの優先事項は事前の対戦準備よりもチームのアイデンティティだと語った。また自身の謙虚さを強調し、フェラルプサロやスドティロールでの経験から現在地を忘れないよう心がけていると述べた。",
-   "publishedAt": "2026-11-29T23:24:13.000Z",
-   "addedAt": "2026-11-29T23:53:55.902Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-douvikas-lavora-soldato-urlo-addosso-2298974",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-douvikas-lavora-soldato-urlo-addosso-2298974"
-    }
-   ],
-   "titleKey": "comofabregassudouvikaslavoracomeunsoldatoanchesegliurloaddosso",
-   "club": "altro",
-   "clubLabel": "コモ",
-   "confidence": "official",
-   "confidenceReason": "監督の公式コメント",
-   "headline": "ファブレガス監督、ドゥヴィカスの献身性を称賛。ハーランドとの共通点指摘",
-   "summary": "コモのファブレガス監督は、ユベントス戦での3-0勝利後、FWドゥヴィカスの高い評価を語った。選手が試合中にボールをあまり触れない場合でも、訪れた1、2つの機会で得点する能力を強調。ハーランドのようにボールへの関与がなくても試合を読める選手だと指摘した。また、ドゥヴィカスは数多くのビデオを繰り返し見て研究し、監督が指導する際にも素直に受け入れ、兵士のように献身的に働くと述べた。その冷静な人格と得点後も派手な喜びを見せない職人気質を高く評価した。",
-   "publishedAt": "2026-11-29T23:08:00.000Z",
-   "addedAt": "2026-11-29T23:53:55.902Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/sassuolo-aversa-bakola-vedere-valore-serve-ritrovare-autostima-2298834",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/sassuolo-aversa-bakola-vedere-valore-serve-ritrovare-autostima-2298834"
-    }
-   ],
-   "titleKey": "sassuolodaversabakolahafattovedereilsuovaloreserveritrovarelautostima",
-   "club": "altro",
-   "clubLabel": "セリエA",
-   "confidence": "medium",
-   "confidenceReason": "監督コメント、市場観測段階",
-   "headline": "サッスオーロ・ダヴェルサ監督、バコラ復帰を評価。1月市場への判断は保留",
-   "summary": "サッスオーロのロベルト・ダヴェルサ監督は、ジェノア戦の試合後にインタビューで1月市場についてのコメントを控えた。バコラが復帰して出場し、価値を示したことを評価。同監督は、ベラルディやドイグ、トルステッドなどの負傷選手が揃わない中での戦いを強調し、金曜のコッパ・イタリア試合に向けて出場機会の少ない選手に時間を与える予定。同時に、チームは現在防御で課題を抱えており、自信の回復が必要だと述べた。",
-   "publishedAt": "2026-11-29T22:59:08.000Z",
-   "addedAt": "2026-11-29T23:54:07.232Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/rigore-negato-sassuolo-napoli-marelli-braccio-largo-guida-dimentica-annuncio-2298803",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/rigore-negato-sassuolo-napoli-marelli-braccio-largo-guida-dimentica-annuncio-2298803"
-    },
-    {
-     "name": "ANSA Calcio",
-     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/29/serie-a-sassuolo-napoli-in-campo-diretta_fe1a706c-c6f5-4cc6-96df-95c331eeca3c.html"
-    },
-    {
-     "name": "Corriere dello Sport",
-     "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/30-152945808/napoli_non_solo_guida_il_problema_del_tempo_perso/"
-    }
-   ],
-   "titleKey": "rigorenegatoinsassuolonapolimarellibracciolargoguidadimenticaanchelannuncio",
-   "club": "napoli",
-   "clubLabel": "ナポリ",
-   "confidence": "high",
-   "confidenceReason": "主要記事で審判判定を検証",
-   "headline": "ナポリ対サッスオーロ、主審の判定に議論。ハンドペナルティ見落とし？",
-   "summary": "サッスオーロ戦終盤でナポリが受けなかったペナルティキックについて、元主審ルカ・マレッリがDAZN解説で言及した。カレタ・カルのハンドについて、現主審グイダは腕が体に付いていたと判断したが、マレッリは「腕は最初から広く上げられており、肩に触れた後、ボールが手に当たった」と指摘。さらにグイダが映像検査後に判定理由を観客に告知しなかった手続き上の問題も指摘された。議論の焦点となったハンドボール判定の是非が問われている。",
-   "publishedAt": "2026-11-29T16:37:00.000Z",
-   "addedAt": "2026-11-29T16:51:39.096Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/roma-amico-spero-hermoso-rinnovi-presto-mercato-gennaio-lavorando-2298810",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/roma-amico-spero-hermoso-rinnovi-presto-mercato-gennaio-lavorando-2298810"
-    }
-   ],
-   "titleKey": "romadamicosperochehermosorinnoviprestomercatodigennaiostiamolavorando",
-   "club": "roma",
-   "clubLabel": "ローマ",
-   "confidence": "high",
-   "confidenceReason": "DSが公式コメント、交渉継続中",
-   "headline": "ローマDS、エルモソの契約延長を希望。1月補強は交渉中",
-   "summary": "ローマDS、トニ・ダミーコがモンツァ戦前にスカイスポーツのインタビューで発表。エルモソとの契約延長交渉について「マリオは重要な選手であり、ローマも彼にとって重要だと考える。この更新を成立させたい」と述べた。また1月市場の補強方針について、右サイドの攻撃的選手と低めのサイドバックの補強を検討していることを明かし、「1月市場は非常に複雑だが、スコアドとして最大限の努力をする」とコメント。フリードキン会長ファミリーがスタジアムに戻ったことも重要なシグナルだと語った。",
-   "publishedAt": "2026-11-29T16:36:00.000Z",
-   "addedAt": "2026-11-29T16:51:39.096Z"
   }
  ],
  "seenUrls": [
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aQ3ZIZXFEOUVzVTZ3WGZnQnhzZ1RkR0JMMThBZ0ZtckxfcE8xTlYwYVhBVHNKeEk2U0k3SDhVUW43V0l5Q3RwZlJzcWF6REx4bC15ZnNQbTRzOElEQ0dEVC1hU1lrMzY2UWRxbGt3YkxxcTI4SXc?oc=5",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE82cXlJZGRYbG5KajAwMU93dGotR0p5c3ZPZC1nTTNJdkFSUmJxelBFRWpHQ2VuWG5jU2t2ZGt6V1VxbjR5ZFRuZnJjeWRNYTEzV3QtZFJQVHBRV3BMTjRPODFJcV9wMkdSY01z?oc=5",
-  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNUdLWXZma3V4QTl6aU9kM0JDUUdMQURaZElZSXNmUDlNMVFoMVJka3FyMW5KdUxrX2tIeVBYekQ3QTk5b2Y1Zi03QmZ4ZlJ1TEdCcF9Xd1ZUajVYQll1TXJXYVRIXzF2UWQ3T0hlcFdTaVdhT1BLTWhOeDZPVVpwdG5jeXFuZzBQNnM2Z2p5X19zbm1MZ1NFMTEtTEtKUGVITUdhcjhUZWxIWjV3QWFjelRKNHFlWG1pYjhzRGVLSlRKV054cDBFdnM2aVMtTUZnZzBGSFFiUHFPdnlxZ0RHUmlVNWY3X3fSAeoBQVVfeXFMUFJMdzR2QTVTRGx4ZzVqbFV5U0JlVTBEb2RnVEc4SXdsOGd6cjdZQlY4UWxrX0thSkpMcUw2Z2VvME5EZUhheXdNdzZxYjhzNjZhMkZROXlGOFNna3p4LU9WUFpWc2JJSjJpS0VjaC1QN2l5SEE2QnVNNWpDZmRRUDhYYTZwZ3RXUTN1Vy1iTnYwUmRWYjJ4OFFNYVJtLVJXSjBpay1MRl9HSE15aDB4d1BLWDl3TEV6OW5MZThVUFFGVHNPeWd4NFM1SFhXNVdkdUJ4TFllbUZMcy1PbzMyeU1hRkthc1VYUlJ3?oc=5",
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFZfbXE5SVdUbk5WamVIcnRWRnh4TFJMcEtkczA5RWc1SW5TNUVKUWloVXltcEpvRGxhTVM2V1VnazdQSU44TldieXlDdDZaeV8zQXVPbHl2a0ZpN0RmNVp6V3h6SklzcjNQN3NiYnk5R1p2YnFhUmRPdS02ZGxXc29qeFpGQl9TY0NFZURvbGFjeFFVVlpCcWxCaXk4QlJFek43ZGdYUXZycHUtVmNsVXJBMVhyTEtyOVdlcTZuaFplbVJsbG1OQjBYM29odDhWZXdKWDJUWdIBeEFVX3lxTFBNanJaRUVQWG96NkpGV3o5UEdXNS1XQVdVVllEWHB1d1ZWNUFkRy0tSUtZOFlnNnJ0T3dHOE9rMmpOLTBDa05aeTk5N1NJOGZQRGNCTXZBWmtpT0lHX0lyU1FkMXJQWG5jUXVtV2xTU3ItMktHWjRHRg?oc=5",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQmM0ZDAwRWtpY0RiaEZYbmlUdUpQMFotbzVaRGF6SWFKaktGdjdsN21XQk5uWTd3S1c0Ui1JTk9LdmpaRS1yckpEdWR4SEZnUlpobXd2dTMyMGIzRER3UEZ0TlAxTXFEaExvRzAtTTB3OUIyNjNmbVlTbENoeTBJY2dIX1Bsd1B6QTVWX281S09hZnFJU1ZQZTJINFZIZjFyVTlXNXB2Qno4MW5DdEtWVDJOSmVjRUVKZEEyMmpOUXg0S2830gHKAUFVX3lxTE5aV19QM2h3V2ViZl8xM2RyaXN6LXhZc2xFRFpsSENBZTZBSFZ1X3N1cy1YbVpmbGxMZUlQRDR2VEFGNDd0T3ZQZ25QUkFvalk1TXJ3WEFuV3JQMWFnZ1BVM1N1UUhxc3RjczlQeGdsdmZCQ2d6RUJnODNyUV9TVDh1N25hSEVrMFVBZnFzU2c1TkRpazAyWWdfTXF0bC1Zdmh1bzYzakZ5Z3NpUTU1QjBnSTdTZHBndFo2c1NPSmNEdWkxRTJZWThlemc?oc=5",
-  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGdaSXVKcnA4UE5fN2dja05pTDdaWjU2RFUwVmNlb21mdFlUekVCUVNJYjk2TzhoSnN6bk0wLUpsZFVhaDNRZHkzaTJiMV9iTUtuM1VDTmFXTkVYd08xQ3FKck42d2hDQlBpOVpwVmtlTnVTYzFPQ09hbEtuSGVZQ2swbGJnYVhvUTBzdGk2bXcyMWpZc1hRYVMwOTI0TVRDQXZiYXEzMU5sSEdJZ1YxT2QwcXp3S2NzSkQyWlNGckI1T01UTEZUdDUya3V0MXg5emstWm9zM1JJbmhCWHBfVERRNTFWRm_SAewBQVVfeXFMTnllMFU2Ym9PdzJObGt1Q2xURkdMS2xCZmNlelhJamRNaVhOWjN0Sks4bmdWOVdlWHZISkctd0hwUG9ISVNjS0RwTnZxbnQ4R2pHTzN3Sk81RVRJNzlFdFl3anN2RlFmYUttUVRldDk2MFFhbXVRWWwtVGxGdlRYM0pZQ3RCdXJaTlVWUGhYazBXcTRIZVpWRUpGR25YVnJXYTFmUG9sT01EZWo3ZmRkZFZQUUlhTTYyZWhoWEFLRUdUWlZ3ZnZxdW51Snk0allsZVppNDRLd0hJM0wzUENlMnFMNnFvZDQ2S1o0Rnc?oc=5",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ETHk4MGFibDBGUXJ3bFkxQzhWWVhRbWdGd3M2SzJTMm1LUnZGR0syekR0YTNFU3lrTmQ0ellJNVdCcGlFdkxwY0RwdlJrNnRLRHFZVHdvVHpubDVEdkFzVTk5dk9LUzlQblNaTVpRd1NqSzlTaXkzcFdIdlVNdw?oc=5",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNTFXN2F6SVNLZ0lGbDhDXzJDcnVpcW81cHhCQ3V3R2k5SC01bWpyMnczTkdqTFpHeElZWk1Gc0pLRWtsYlRxbkpGaGhMOVRnVmxYZWFodms5NVFTLXg1eTdQZ0dPNXdGWGltNTNYTjgtQTEyVjJkNktqcTRXeEpPaUo2OTJKYWxZalZEZjh3cW1pQzlENTFUcklPVUlfdFVDdnJz?oc=5",
-  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN2NWd3pGQmswQmVUeUNyS1lxQzNXREpaSjY2Sm9VeXZWQ25TUHNxUmlVTnItelVCNFNWMUZobnNTVF9iNk5rbFRHMW1Oc0lCRFFSNGQ2OGlXSC1GUmx0WGRPM3doSVNLUDg4aVk4bWxnWFA1WHA1V1BVR2N5UDFCWjhTYjZZZGVpRzRTN1lVMnY5SXZSenJmWDN4VzEwaXg1d2NEUW9VNGNyb2ZRWGxnY1drdGNQTWI5TWxGdm9YRkR4X2R4MkFQdk1tdWFkamxCQ01VRDJMd0tkVTQzREtWOERfR0t0QUVzMi1yckdlX1dPQdIB9AFBVV95cUxPdXc1RG1VUzdtdVlJWkY3RnZFd3lVZ2ZqU1V4cF9TbmdRT3VxLVpJSHpidVdVVVhSanFkSVIwNWNGU3lhZFdjMk1fVHlvcmRLUGpPaXEwcEp0anRBR3N0VV9pMHNWWHE5VWVPYWRLcUZ0TkNpc3MzZ05rZlFNS2RiNVVMenpkbGN2UUk1Nkduc1phRFowV3dGdHozRUdFN0ttS2ZNLXQ0Z0FGbF9zeUJibmZ1M0RnRUhJZnZ0YTVLdzIyeXg1eHF3Vk5XMWd4aFgybmtyTTFZU2k5NEg1Tmt0NXBVazZtYXlGZ19hcTUtYVpfd3Fj?oc=5",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1psOHNjZURmc0N5QTVNSjJtWFhyWExIQUE2bVRZU2k4VHdCZDNHTU9sZFNCS3hpTDNieHVvelgtT3prdFhVXzg0dHZfNExzZTBMRWtVTThVVl8tcVRicjZ3NGtQczZGVUZ0Mkt1SjIyTkt2dkpOUmd6YmpBMC11RW5QNVp4c1N3ZUNDekN6RmNTY0tkVlNvNl9uRG04R1A4THVyUzdTVnJfT2phcXFpVTh2dHdIUS0wRm53OHN1d9IBxAFBVV95cUxOMUttUHFDY3gtTkk2VG93WGxfb2VCYUg1dmZKcVNfd3l6bTFfTXdwSk5jR05PZXhXRXB5a1hoeUEyRjY3c0s1QlMySnk5QmtSVDBxYkllMkk0NE5qZ3FFaHAwUUU4R0Q5amNpRlJrNTQ0VnlZTE10dFljektyWUJwYlQzLWNzLXdwVEE2WWIxVVBkV0E3dlF4bnU0SVBmbUN1MHhBSktoekdkSklwdjBGVHBackl0OWxTcmJQYzVpbWZNWGJZ?oc=5",
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhZG9ZNnBpN0FFWU5DVThiRWVweW5TdHJ0MWlBcGoxVVhHMExiS0gtMGc5UHlhbHdzcERzazgtRWIzWkZsWTR1bkhjOWpmd2V4Nk5CN3ZGeDd0OTZxdEJINGp6c1VsY2k2OGxpbA?oc=5",
-  "https://news.google.com/rss/articles/CBMiggJBVV95cUxObFlxMVFjYTkxcVJfb0RRQUo5QmczbGRDSmZ4ay05WTljSFZ4bHU3WlBURW85M19Eb3gza2ZVSk9NZF92OC1zVmJmS0FIaE1YQWxWdlIyUUVvZ3F1NnBwTDhGVXpsRDA0Skw4dDFPdGpKMkFUaUN5U2xmb1RNanFRcEF4RVU4bDNtTVRra2RORVhMT0l4Mkd4eTVqMEt2dEtYaG8yRm9tQVoydThsamQ5U05lcjBjN0lXdDBTcGM2QzRwRDR1ZVAzRzZlLUJCcXlZajBoMmF0MzBrdTJpdHdpQTJfNXExcElyQ0lNMU1TamJLUEk3T2RSLTdBM3lnQU1yQUE?oc=5",
-  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOThGQmxHc2JvUEdxc09IczM2QUptRWhwaXZyVnBqYVhjLTJ2Wk1QczJaMzRRRmZZdWZia25tRUlDMk9QSXB1WHZNQ2hqWk01dTRZbmo0UTRVYkdEelIya3RRUlY0WkE4NUh6NWNCNGw3U1JuTnpwdGZ0YkJVWmQxdlJSNDF4aTlvN1JmemNwV3U4QVA5TUl2VlpmUzVGQ04wZjVmRDJ2Y2FaVHdBWVdkZ2dpZXh3LWtfS2JBMU9tZXpLMzJLanlROGtqbmxucm80MGJfUU5VQTBpd2s5UGoyTG9LT09EOVVJaHM3cw?oc=5",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE51OEtWU3otZlNLYzVpR0dzZVZHMG5weVZEaDhzRTJDMHh5b05KZ3IydjQzOTVrc0VLa0dYLXVkTHFXS05MT1hJMGtseXRsVzk1QlNNUEV4cmgzbVNuVHNXYnZJaUs1ZlYwRW95ZUN5UEJFUldPTlRtUFNmeTR5dw?oc=5",
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0x5RmlfbTZoYktScm4zVTNOM1k5Q2J1OFNxaGpHeXY5amdic1dqU1IzUWhxT0doc3N4cjJEZ2MtWTRqMHJsX3YwX0JnSFRDTWoxWFNWaDlSWjJiRFBmb3U5dTd4QjlUTDRlSEtLdFlYU3JVM1Y5MlQ3cU1oUVVNVlNnU3JtMl9SQTl4UXdFTU1BN1dvQ09PVGJxbHBsaUFHaURZV0xhaGJZanllb2F3QmxSQTRTYl9ieEQyVE9TU0NmNG5XUXdUUHBYS3Q1MHdXMGZFVWdMUVNjYUk4SF9pUtIB4wFBVV95cUxONnJPcWNyQThsUjRjcHhDSUNCNmNwYWczNXN2MXcxSkh5MzdyOUVYcXNWTlNORXFWS0ZSYWh6VGtBMi1LTkh0dkdSWVpES3lwYWRfVlpjVk56MnhnTEVtT08yc3FFQU80S1o3MVdmMU1uRUk3cklIWnRvWUhLRDFVRUk4OEJaM3FNQjBHZkpNQ011bWxLMURQeGZmQkROOG1yYmF1cWxUc0JxeEswczFrWlhOeldmeWxoMVV0UXJhQzY2OEpSVV8tb1dkblRSU3ktWEYxQ3hxVzBSb0l0UTFUSmhDcw?oc=5",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaGxZVUZMdTZkRm5aZlhmTGYwWWpRNTBHOTltNFl1bXlUVUVhaHI5eC15RG1fOFcwQnNXSWNQNFRJNUNpNjdzTWRRdlo4SjZOWDExOWdtU3VHSHc4a3VvVTJEcUhpUjlNMTAwd0RIUVREY2NTWVBJNmJETUlOOHk0ODNVd1l6cHJGYmQzcTl6elVQLWs?oc=5",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUmhsd1M4d1JzOEJrS3lIS0V2WFp0RFMwVmNHOVBuZlRGTWx4X3dPVkdZeXA4MFFDN2ZzaTNwV1lQTER5d2lxQ0JOVHBzZWVManQ2enNpZF9UV0dLNnpTQWhBai0xZURDbTBXOXFNRzVsOGUwVGU0WVFBQ1lfdm9LRkxUZVNHcWhYbVZRVU5PZmVPREhHZmZtUkxhZEFOS1dOSElONThUY1pjWm9UX2JqSnBmb1l5LWpLbjF4Zy1XOXVGNVJQRnV2UF9xNDY5Zw?oc=5",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQejlYN09URG1MY2VFQkhYcDBsMFUzbU9ncjVUNlZUMnNMVVpNT0VsQVlpc1NSdXRPc2NrWXlsNERxckVYaEVfMlJYTjMzRGw2RlFTamhGMUNENTdTTkgxdG1tLU9wUGx5d1lLM0JxU0JBSDU2ZFF1VHM4Y1JKZkJ2ZWJzeTdhNHROZGg1Rjl3bTA?oc=5",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmJGNlpjNWVHZ2tGWXBFQ3Ewc2FOZkFfN3pkTzRvODltSmI2VUc4WVVjVzN1d28zLWZHSHRwLU5BQXJXblA3OUh1a05FQmVCRUU0MUEzU05aa1RLdENRNW5NZllPNjVyT2N2LTJTbF9HNHdZUzMtN3BMa1JYVXN3azl3dUNwQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUg2SVpCeUVWdWt1YmJ3MUM5Z0Z6eDYycmRGWV9WNDBoaHdlMHZPak8tNFhFNTNhc1NFWGRKZG4xelBYZmtVNjA1cTByYndXQ1ZBZE9pV1lGVFRkcU53cENvcVliNnBPby1oX09xejBNVFRfWmlFZGU0OTY4SlBiZlYzN1ctX0JRQUp5UEk0TXBDNUZYUElpMUpHSGtlcW5lYUxhZE4yMnQtd9IBrgFBVV95cUxQamxnVzFHU0t5emhuUmpNYWV2WmxtZDBwRzdvYmpSQlFwS1doYmVGTGV0QThLOExXZkstc3o2U1FRUlZlRUUtczM0ZTBDYXpJbFVOWUFzR1pGN0RiV0V1bHkyQXNCT2QtSE9xQmlGb2IyWTI1X0M0SGdEOHRfdDNDTDNlZG9oN3lqYVBQYWNFZVd0dE5VcXlrS3prdDhOUk4xaV9IbmI1cHNGUVd1eWc?oc=5",
-  "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbEM1dURCeXZhaUVGbDhjT3ZhRGZnWmg1dUJhY1hYUDVmTHFNUFdWNFBXOTBEZFhmYXdZN0Fodi03QzRBc0s2MkU1RDhPeTJwWUFCMjZjWGpkal9qWHg4WUZLc2NaQXdEM1JObHl5NmhpdTVhMWFlLVRidWdraUVPWUd2ZjBuMVdscEZOY1ZtUnBlZTc0Z1NKT3dOd1g0eUZDVjREckpfcFVPb00xVHFuTUhSZ0RKWkhZWF93Z1JOaE5xSzR4Sk9Md3NPVFhxN3ZqZEpuaW1NdEhHTFpwcFc5U2prak1WSHh6WUIydm5OalBVUTkwc0ZQR0FBbG03ZzBsQ1RWVWVnbkx0QnU0anc?oc=5",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR01FemhveFFTMWZid0RmdkFrb1VoMUh3QkVrSWwxekRDNkZkczduNjVvbmRRcHUweENiQldpXzhKbXpJNTdDZnJsTzZGcG1NbHUzcm5GcUowWHh0RUFpdFZrU1ZEWERsOC01dVhsT1hMekNJTWM5cEtCVWcwSnRyM1A4OWZUcXNRVVRhMGFuODNQb3I3bDZ3YnRnLVptRzg?oc=5",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEhzRll3RUpxdmFNZXFfYTJrU2VIQkw1RkZ2UXdHVHR6RUhLR0I5Qnd0RGxsUF8wSEVvWk1ZVzFuZzRKbEIzRTJET1NaRXNKWWZmOEhLeFliY3BReUozUWhjSE1mZk1jdjRzQVF2TlRJZERnUWdnVWR6aDVfZkFzOXFaTlRQOUVEOW5kcDhST0s?oc=5",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0NOSENnUnJwRVNEZ05pdk1rQ3F3SUJEMnZYVEdEVmdselZXYUlqS0I0al95MDlid0E1VGZXTzM1SUJCeEhxNlRiS0dXcUpaZEJZazVkQkhIdGxYMGgzbWtjSW1GV1p0cjdGeW5ERW1NalNkeEsxM3JPelpfdEZWT2c2OHdQQ3ZmNkd2MHNOa1JMaHloUzZUTUcwc3hYcXdJZkdYdmVBdUM4MFY1R0dxX28weHbSAboBQVVfeXFMTlBPWE4wTTJ1ZHc4OTBoWWdtZHFQOWNNVzZtQ0VfZ3VLSXVqTW5lNWVLTkhnam55NUt5amMteFZrZnhia2lvckRoOWx4djVkT2FDR0JGSC1WMWE4TWxadXRGR09SbjhlbnNSNE1SMGpzMGprdXRSQkNRQlZtekFwMVZ6V19mMzdYNUIzRGJFd3puemM5Wi1QNlhmclB6U1B4Z2cwY2dKcG9sSzVCVFhlSnpaZmU4RkNwWmVR?oc=5",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWW1TQ0tMR0hqdDdVNmFIOFRNOFFHT0VMQUVVYXF0UTN5NlRvZElncTNuQXRQLS1WZGFlbWVzdUp1RzZyZTc4TzMyVkJWRFkxbkdwN0s1dF8wTk9jRDNPYWt4eHFDa0diRkQ4SklCQWxkZGsyNGoxMU9oUHVmTUZZR0lsRTNxTFYzZjgycmdvUzluSlhCcmJ3Nk1XREZWb2t0QWlUUnZqTC0?oc=5",
-  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa3IyYzBWWWVsdWdGODltUHJaUjdoaGZkTEs3ZHZJcUdKa0N3LUd4SHZzamZDYlpuNUZrNDdCbFYyOGlmTjUwRk1NcE9KeW1BZjFOTklaMVVsWTdaalFkeGVYZlFCZ3gtYkZzY1FxRzhUbnZmOUxWazdvN3pIU1gwR2U1SVZUUTBteC1pbHhYcFVPUVdObE9Wa3dqX2tXRllNVzFhQ1BMcU5JTG8zVVI1VXY0N2xiZmtvZlJ0S2QzU191dEdzZnZmQVBTbnltWHBmckdyR0pxNUQtRVRCQndSV1hZYjRHdG9tMHdqZDBxUGR4UXY1ZUdn0gH6AUFVX3lxTE5nWWpBcFBVbnNQc05LYmtXeG5YSTBCU2Y2bFJoaXMwcnRNVTZ0VWxNMkRZazd6NUFJZ1FLVk54VDBZQmkxUjRyb01wek1FTXlBcDNJc0tQMHd4Nm9xMmtMVGhNT1kzLU96UVlEZThrYUxCX1h1dHNaVE5jWWY1T3BJeURUSDlEWHpFWWNKYl8xYjZ6dmkyUWRJU01zUmVGb1V5RW1oS3VLejFpSXpnbDRKVm12WENTMEljRHcwZzJMWWZMYzZLMVhhNklvNnhBYjJLU1VaaE15d1lDelRPc2RUVlQ0Q3FNblVWR0oyVWk5R2ZHYUhZcHEyeEE?oc=5",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQamEzRDlweUVUQTBFZVMyNWxYRmQ3UkdwdnI4X2hmajRMT25ZdzUzMThva0FoUldIM0tQcUxrbTBwYldRc3M3d1luZFpGUUNDRTBIQWlNTFlsY2w1MF92RVZiVzZmSWpCSFprdG5wc0NMTEJtYjBjVGt6N1FUOF85R2hmb05JNTdTMFc1QVVxWXhoeTd4Z3dBRUlyVGRGWEFZbHg5MDFLOF9Oc0E3aGZVbFh6cXpXdW9xMWNFUFViVU7SAcYBQVVfeXFMT2lnMzFlYjZlTnU2a0N3eTRrQ0pENEJGeTF1WHpaa2xZeVBTekZGblZaa2VBRmc3RVBOdk1WU2drUThKRWdpaWd0WEhIa2tUTXluRHN1ZG9UTWhLWEVYamE4Y3VDM3JuWWhUNnJ4TnJyZFJCSVZFdDRyM0xlS2JNcTJZdFJ6YUQ3QTZMSG5FcnZSOWZlVkVIeE0zSzJOdEx3b0R5TjZ5YUJLcnVBM3BZYzdFTUFURk1TNXdQX0NleTJhcU00OE5B?oc=5",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVhsMkMtUEtFcHVLX2l4cXR2YkZyU3VrYlBhMGZJZGR5eF9YOW9zY2NlWEE2YW1ZY2ZLOGU0Njc3QzBNNnRpM2EtRXJWQ2NzblpNSmlldDEzMW9ZWjJMcWFDVUFDMTNKSDBhU2IzcFJRcFEtQkFlVWZfY3h1a21LUloyQzV0dw?oc=5",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjFJYV9NVmZOUG5IVU1kYm5NOFE5dDZrbmc2eUxNU2U4NTdDd28za2k1LUJTaUlQeU1QUEVuRUNyM1Eyd0lfd0Yta3dJaEFHUlZIa2NpenFNRTFjMXgxYVFtRUxrYnJ2VGQ2MjFQdFpxd0ZaenlXOXdCSk50MDVUTTZTa1RnT1MySGY2MlRPbw?oc=5",
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdl9OWjFlcG00WERFdlR0amY0NGp0NlE3Z1AzTmpzcFRnYlJ3NFlpazk0czl0LW03dmJEOVJWdUlVdFVzRmdzTFF1U1c2MUJJR3hzcE5Vbjk5N3JrdmQweU1EbUUzT0hMRy1wRVViVk53S1BrQVJ1clBQcjhoa0xYaDFoaXBTdVgwWGRadXZBMzlhUWZJSlgtUEN5ZG1RVjZaY2xQRkVKdkRKUkVOR0F0YnIwRzhpNmdndlRDT2xnenVHQnludElRQmdLa2JoelnSAdQBQVVfeXFMT0hhSTRxNHg4VFV5S3dMVlczeWo0M3dKdlJvMVlSaGpQaFVMTE0xMjVxcHltd010Nm9NR0pnZUZPVUVITjF0V0hxc05HNW1feHg4SWR6Wk1kLWw0MmVUTlFaTzJKZWctRDNqNmJHaVBISkdIWkROZm1DMTJSUGV5OUJjUC1tM2RqX2dDVVZycF9EdGc1MnRUaWpYQmZLMjhqNzUxdC1JaEpodFdOaF9Hd21BTXZCTWFIRTJZaVlINFZnSDBORGhMT1FrWWthR2lTcXFCNl8?oc=5",
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjloVngzbVBtVTN1ckF2QlM3MXdRMENzWkJKYzlYb29fTTdEUDRQME1zQjRHamZYOWRaMWNaV1dxRjhYOV83dENyUkNsTldDX0Q0bjBqOUo2N1kyMHh3R0RkUXlISnRFVEN3c2w0SjdvVjRSTXgtU1ZJUUpWSURaeEhma3lmOTkzRmRxYkpwd29uY0NvUVFJYjdoUGNWcWswemJRZ3NIV3J3d0g2MmJOME9zQmptT3NCSV9xYnRUMTIzMHNwQUJfY0l3?oc=5",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HQVNJWEVjcEVOUVdWa1g5TjZ0WTF1ZG5XRXg1TFVFZ3IwX19VNmdHWGZidEE3aTI5V3ZaZ1IxU29rYXdraDVRcmVDMkR4TlVGck50cHRGV0dRSWg2MmxvazRwblFmcmhtd2p6Z1Z3bW53NzRKUmdOeXhLM1E?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2RSczhWcXFUTVc5VmNoenkxQ3FaVW5Ld3ljZW42Z3RZUjJLd0RJOU9IMDVjMGE5Y2FlU09TRjdXODBTMVZkZ091cHdldnkxWG5UeWU1MGk3OXE5NW9oREcxem4zd05iR0NmZUhDcS0tNFlOTUM5eVlYMFB1ZHplQVBuSWk1TnJ1a1NkeEI1NzBxTGp3X2RNb0xOM0FZall4VFRmVDlhTQ?oc=5",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3NyX3dOcEk0ODhSRUg1ZUI2UlFENkItXzlnN0dLQXhLVElXcHZ0NkxDdGhpaGNfdHlaOUlvVm9tWl9xRjdjNFJidDZyNzR5Xy16S0VvLWJWcFNJTW5TNDBFOFRKQ0hhWm9JOXQwdFJsNF9mRUZNU1B3dUNTaW9nM2ZmeVR6REdoVG83aUhLeUI2ZHBNTmFTNXZuOU1LT1h6SjctUUVSYy00dTBCLTJnMmYtQ0VtTDg?oc=5",
-  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeGdfOG1kV3RsNEQ2YUxTdDByQmp6WXc2Y3hVS09YdUlFaHJwb1kxT20xUUxiNkxzdVJHeTFCbHBVaWpfYVN5MUJyLWJ3dFRnQi1UTWNzbl95eXpsYksyM1VEdXFLNHdsYmMtcDI0MXFweXN4TWZKQmxLbEZ3dTc1eTM0ODRoYWlOZEh6Nm9PYUNObG9BMTFYNkh3V213Um5temdwLTMwYjQ1RUlGclV2U3VaamFZbE9BV1puX1VtNlAwS2Nrejd0VDRmOEdyZTE4aEJxZnJWQnBNQmRUOHJQQk8yd2haMkw0NjRIOEp1N21NY0Y3eFRIYXJDWdIBgAJBVV95cUxPU19HUDF1UU1jczlQN2o1a00yM3VMV0ZGLXJkWmY2cG9ZZGsza0Jyb3MyTlpmeXRWLV9UeWxMbUdJcy1jN01MdVhNT0IzcTlScGJHYk95cmVkUkZXNVBKcDRKNWRrV0NKRndOT3prbl9uanJHVkl2dFY4MDZ5TTNNNWxFNUNDb2g2TThwb3R0ZmZmZTgwRVBJeDJxdlFUcXd0dnpUaXVnMENiTTBacTdtVGEwRnpiYU9JOU1wMl9ZSGtyM2pxSGtVWEFUbjBwbVRiYS1CUThjRC1jczBPRDRBTlJaTEduSkZnWnJGeU85Q1JHX1RCaFFyQ3NIVndITFJm?oc=5",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFJPQlBSNVI0YjhEVG1jUndHckpxb19rREk3NzJ6MWFXZ2hBb3p5T1R4LW8zUktNaDllSVFUMDA5M3BwU211WFpPbHVaNEhmbDNNSi13QS1IaUp3WmNvSldtSkEwR3lGMFp1Mmp6Uk9jVno1cmlRNFAwYnhTVFBlUndUdmVHU3NObWVSU0Jod1NzV3l2dUxlVVZ0UDF3b0cwVWJXU2lrQ1pZLWVWcFk0c3BORFRTZ3JhU2Vn0gHCAUFVX3lxTE10ZzRsakVtYmpUSGVLSHo0a05yMk9YbC1fR2k3QVBqTjBNdm9jdUxmODJtd2k2THZacDgzdlh0OEU2V3pZZjg5bVluQldmeS03MEczNHluY3p4MjczS0FLMDJpN3ZjbXVPd1dIWm5XbDZpTnZqakUwYjJ5NHphaXh4dHkzVGdYOVRrdTZMUWYwMVJQeXhyRGU0anBxVXBEbmpkRFhnWHNzc05rbGl3eG1wUHB0d1JWaGdYV201aEtjWXBB?oc=5",
-  "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOa2FsNmNZN3FyUzdwVGI5Sy1hYmltdmgwOGtUODZHNFB6ZWh5dkw4ZTk1OW1kcGFmeTNNdk9TTzNHY2o0TGd6bmVLRzAtT3FpRWFlVXZtRVA0SUpsaVE3blJIWGxyQVk2SEpaV0IwUVNQendrNU40TGp0M29fODVKNnRYWEx6V1VmYWhfYnNWNk11LUpid2VNZzAxdkVjaklVeHVrbmxzYklVZ2JLVER2Qi05RnFXZ09KekNXTmx0R1FRal84QmhNX3FWSG1CRl9Ycmx3ZHRlenQzWkxsaENKSnRfeUhGZ1JTTlIxU2JISmVCU2VXRzVMLVFwYzlwTXRvS3lLOVJRN01LSmpEWWgtQk42bkhpYmxUVmpTVjRldHJ1a3YyNEhyNlpKUnBmRnNqUldNREdmYjJnUzVDUlhrRlhKUWNUb2VaY0I3Z3g4UWVQVzhrRmJsZDBYSVRXdjNscXF6Vg?oc=5",
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLW5ZZm1XRW1jM0FLbXVLV3JLMUhUbFlKakJDSzRYT2RLOXFlNHpheGRFRzY3TmRUaXNhc1JMY2J5OXQ3WnM3aFNDeGM2WURWNXM4alpXcUxBZmRPbjA1WGF0bHNsWWxzdnZqb0tnYVJEWl9WdnhyTkVUalV1MzhMUVRwUGJUMk10M2lDaWt2bHdzYTMx?oc=5",
-  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZk1vM1lCX0xDaGVWUGtYei1sZ3FVaDZ0eWlkMlg1M2N3SWxSR1EwaXo4R2VpWmI4WFNOOTZNOXdyNW5Ra2cxUDkyQ0c3YzZLcFZObEpoblZPMFo5ZzVNcHh2LUVpeTFqczZBdVJUbThaanpQdHpaNmhOc3dHNnBCa0JnZ3RQQklnZnZpQTNHUHZEXzM0el84MWZLeVRIeUhrcDNHVkpva2F6ZGdxWnpxbXkzb3FyaHcxaDhBVzNfSG5fQk9Udnh5MU5MS3A5bVlYSEdOMU1tejZJUm1Vdmo5TjFScjBkWkx3MFHSAeoBQVVfeXFMT2ZNbzNZQl9MQ2hlVlBrWHotbGdxVWg2dHlpZDJYNTNjd0lsUkdRMGl6OEdlaVpiOFhTTjk2TTl3cjVuUWtnMVA5MkNHN2M2S3BWTmxKaG5WTzBaOWc1TXB4di1FaXkxanM2QXVSVG04Wmp6UHR6WjZoTnN3RzZwQmtCZ2d0UEJJZ2Z2aUEzR1B2RF8zNHpfODFmS3lUSHlIa3AzR1ZKb2themRncVp6cW15M29xcmh3MWg4QVczX0huX0JPVHZ4eTFOTEtwOW1ZWEhHTjFNbXo2SVJtVXZqOU4xUnIwZFpMdzBR?oc=5",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVpnOXRkbXdwUDA1T0MxU0l5QkhsVXd0Z2VIcUE5TjJrZ2VWdzJKSVdLd01PSEhBYVlrZnNYRklmbU1jVklta3NQelh5b0VlXzdHajZMeFR4WDIybFZnUjRZZmNfaElpYWF4ZWtZbEZzRExxOU0wVVN6cExZRWd1cUJLaW9hYmtpOFo0VzJBMTJreVZzSEhJUklJclVxcVUtZ3dfR0Yyc0NEYml6Z3k4MVhhMTdOUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1FwRWFETzJfZ0x1NlF1eUdOZkZPUTF5Qm9KdHJnMGN1a3o4dldTQ2hteVpnMkNSYnBOMFMzc2NzVHhHVUNkdl9GM0l5V1NXa2VMVkhRTkFCVFU0eUlKUzZNaUhtNEFSOGVtbTV4MmJUeFV3cHBKalFLZ1M1YjBTWkNVUU9hcDl0THB1RU4xU3AzVjN6VlVIeks0MW1rc24wdy1PbWlyOEZVdUlaQmhENkZJNG5tTUowUVQxWllyYw?oc=5",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1ZBa2M2MW5ZeGg1RTNnaDFjTk5hUFBVTTBCanExOF9fSVRXdF9fZmNFdl9QM2k2RERFM2RWRlBJaHItUElBXzQ2bVBqc2dFWjRWZ2NBSTcyVUp4eldWNUVnX0Z3REtjd2tRd1NZZkk0UGNJckNoZ0xjR2NpS285UTdqczduN052S2pUMFZWSmxsdF9hYkVUTFV0SVZEWlhhTkR5WklR?oc=5",
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWUhQM0J2VnV1YXMzbGQza2JZSWtRRnZpTk83Y1c1bUhmU2ZaOFFvb1lFdXZ0U2pQRmNQb2VaZ2ZkQ21VUDQ1blJIX1JlMDBGM0tVTEVRM3N5X1lqQUNCZ2l4Wm5qRmJXbUx0aTdicFVUa2Z1dF9jRUVJMjNMY1FYOEd6V05TZjdDMzhHc1VSaFhpQWdLLXRkZ21MS09GWWFpdjZudHNocTNZblhSdURaVVEyYmNoU29lLTZPSlZ5RkdMQjhsZUp2Y0s0eTdsMjg4WGthdC1MVkN6UdIB3wFBVV95cUxONkx3NDVlbjNFNjdWZWtCbzBnSS1nX0sxWl9HcVBfYUtvVkllc2hORkR0SWkwUWl1TVFaUmo4N1Z2alZDYkdzRXprSThKbW5yektfUjZtVDFNa2IyY256dTlURW5SNUNRTHllQ21tMGVQYTlrZGFkcm5FZ3k3TnBNYmpKMzlCNGFPdHk3eEpKREVpSVc1dFJYOUVTSTVOeXhjX2RyUS1xeGtqQzdkNmtYaHc2SW5LQXZtcGlhWGZITFpXLVZDaVhjQWdhY1ZITmJkQkFZRzExbGZWVUpnTVhR?oc=5",
-  "https://news.google.com/rss/articles/CBMizgJBVV95cUxOMEE1N2VPbVFQYmZneXpPMWlfRlZWRGZTdmdweXNENWNUcjJ3d2pIdWpyVGowRWd5MzdxY0xpN3g3REZsallORWVzWFlWZ1hiWURYVzh3RnhJVDBjWnpReHp0Z1QyaXdaZFdOT2syOUJueUxZUG1iX1YyX3dubElPRzlsS0hGMW00YTlHZ2pRNGZvc080QUdacDFGLWlwWm1WWEwxZHNHRlprdk1uT1FiYTV3dzZHQXdMSXROSzUtRnhPZUpURFA0VGx0UkdHR0VCRmFiOEJSUHZ4VXZBVmlIM1VFcnJXMkxKbG1UeFVMTFBQb28xXy1jTVBfOUQydUFsSmFDTWp5QlE1VkZjc1NwaElOdnVZd0tmR2V2blV4U3YxQVFaZzdXdjFRdVpjamJVbi1KTjh3eEt2c3RkR0ZpSW1XcFlCUElCcXRibThR?oc=5",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzFsTXFxR2FPR3k0U3FCdGM3RTU2NTZjeWpIN1RfSUlwTW9FSlRSdDVwRVdCNlFtWGlpeWg0Nkd6WjNraEpLYmNaaXFmUURFb3R1blJIcE9IQjBwWGxDSDlUd3g5VE94ajVPd3lJMGZVdjdQcWlybG80OTlKd2VrcDFDbjZOOHNNbXVqY0p0RnlsbDlWcmc3RENYZ0YtdUVMRjZwai13QzhwaVFacjdtbW1oSHBVOWRZZ21ZLURadWVKVUQ0?oc=5",
-  "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdTJSSXlOUndFd01SNlFWbEdhZXpMdENqbkJLRGdleGhKUkdzd09VYzQ3REkxU1hVVFZzTUdBb0ZFRnVUaDh4THQ5YVpmZUJ4TlNGNjE1NlkzejZoYVdER2NDdmxEVnZfUEpfWnhJajhxNWRIelZqY2VrdEZhbkJfZE1XVl9oenBvdFJseTZyZjFFT1Z4SFE0elU4VW0wbkc5S0dKQlhyZDl6NVhzM1JLLVN0UGZTcTRVZmdfUW5mTS1SclZyRG94aUUzUTctRHJ4WWFWQWtpRDB6b29xdktZcGdWeWxpeDVST2c2OGVjZ3E4UkNmWkpOMVhSYzAyeURpN0p2WTRXQ09vSFhnSWJSUm5YWjJwLWRwclMweGQ5NUlvWTFha3hIc9IBqAJBVV95cUxQdTJSSXlOUndFd01SNlFWbEdhZXpMdENqbkJLRGdleGhKUkdzd09VYzQ3REkxU1hVVFZzTUdBb0ZFRnVUaDh4THQ5YVpmZUJ4TlNGNjE1NlkzejZoYVdER2NDdmxEVnZfUEpfWnhJajhxNWRIelZqY2VrdEZhbkJfZE1XVl9oenBvdFJseTZyZjFFT1Z4SFE0elU4VW0wbkc5S0dKQlhyZDl6NVhzM1JLLVN0UGZTcTRVZmdfUW5mTS1SclZyRG94aUUzUTctRHJ4WWFWQWtpRDB6b29xdktZcGdWeWxpeDVST2c2OGVjZ3E4UkNmWkpOMVhSYzAyeURpN0p2WTRXQ09vSFhnSWJSUm5YWjJwLWRwclMweGQ5NUlvWTFha3hIcw?oc=5",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdWh5UldPZXdhcW92b1NaZkpwNW9EbE9fb0JSYkdnZVlvVUM5eS1vdDJ3YVZJMTNrUElkcTYtaEM5WEJYNlBxNEdsLWFfUC1JQlRaTWduODVwVWdVYXNCMzRHRDJlUlZkcWNGYm9sOXYyMHdJS2liOFFtTHllTFpvRkdaajc0b09sa25jODNfTHAwRlRfOGFJdXhQYm5sNnBKRXlycW9JdEVWdnVvQ3dnbDZlU09pWUo3QXJuYmozQUFHWlNOV0tSYmFNR2JraVF4bThRendIcWkxazNBU2Rj?oc=5",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHExTXJQellaTjBVY0M2UEYtcTcteEVyam0tcThTbDRITm1UeGJMU0JpMS1kYkNGWVpaUEl2VXVGc0RUczQ1bjVRSkxDU3RQdmJONHV5ckI3Mm5OUGgySFNHejdidW43V0ZycVJpeUdhYnA2M1k4SnRQX09rMFM4enNRbEJRU0xLME1BYWtCY2FoR3NNa1ZZQVdRNE0tX0xHdFlOLVFrcjZGaWZXUEF6clJzSHHSAboBQVVfeXFMTUs5ZnBkdUJzSE9rMFBiTDNnNWdhNlhYRW1CQ1dVbkx1eXg1MF9zWTRPZjNnWmxwZ3ZLRHRnUS0ycnpmMjgtYzNMUllLbVVVU1A1OElXRjJjVFF2VDFITnFKa0wzYm1HdXRHbXJJbTJCb2p0ZncwREt1NzNKZmNOZ2dscUVScHBwdzNaeFlnU2E0Z3E3REVlRHp0OU9fRTAzRkRlOFQ0S0poYW9NbzN2X2Y3Z21wNXEtVFh3?oc=5",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGZzSDktaXRJb0lrR1NKY1hWcmdyOV9KN1FmNmFjRl9sTHdqckVwQ0RxcUg1NENVNW5TR0pjQTBULTlxdWlJekN0QXRGWlcxTWQ3TzJCVVNSOWxqLTFGdGFxdnNCbDE2OTRhRzZLMUJMV0d1bTZnNHFRbndROUpEaGM2eVZESFU2ZzVYWVA4Ni1lWDlQRGtDVnlvaEhCVFE0MnB5Q21R?oc=5",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFJVc0V1S1lpZlhvUmgtQWN6TlNBS3pKNUl2cGtyMG05aDVCRVRaeF9sRFUxTkF2bkZ2dXhkSG9OaFNXMmdfZFpYSzBtR0VMWDYyWHUwU1Y0cUo0N01wc2lUbnlLZTNmM0RramZ0anNmVTNlbEpObW1UaEtYZWxrZ3k3N0x2QUFCNHFoZjFyU2VTQlh6Y0hoczF1VTN1ZVpYVWx3TUxRXzBYdGo2MkdQNw?oc=5",
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVRLU0VFaHB1VVhHNGFaNm50WXAzN29oak9NdHJVa3d0dzVYQWFLaGhUNXdmVEVyT3phdDk4d3U2LTNOVjNPdk9iS2o2UnNEVTdtUk9VTE1GZ1RrLU9KWkJqTmxVMlFXUVMtWi1VTi1rb3ZFdVlJZ1l4OUFyV2JHUEVNUGRXcE5Qenc3MTdpeEpUTnI5Q2pKYUdYcjF0N0tYMmhUUG94c3ZlRnY2Xzh4Z3RTMTlQMVJsVTVEc0lFcTlvaGd5VXNXazJjbkZ1T0l3bHRHQ01LZjJEYU1QWldCY2pPaw?oc=5",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN25DSjJUdFNGTHh3Ty1oYl9fT3hCT1N2dTlaalJKWVVRSGlmY2Viek94YWItYWJ5UlF3bGVqSlhQNHJWQ3NBYW1wOEM5TWtMZ2l0alRINEg0cnUtMUxNZzZZcnkzRmVhRmc4ck9qRHBFVmFnT1JvVzBaNFJxSzM4MFZfYU5jWHpUSnFjdmpDTTRCZkZwdXkzZ3hZdjBzYTZDTE5rVEFmRlNjTUluY2NiY1Bn?oc=5",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU5oZk9pUFVTZnQ4bUlreFpEa0pPZG9GTmtGeFNDQzFoM0htN2V6bUtnVE5laU5nVDRCSURYNXJoZ2plZFFnSUROM3h3a1dIWnR6WlZFSjZTbV9KTHREMUVyUmd0aUdJdFBqcDBtNTdzSDF1TndDUFVQUWNtenB6SXozRE1ZTjhldVE4dA?oc=5",
-  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOHpfNllkTlVrbGpJM1p6Q2tnQ3I4bFpRbVplcE42alFWQUtLRmIwUDZwSGhhbUNTZkp5a2k4TVY5RE4tWFZXV3FVQWFIMXU1aUg5U1d0NHp6OTRfZXdka3JrWHZTejd3Yk5ic0tOdVBZc0dURW1OMWdPLWEzYlVxZTdDbTBhdGFXUEE2T1J1ZkRHeFJWSVpXaEUxdmNncmMtSTBKTXllRmtNV0hteHBGZmRrcUNjU0FlYjI3NXBOa2N1WnBhT0o5ZkhoYTRRM3VzZ0hvMlFBRVZZcDl2WVpZWE16OFZkVWNUYVkxdQ?oc=5",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOC16aDlyd2RyZXl1bnp2VlNpanVzVjNkRjdNOHR4UC1wY1JVTjNKLTMwcUJyc09EV1VKbXZoTG53eHRZd3A5TzVjZHlQTmU4MjdxQkN6eV9zNnowVk9hOVBkRkRYWEFfMFdySFNCcnVZVEVmeW1kTWkzTnI4Smd5WDN5SEsyeGdSTXoybg?oc=5",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3RGY1YzNEhFLTlLWW1sbVl4Z1JkbklkQWJzcWNGRTZvdV9GclpxajRNbWFRU3JkNXBxbko3OEhHS1dWeF9XQ2p6SlhHcl9hZTlmNTRuYzBZVzI0WTktNklUUk00NXR3enJYcTBmQ215bFFJUG9JMU9qc1V4N21ROV9vV1FiczZjRUtRR3hIdXBDcTJOdWF0OWJ6REJuZEZZanc?oc=5",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEgzMlZiR0M4aTZwWFNaNUZYeFQxQXY1a3hRWm03NFVqZkZ3dG5NV2dHWW4wd2JOdTJhTGVYUTNWX0ZveElSR2dvd25hWEtrcEl5Q0VhMEtkLVBhZ0FlM1o3ak1peXQ3NkRfWVpRZUE4TkFtNjUxdC04em13cjJydWY0QmZCTmowR3drWUY1dTBuaHQ5ekE?oc=5",
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUERpQWJjcVpSc1M1dUNBcnpfelMyaXIwMGlHcjF0cnlCbVNMUzFMMU51b3VrVU1wTUtScFFzTWtkMExCdG9SMVFoTnZ1VFRRMGxTOXFrS29ESl9yb0xJUjRtMURjbzBjVThaUDBSQnZxaU9UOHlQaGM1LU1JS0NxbXlnOFVPdDNGdE45VWtZZHpnaXRjVFhmSUN1Tl94TGJYR0NYWDhXaVZjWUZ3Z2I5clhWVjZhY3pERVV0MENMeHhtUEVtTUZaSURqSEJNaWtNNno00gHLAUFVX3lxTE1JUjQwV0tXOXZuX3YxMUxYT0gwbWpMb1VkWEVsd2x6YUxyenl0dFlOWlZHSEpGZEl2eC0yVVBjcTJSZlNhTkRlUUhJLUo5bmxWYkhWdzhLd3l2VXpIOUMyMlA0UGNNMEJvSTMxeVhzVFNaV1lqeGxOWlBCS1BraW1rTFpYQUNRcVdCS1VibWUzNXMtRk1lUmpPbXNvdEk5OVZoSWdBVEZMemw0SW9kNUplaHF6RDFyTHlpeTEzXzVUNUo5VEJ3LVM5enJj?oc=5",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNHFKZ1BoNDFlYjgtWV9IWjBlcnBpZVdsa1pJRDZBbmhmclp2UGJjSjdoQUc2U0tQTkpZOVRNczZQdFdwNFZkUkhHR0ZjaDZDbEdvdWdsTExGVUFHVG1Ta3pRNkdrNndQNlJWMERPS2U3OVVwS0NMSDBLa0N6MFlWYWdCOXNDQTJ4QjhUdnRXbE41OU5OTzBobWIwTG1MSUI2ZHc?oc=5",
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aX3pzN0xFUGIxUTlOYUdrQ0pBVnR4dnpWSEVSR3RITjdnVHg1UldSOXpmM0NYVmJBZWc0R1RfNEFrWkFLWUZTVHR3Y080WVJ2SEhDMUhMQllnc1RxWUNuYTFfc1E?oc=5",
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZUVXQ3ZVY2pmYVJlZ2lJdjJEczhGaW12NEtfLWxyQ3lFUEh2YlBZTTFNaE5LazB0SEZYSndwOXlUdkZwMmVpRU5PVENMSkViQ1JHbWtCQ3NQaE5Ib0tIQmZxTEtLcjJkR1gyd25HcER1aUF0TEZjNk9rNGc3YUNVNGZVZjNwWnoxV1pudzh5X2lsWEpEUjFaYTVSRnpsdmh2X3VEYXAwNzJNMFlnNnd4NlZXR3JsYW16aFVpb0QweTQ5T3hDZVE?oc=5",
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjdvNU5hdXNsSnJ1b0J0a3JLNEY2TWlkTzZZeVZ5SWV1X3R1WGFnSUxXSGRmOWhZMG5ScXNXNXl0STR4NkJrZnJjUm1ZWEtGM3Q1NWtWTU1iU3lNeVZFRE1iUldCM05yWmRLSWhleExwNnpoTnR2SVRrZDFvSm1rNWZGbm1ONm9xSDFJQUtSSzk3RC0tNUlmT09OZnhYN3BhYzNVUXNaRTVOenZuRmMwWUdR?oc=5",
@@ -11423,46 +11334,68 @@
   "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-fabregas-bella-partita-mando-un-abbraccio-a-gila_27ab1e6c-f4ae-40e7-acb6-7d817b219453.html",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbXBFWVFsV1puUi14NnFUb2tfTXNMdmJpYWRhendHZlhnbXg3Tmo5MUE2NFI0Q0Nrc1llUmZKN01mTkRSWUg4TElGMDZKeXhIWXZJaU90M1NaX2thMEFEMkdnd252aUxJTWJtSU9XV0szbUxvSVA5VGEzTzFJbVZySVItNzJ1ZmVJNEFnMjRTeDdNSlR3cko3dVNJa1E4N0NFYm9jekVCSGo2R1lCRzlCYUdweFozaThuWl9EUVYxT3VDbmJ5aWszd3dGTjFxQTVtQnMwUjcxdVdCUdIB3AFBVV95cUxOQ1J1ZHUyUG5aUmlNVi1iS2gxdmZKT3pLbmxHOGFyT1RHT1RMbHZWMERrMU9sanZJR0JsR3pRcThfN1QweTJwcTlPU2tMVi1lOEMteFRBOTVpN2VUemRZSXhVcXFSaEVjLXB1bUpLX201bmpDbEx6SWl6WUptd2dRc01JN2JBRW9WS3pOd2M2aVd0YjlwU3JmTENSbVlwa1hwM01tMHhaV2pubG54SDB4NF9tU0x5X1R6Q3FmOVdXZ1FieGFPbmRxLXlVV1hBTmYwNWQ3c3BKT1VGWlNj?oc=5",
   "https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/19-153407781/fabregas_sconsolato_per_l_infortunio_di_gila_lo_volevo_gi_due_anni_fa_vedere_queste_cose_fa_male/",
-  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/cardinale-gila-in-ospedale-non-sembra-messo-bene-sono-deluso_88377407-9f33-4d2d-8903-c07f36535692.html"
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/cardinale-gila-in-ospedale-non-sembra-messo-bene-sono-deluso_88377407-9f33-4d2d-8903-c07f36535692.html",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153414118/roma_lolimpico_esplode_per_gasp_fischi_assordanti_per_spalletti/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/19-153413653/maignan_punta_il_dito_contro_marinelli_per_l_infortunio_di_gila_non_sarebbe_successo_se_/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153413463/carnevali_conferma_la_fiducia_a_spalletti_prima_di_roma-juve_mai_messo_in_discussione/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153413460/alajbegovic_il_video_allolimpico_che_stava_per_chiamare_casa_il_retroscena_con_la/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153411239/milan_e_como_si_fermano_sull_1-1_nico_paz_risponde_a_pulisic_ansia_per_le_condizioni_di_gila/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/manchester-city/2026/12/19-153412900/donnarumma_sbaglia_ma_maresca_lo_difende_uno_dei_migliori_del_mondo_dobbiamo_sostenerlo/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2026/12/19-153407414/haaland_trascina_il_manchester_city_arsenal_a_-3_nel_mirino_poker_del_newcastle/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/19-153407974/napoli_i_convocati_di_allegri_per_l_atalanti_assenti_rrahmani_de_bruyne_e_lucca/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/2026/12/19-153403174/il_siviglia_ne_fa_quattro_il_valencia_cade_in_casa_e_il_villarreal_firma_la_rimonta/",
+  "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/19-153409451/camarda_krosche_lo_blinda_al_milan_il_club_giusto_al_momento_giusto_e_su_endrick_/",
+  "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/19-153407778/doppio_haaland_piega_l_hull_city_maresca_a_-3_dall_arsenal_tris_leeds_pari_bournemouth/",
+  "https://www.tuttosport.com/news/calcio/serie-a/2026/12/19-153403188/milan-como_diretta_formazioni_e_risultato_in_tempo_reale_fabregas_a_casa_amorim_per_limpresa/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/da-muro-lucano-a-buenos-aires-le-radici-italiane-del-boca-juniors_b32a678a-9bda-4556-9648-291daade8e50.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/maignan-gila-larbitro-doveva-fare-qualcosa-prima_2d7e1e8c-0387-4cc3-8321-faff5ebfe5e3.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/antonelli-questo-e-uno-dei-giorni-piu-belli-che-ho-vissuto_8892404a-b00c-4dde-8078-826141906407.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-milan-como-1-1_2e957133-9504-4397-885e-add4eac5b60e.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/la-fiorentina-a-caccia-di-conferme-dopo-lexploit-in-coppa-italia_7d002fee-ccd2-4477-aaf1-1e1bbc786503.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/milan-como-brutto-infortunio-per-gila-esce-dal-campo-in-barella_1d53ae76-ad93-4aed-b02d-775a1d4bd93a.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/show-nel-finale-il-sassuolo-vince-il-derby-salvezza-con-il-parma_12f79cfa-32aa-4c3b-b687-0d3418cef721.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/rrahmani-e-lucca-verso-laddio-allegri-non-li-convoca_8404bbdf-f61f-4c24-8345-772b051e1ac5.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/torino-abate-stiamo-gettando-basi-per-un-futuro-migliore_9c868dc1-c4af-4980-952b-55a289da8ce2.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/cagliari-a-torino-con-il-nuovo-presidente-pisacane-guarda-al-mercato_61a88dc7-7143-4787-b7f2-b6e1a44d3886.html",
+  "https://www.tuttomercatoweb.com/editoriale/milan-thiago-gabriel-sostituire-gila-endrick-gattuso-chinaglia-lazio-maestrelli-2305473",
+  "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-19-dicembre-2305438",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/fiorentina-bologna-atalanta-napoli-probabili-formazioni-gare-serie-domani-2305443",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/scossa-juventus-3-0-olimpico-contesta-roma-spalletti-puo-succedere-tutto-2305553",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/pari-milan-como-felice-inter-lazio-dramma-mario-gila-stagione-finita-2305509",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/rrahmani-squarcia-vigilia-atalanta-napoli-difensore-besiktas-italiano-2305551",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/francesco-passo-lascia-lecce-sostituirlo-favorito-liverani-2305549",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/parma-crolla-buon-sassuolo-3-punti-importantissimi-cura-aversa-funziona-2305386",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/de-zerbi-perde-liverpool-protesta-city-trascinato-haaland-punto-premier-2305550",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/serie-b-modena-prende-vetta-mantova-fotofinish-empoli-risorge-105-2305487",
+  "https://www.tuttomercatoweb.com/serie-a/roma-calciatore-2305519",
+  "https://www.tuttomercatoweb.com/serie-a/como-suwarso-dedica-pensiero-mario-gila-guarisci-presto-torna-forte-2305543",
+  "https://www.tuttomercatoweb.com/calcio-estero/siviglia-garcia-plaza-obiettivi-squadra-ambizione-procediamo-step-by-step-2305417",
+  "https://www.tuttomercatoweb.com/serie-b/modena-tonoli-ammette-primo-gol-stagionale-fortunato-contento-aiutato-squadra-2305536",
+  "https://www.tuttomercatoweb.com/a-tu-per-tu/carmine-gautieri-roma-sconfitta-pesa-lecce-liverani-scelta-intelligente-napoli-giochi-tanto-2305556",
+  "https://www.tuttomercatoweb.com/serie-a/trevisani-attacca-allegri-esonero-de-laurentiis-peggior-scelta-ultimi-20-anni-2305496",
+  "https://www.tuttomercatoweb.com/serie-c/serie-c-trento-mette-pressione-brescia-cittadella-campione-inverno-2305367",
+  "https://www.tuttomercatoweb.com/serie-b/ascoli-patti-gori-chiesto-cessione-assolutamente-no-mercato-pronti-2305547",
+  "https://www.tuttomercatoweb.com/serie-a/juventus-kolo-muani-felice-tornato-rigore-sicuro-gol-2305530",
+  "https://www.tuttomercatoweb.com/calcio-estero/scherzetto-lipsia-borussia-dortmund-demichelis-compatti-paura-2305512",
+  "https://www.corrieredellosport.it/news/calcio/2026/12/19-153422475/il_primato_di_galloppa_e_baby_biondini_da_record/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153419784/spalletti_legge_roma-juve_con_kolo_e_nico_puoi_tirare_le_pallate_nick_mette_a_posto_tante_cose/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153420072/spalletti_spiega_ecco_come_abbiamo_reagito_dopo_il_monza_e_sulla_roma_/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/la-juve-batte-3-0-la-roma-allolimpico-cronaca-e-foto-milan-como-termina-1-1-al-sassuolo_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153408444/gritti_dopo_il_crollo_contro_la_juve_siamo_perplessi_dall_aver_perso_solidit_difensiva/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153421224/non_ci_siamo_capiti_mai_mancato_di_rispetto_ai_tifosi_bremer_cerca_di_riprendersi_la_juve/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-gritti-15-giorni-non-buoni-non-cancellano-quanto-fatto-finora_7efe8d67-08de-49a0-899f-cd5d2ab4ca4a.html",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/19-153420988/il_psg_travolge_6-0_i_dilettanti_del_saint-pierre_milizac_in_coppa_di_francia/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/juventus-spalletti-a-volte-abbassiamo-livello-non-deve-mai-bastarci-quanto_d66a5222-5115-4404-b6be-630d4ab76434.html",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/barcellona/2026/12/19-153421109/due_lampi_di_raphinha_lanciano_la_fuga_del_barcellona/",
+  "https://www.tuttosport.com/news/calcio/calcio-estero/liga/2026/12/19-153420486/raphinha_show_il_barcellona_non_si_ferma_pi_a_11_sul_real_madrid/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153420484/possiamo_vincere_contro_chiunque_per_la_champions_ci_siamo_kolo_e_wolte_leader_juve/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153420168/la_roma_chiude_il_2026_tra_i_fischi_dell_olimpico_cosa_successo_con_i_tifosi_dopo_la_sfida_contro_la_juve/",
+  "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/19-153410773/psg_a_valanga_in_coppa_di_francia_6_gol_per_volare_ai_sedicesimi_ok_brest_troyes_forza_7/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-roma-fischiata-allolimpico-dopo-la-terza-sconfitta-consecutiva_b88fcf22-3c50-436d-87fd-ddaee5ac2ea6.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-3_57bef9ab-e51e-4b1c-943d-4e7b0a5a840e.html",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153405545/roma-juve_diretta_serie_a_segui_il_big_match_all_olimpico_tra_spalletti_e_gasperini_live/"
  ],
  "seenTitles": [
-  "inzaghiconuncentrocampoineditolaprobabileformazioneafirenze",
-  "asllanifrattesilagrandechancenellanotteincuilinterpuòtornareprimainclassifica",
-  "energiacontifiorentinaaffidatiabeltranmaalcalcioservelaserenitàdisinner",
-  "rosariodigolpergiginellaprimadomenicasenzarombodituono",
-  "sacchijuvesolidamaconpiùqualitàpotevavincerein10",
-  "tifosidelbariinrivoltadopolultimokodelaurentiisvattene",
-  "fiorentinainterdaznoskysportdovevederlaintveinstreaming",
-  "milanbolognalepagelleadlisiperdeneltraffico5fabbianfrenahernandez65",
-  "nelgironebilperugiavolaezemansorridenelgironeclajuvestabiatornaacorrere",
-  "piolileaomihadettocheilprossimorigorelovuoletirarelui",
-  "thiagomottaabbiamogiocatopervincerenonparlodellarbitrochidevefarloèsartori",
-  "milanduegoldiloftuscheekeduerigorifallitipazzo22colbologna",
-  "latestabassadikjaerilrossoamottapoiildoppiotoccoditheoiduerigorisbagliatidalmilan",
-  "juveempolilepagellevlahovicnonsologol7anchebaldanzida7",
-  "empolinicolaamaroauncertopuntolapartitaerainmanonostra",
-  "szczesnyunannofaavremmopersomiliksifaràperdonarecoigoleareksiscusaneldopogara",
-  "camardaincurvasudaseguireilmilanegliultrasglidedicanouncoro",
-  "filippoinzaghifelicediritrovarederossi",
-  "settantamilatorceasansirocontroilrazzismotuttifermial16inonoredimaignan",
-  "allegriilrossoamilikcihacomplicatoipianimanonsipuòvinceresempre",
-  "lookmanosimhenlanigeriafafuoriilcamerunaiquarticèlangola30allanamibia",
-  "folliamilikjuvein10dal18e11conlempolilinterpuòtornareintesta",
-  "atalantaudineselepagelledeketelaereshowda75disastrojoaoferreira45",
-  "udinesecioffisulsecondogolunerroreinaccettabileticostalapartita",
-  "atalantagasperinicondeketelaerehosfruttatoillavorodelmilan",
-  "fiorentinainterpronosticoeccocomefiniràperibookie",
-  "nicolarivaringraziabarellaciseistatovicinodasubitohaidimostrato",
-  "napolidebruyneancoraaparterecuperabadiashile",
-  "juveiconvocatiperilsassuoloincoppaitaliasirivedemilik",
-  "nainggolanannunciailritiropossoancoradirelamiamagliallenamenti",
-  "gasperinisulmercatodigennaiogalanticegravestatochiarofaremoilpossibilepoisullecondizionidimalenekoneacute",
-  "desiervoicampionatinazionalisonomenocompetitivieilrischioegravequellodigenerareunasuperlegamondiale",
-  "jorginhofuriosolascialintervistaenonrispondealledomandesuldopingladifesaalflamengoequellepasticchedellamogliepresepererr",
-  "celebriromanzialpostodellosponsorsullamaglialiniziativadellatleticomineirochafaparlaretuttoilbrasile",
-  "incidentemortaleperpalhinhalexcalciatorebrasilianoaveva58anni",
-  "ilsalentotornacapitaledelcalciofemminilegiovanileconiltrofeocarolihotelsunder15womenedition",
-  "ariannacarusolintervistabrasile2027egravepiugravevicinomaguaiasentirsigiagraveligravehellip",
   "pecchiaesplodeconfabregasafinepartitarissasfiorataincampolaricostruzione",
   "ilgiocodelloca",
   "lasfidadilotitoeilmitodelmaestro",
@@ -16425,6 +16358,43 @@
   "napolisquadforatalantadebruynerrahmaniandluccaout",
   "pronosticoatalantanapoliultimachiamataperallegri",
   "udinesefiorentina10seriearisultati",
-  "fiorentinaoulaisuonalacaricavogliotogliermitantesoddisfazioniconquestamaglia"
+  "fiorentinaoulaisuonalacaricavogliotogliermitantesoddisfazioniconquestamaglia",
+  "ilprimatodigalloppaebabybiondinidarecord",
+  "spallettispiegaeccocomeabbiamoreagitodopoilmonzaesullaroma",
+  "grittidopoilcrollocontrolajuvesiamoperplessidallaverpersosoliditagravedifensiva",
+  "ilpsgtravolge60idilettantidelsaintpierremilizacincoppadifrancia",
+  "duelampidiraphinhalancianolafugadelbarcellona",
+  "laromachiudeil2026traifischidellolimpicocosaegravesuccessoconitifosidopolasfidacontrolajuve",
+  "laromacrollacontrolajuvekolomuaniwoltemadeeconceicaosalvanospalletti",
+  "spallettileggeromajuveconkoloenicopuoitirarelepallatenickmetteapostotantecose",
+  "noncisiamocapitimaimancatodirispettoaitifosibremercercadiriprendersilajuve",
+  "raphinhashowilbarcellonanonsifermapiugraveegravea11sulrealmadrid",
+  "possiamovincerecontrochiunqueperlachampionscisiamokoloewolteleaderjuve",
+  "psgavalangaincoppadifrancia6golpervolareaisedicesimiokbresttroyesforza7",
+  "laromaèsparitagasptraditodadybalawoltemadeallatottifaladifferenzatiagogabrielpersostituiregilapoiendrickgattusoèilchinag",
+  "calciomercatonostopindiscrezionitrattativeeretroscenadel19dicembre",
+  "dafiorentinabolognaadatalantanapolileprobabiliformazionidelladomenicadiseriea",
+  "scossajuventus30lolimpicocontestalaromaspallettipuòancorasuccedereditutto",
+  "ilparitramilanecomofafeliceinterelaziodrammamariogilastagionefinita",
+  "ilcasorrahmanisquarcialavigiliadiatalantanapolisuldifensoreilbesiktasdiitaliano",
+  "difrancescofaunpassoindietroelasciailleccepersostituirloèfavoritoliverani",
+  "ilparmacrollagodeilsassuolo3puntiimportantissimilacuradaversafunziona",
+  "dezerbiperdealiverpooleprotestacitytrascinatodahaalandilpuntosullapremier",
+  "seriebilmodenasiprendelavettamantovaalfotofinishlempolirisorgedopo105giorni",
+  "romasvilarilrigorecambiasopotevaspaccarmilafaccialarbitromihadettochecèconfusione",
+  "anchealcomosonoviciniamariogilaguarisciprestoetornapiùforte",
+  "sivigliagarciaplazaobiettivilasquadrahaambizioneprocediamostepbystep",
+  "modenatonoliammetteprimogolstagionalefortunatosonocontentoabbiaaiutatolasquadra",
+  "carminegautieriromasconfittachepesalecceliveranisceltaintelligentenapolioggitigiochitanto",
+  "trevisaniattaccaallegridaesoneromadelaurentiishafattolapeggiorsceltadegliultimi20anni",
+  "serieciltrentomettepressioneabresciaecittadellachisaràilcampionedinverno",
+  "ascolipattigorihachiestolacessioneassolutamentenosulmercatosaremopronti",
+  "juventuskolomuanifelicediesseretornatosulrigoreerosicurodelgol",
+  "scherzettodellipsiaalborussiadortmunddemicheliscompattiesenzapaura",
+  "calciogritti15giorninonbuoninoncancellanoquantofattofinoradallaroma",
+  "juventusspallettiavolteabbassiamolivellonondevemaibastarciquantofatto",
+  "calcioromafischiataallolimpicodopolaterzasconfittaconsecutiva",
+  "lajuvebatte30laromaallolimpicocronacaefotomilancomotermina11alsassuoloilderbysalvezzaconilparma",
+  "seriearomajuventus03"
  ]
 }
