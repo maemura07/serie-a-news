@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:58:02.777Z",
+ "updated": "2026-12-30T20:41:13.567Z",
  "feedStatus": [
   {
    "name": "Gazzetta dello Sport",
@@ -12,21 +12,21 @@
    "name": "Corriere dello Sport",
    "tag": "altro",
    "ok": true,
-   "newItems": 30,
+   "newItems": 7,
    "filteredOut": 0
   },
   {
    "name": "Tuttosport",
    "tag": "altro",
    "ok": true,
-   "newItems": 26,
+   "newItems": 2,
    "filteredOut": 0
   },
   {
    "name": "TUTTOmercatoWEB",
    "tag": "altro",
    "ok": true,
-   "newItems": 20,
+   "newItems": 19,
    "filteredOut": 0
   },
   {
@@ -38,74 +38,170 @@
    "name": "ANSA Calcio",
    "tag": "altro",
    "ok": true,
-   "newItems": 3,
+   "newItems": 6,
    "filteredOut": 0
   },
   {
    "name": "Google News (Serie A 全体)",
-   "tag": "altro",
-   "ok": true,
-   "newItems": 16,
-   "filteredOut": 74
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Milan)",
-   "tag": "milan",
-   "ok": true,
-   "newItems": 2,
-   "filteredOut": 44
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Inter)",
-   "tag": "inter",
-   "ok": true,
-   "newItems": 4,
-   "filteredOut": 39
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Juventus)",
-   "tag": "juventus",
-   "ok": true,
-   "newItems": 11,
-   "filteredOut": 42
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Roma)",
-   "tag": "roma",
-   "ok": true,
-   "newItems": 0,
-   "filteredOut": 74
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Lazio)",
-   "tag": "lazio",
-   "ok": true,
-   "newItems": 1,
-   "filteredOut": 14
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Atalanta)",
-   "tag": "atalanta",
-   "ok": true,
-   "newItems": 2,
-   "filteredOut": 54
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Fiorentina)",
-   "tag": "fiorentina",
-   "ok": true,
-   "newItems": 6,
-   "filteredOut": 37
+   "ok": false,
+   "error": "Status code 503"
   },
   {
    "name": "Google News (Napoli)",
-   "tag": "napoli",
-   "ok": true,
-   "newItems": 1,
-   "filteredOut": 35
+   "ok": false,
+   "error": "Status code 503"
   }
  ],
  "articles": [
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/juventus-manchester-city-insiste-vuole-cessione-definitiva-ait-nouri-gennaio-2308493",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/juventus-manchester-city-insiste-vuole-cessione-definitiva-ait-nouri-gennaio-2308493"
+    }
+   ],
+   "titleKey": "juventusilmanchestercityinsistevuoleunacessionedefinitivadiaitnouriagennaio",
+   "club": "juventus",
+   "clubLabel": "ユベ",
+   "confidence": "medium",
+   "confidenceReason": "関心段階、交渉未確認",
+   "headline": "ユベ、マンチェスター・シティのアイト・ヌーリ獲得を検討。左SB補強へ",
+   "summary": "ユベンツスが左SB補強の対象として、マンチェスター・シティのラヤン・アイト・ヌーリに注目している。アルジェリア代表の左サイドバックは、イングランド代表エンツォ・マレスカ監督の下でプレミアリーグにおける出場機会を失っており、今冬の完全移籍または期限付き移籍が検討されている。マンチェスター・シティ首脳は完全移籍を望む方針。一方、ローマもエムソン・パルメイリらを含めた左サイドバック補強を視野に入れており、ユベはこのポジションで新戦力獲得を急いでいる。",
+   "publishedAt": "2026-12-30T20:27:31.000Z",
+   "addedAt": "2026-12-30T20:40:29.314Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/marotta-conti-donnarumma-costare-svilar-carnesecchi-2308307",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/marotta-conti-donnarumma-costare-svilar-carnesecchi-2308307"
+    }
+   ],
+   "titleKey": "marottafaicontiperdonnarummapotrebbecostaremenodisvilarocarnesecchi",
+   "club": "inter",
+   "clubLabel": "インテル",
+   "confidence": "low",
+   "confidenceReason": "スピネッリからの間接情報、推測段階",
+   "headline": "インテル、ドンナルンマ獲得で6月移籍検討。マロッタが交渉構想",
+   "summary": "インテルのプレジデント、ジュゼッペ・マロッタは6月の大型補強としてジャン・ルイジ・ドンナルンマ（マンチェスター・シティ）獲得を視野に入れている。現ゴールキーパー、マルティネス・ベラーノは失敗に終わったと評価されており、ドンナルンマはPSG時代の経験を持つゴールキーパーコーチ、ジャンルカ・スピネッリからも高く評価されている。マロッタはドンナルンマの獲得費用がシビル・マッシモやカルネセッキより安くなる可能性を指摘。マンチェスター・シティが降格の可能性や本人との関係悪化により、条件が緩くなる見込みを踏まえ、交渉を進める計画である。",
+   "publishedAt": "2026-12-30T20:15:01.000Z",
+   "addedAt": "2026-12-30T20:40:29.314Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/occhi-serie-bartesaghi-roma-unisce-corsa-difensore-milan-2308471",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/occhi-serie-bartesaghi-roma-unisce-corsa-difensore-milan-2308471"
+    }
+   ],
+   "titleKey": "gliocchidellaserieasubartesaghipurelaromasiunisceallacorsaperildifensoredelmilan",
+   "club": "milan",
+   "clubLabel": "ミラン",
+   "confidence": "medium",
+   "confidenceReason": "初期接触段階の報道",
+   "headline": "ローマ、ミランのバルテサーギに関心。サイドバック補強で初期接触",
+   "summary": "ローマがミランの若手サイドバック、ダビデ・バルテサーギの獲得に動いている。スポーツ・メディアセットの報道によると、ローマはすでに初期的なサウンディングを実施し、ローマへの移籍の可能性を探っている。アモリム監督のもとで出場時間が限定的なバルテサーギが、より多くの出場機会を求めて移籍を検討する可能性があるとみられている。同時にアタランタも当該選手に関心を示しており、ローマは競争相手との争奪戦に直面することになりそうだ。現段階では両クラブともの探り合いの段階である。",
+   "publishedAt": "2026-12-30T19:38:12.000Z",
+   "addedAt": "2026-12-30T20:40:40.530Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/napoli-de-bruyne-scappa-caos-addio-metabolizzato-numeri-dicono-2308458",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/napoli-de-bruyne-scappa-caos-addio-metabolizzato-numeri-dicono-2308458"
+    }
+   ],
+   "titleKey": "napolidebruynescappadalcaosaddiometabolizzatomainumeridiconoaltro",
+   "club": "napoli",
+   "clubLabel": "ナポリ",
+   "confidence": "high",
+   "confidenceReason": "交渉が最終段階と報道",
+   "headline": "デ・ブルイネ、ナポリからPSVへ。移籍手続きあと数日",
+   "summary": "ケビン・デ・ブルイネのナポリからPSVへの移籍が確定段階に入った。ナポリとPSVの交渉距離は極めて近く、基本合意金額が300万ユーロ強、ボーナスで200万ユーロとなる見通し。PSVは即座の獲得を望んでおり、デ・ブルイネ本人も6月待機ではなく直ちの移籍を希望している。ナポリでの2年間は、特に後半でアッレグリ監督の戦術システムにおいて不満が顕在化していた。デ・ブルイネは個人的な才能で複数の得点に関与しているものの、チームの得点力不足のなか、去就表明に至った。",
+   "publishedAt": "2026-12-30T19:30:44.000Z",
+   "addedAt": "2026-12-30T20:40:40.530Z"
+  },
+  {
+   "url": "https://www.tuttomercatoweb.com/serie-a/bologna-ricerca-centrocampista-continua-spuntano-nomi-payero-mukau-2308416",
+   "source": "TUTTOmercatoWEB",
+   "sources": [
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/bologna-ricerca-centrocampista-continua-spuntano-nomi-payero-mukau-2308416"
+    }
+   ],
+   "titleKey": "bolognalaricercadelcentrocampistacontinuaspuntanoancheinomidipayeroemukau",
+   "club": "altro",
+   "clubLabel": "セリエA",
+   "confidence": "medium",
+   "confidenceReason": "複数候補者を監視中の段階",
+   "headline": "ボローニャ、冬季市場でCM補強。ペイエーロら複数候補を検討",
+   "summary": "ボローニャはこの冬のメルカート窓でセントラルミッドフィールダーの補強を進めている。フェルガソンの長期離脱と、モーロ、エル・アッゾウジの状況未定が補強の背景にある。イル・レスト・デル・カルリーノ報道によると、ウーディネーゼやクレモネーゼでセリエAでプレーした経験のあるマルティン・ペイエーロ（28）に注目。パリFCが1500万ユーロのオファーで動いているモルテン・フレンドルップも候補だが、実現性は低い。またパルマとの枠組みの中でオルドーニェ（2002年生、アルゼンチン代表）の可能性も検討。リール所属のンガル・アイエル・ムカウ（22、ベルギー代表）も対象で、契約更新を望まないCM候補として、ナポリやアタランタも関心を示しているという。",
+   "publishedAt": "2026-12-30T19:26:04.000Z",
+   "addedAt": "2026-12-30T20:41:00.476Z"
+  },
+  {
+   "url": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/30-153593992/roma_ufficiale_il_rinnovo_di_hermoso_i_dettagli_del_nuovo_contratto/",
+   "source": "Tuttosport",
+   "sources": [
+    {
+     "name": "Tuttosport",
+     "url": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/30-153593992/roma_ufficiale_il_rinnovo_di_hermoso_i_dettagli_del_nuovo_contratto/"
+    }
+   ],
+   "titleKey": "romaufficialeilrinnovodihermosoidettaglidelnuovocontratto",
+   "club": "roma",
+   "clubLabel": "ローマ",
+   "confidence": "official",
+   "confidenceReason": "クラブ公式発表",
+   "headline": "ローマ、エルモーソ契約更新。2028年までの延長を発表",
+   "summary": "ローマはスペイン人DF マリオ・エルモーソの契約更新を公式発表した。新契約は2028年までで、さらに1年の延長オプションが付与される。同選手は2024年夏にアトレティコ・マドリードから加入し、以来全競技を通じて68試合9ゴルを記録している。延長オプションは、エルモーソが一定数以上の出場試合に達した場合に自動的に2029年までの契約延長が確定する仕組みとなっている。",
+   "publishedAt": "2026-12-30T17:43:30.000Z",
+   "addedAt": "2026-12-30T20:41:08.921Z"
+  },
   {
    "url": "https://www.tuttomercatoweb.com/serie-a/riparte-vitinha-cagliari-avanti-prova-parma-sabato-genoa-sardegna-2308333",
    "source": "TUTTOmercatoWEB",
@@ -155,6 +251,14 @@
     {
      "name": "Tuttosport",
      "url": "https://www.tuttosport.com/news/calcio/serie-a/genoa/2026/12/30-153589491/lucca_al_genoa_de_rossi_l_ho_voluto_fortemente_per_me_forte_gente_di_calcio_ha_detto_/"
+    },
+    {
+     "name": "TUTTOmercatoWEB",
+     "url": "https://www.tuttomercatoweb.com/serie-a/genoa-prime-parole-lucca-felice-indossare-maglia-club-antico-italia-2308472"
+    },
+    {
+     "name": "ANSA Calcio",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/genoa-ufficiale-lucca-spero-di-trascinare-i-tifosi_ec6690d2-d964-4dfd-91fa-d24d269bc7c2.html"
     }
    ],
    "titleKey": "luccaegliinsultisuisocialderossidifendelasceltalhovolutofortemente",
@@ -948,12 +1052,16 @@
     {
      "name": "Sky Sport",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGNKSHY5T0ZJV1JzMFRILUF1amFPVUdLRG8tZ3hid3NiNDQ2S0hDbEMwYlpfWGQ3VlBUcVRQbWlHTzFBMVFucFdVVzhzeVhfVjhDckpSb1ZwaUZ1cWRSR0RyZTdnSXlmNDJGQWZubS1zOU40aVl0OWlwdGg3Q3BXS2NQUlhYYUU?oc=5"
+    },
+    {
+     "name": "Corriere dello Sport",
+     "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/30-153593891/roma_come_i_tifosi_del_valencia_stanno_commentando_l_affare_dovbyk_che_botta_e_risposta_con_i_romanisti/"
     }
    ],
    "titleKey": "valenciaoffertaallaromaperdovbykprestitogratuitocondirittodiriscatto",
    "club": "roma",
    "clubLabel": "ローマ",
-   "confidence": "medium",
+   "confidence": "high",
    "confidenceReason": "バレンシア側からのオファー段階",
    "headline": "バレンシア、ドヴビク獲得へローマにオファー。無料レンタル＋買取条件",
    "summary": "バレンシアがローマのウクライナ代表FWアルテム・ドヴビクの獲得に向けてオファーを提示した。条件は無料レンタルの上、買取オプション付きというもの。ドヴビクは昨季ジローナでの活躍後にローマに加わったが、今冬の出場機会をめぐり新天地への移籍が検討されている。",
@@ -1169,12 +1277,16 @@
     {
      "name": "TUTTOmercatoWEB",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1dJNTJoMFBMUWQ1TUU2STF1Q2ZWenc2YzhOQ3J2dlY5bGdMVFpKa25VSDVBM2JrMmNjajZNcjJYU2oxR0taMGZCSVFKQTVhdTdIUHFiUy1RVWRveUZuSWI2VEpxREVpZVdELVkwNm82Mm5rcjBLREU4QlhmN2JKb2IyUmxJa2pSXzItNUJDTnZnb3FlbEZlek13?oc=5"
+    },
+    {
+     "name": "Tuttosport",
+     "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153590357/ve_lo_ricordate_stese_la_juve_allo_stadium_in_champions_ora_l_ennesimo_prestito/"
     }
    ],
    "titleKey": "ilflopelbilaltourè31milionidieuropertreprestitiintreanniforsequattro",
    "club": "atalanta",
    "clubLabel": "アタランタ",
-   "confidence": "medium",
+   "confidence": "high",
    "confidenceReason": "過去3年のレンタル実績評価",
    "headline": "エル・ビラル・トゥーレ、3年間で3度のレンタル。3100万ユーロの補強失敗",
    "summary": "アタランタが3100万ユーロで獲得したエル・ビラル・トゥーレが補強として機能していない。3年間で3度（もしくは4度）のレンタル移籍を繰り返している状況が浮き彫りになっている。同選手の有効な出場機会の創出に失敗しており、クラブの投資判断の是非が問われている。",
@@ -6183,257 +6295,9 @@
    "summary": "イタリア代表U-17チームの関係者ジョバンニ・ガッリがセリエAを論じた際、ミランのエンドリック獲得検討について言及。ガッリは「エンドリックは優秀だが、ミランには1～2年で彼に並びうる才能がいる」として、自社ユースのシセを推奨した。同氏は「国内育成タレントを活用する勇気が必要」と指摘し、スパレッティ体制下のミラン構想における青田買いより育成路線の重要性を主張した。",
    "publishedAt": "2026-12-17T18:11:49.000Z",
    "addedAt": "2026-12-17T18:54:30.108Z"
-  },
-  {
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/sconfitte-risse-e-figuracce-la-crisi-infinita-del-napoli-e-di-allegri_85d5e895-bdee-4273-aa03-5a290a19650b.html",
-   "source": "ANSA Calcio",
-   "sources": [
-    {
-     "name": "ANSA Calcio",
-     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/sconfitte-risse-e-figuracce-la-crisi-infinita-del-napoli-e-di-allegri_85d5e895-bdee-4273-aa03-5a290a19650b.html"
-    }
-   ],
-   "titleKey": "sconfitterisseefiguraccelacrisiinfinitadelnapoliediallegri",
-   "club": "napoli",
-   "clubLabel": "ナポリ",
-   "confidence": "high",
-   "confidenceReason": "会長指示報道、試合予定明確",
-   "headline": "ナポリ、危機打開へ集中練習。アッレグリ監督の進退が懸念事項に",
-   "summary": "ナポリが一連の敗北と内紛を受け、危機的状況に直面している。デ・ラウレンティス会長はアタランタ戦に向けた集中練習を命じ、チームの立て直しに動いている。コッパ・イタリアでの敗退とダービーでの負傷トラブルにより、アッレグリ監督の進退が焦点化。同クラブは優勝争いから脱落しており、即時の成績改善が求められている状況。",
-   "publishedAt": "2026-12-17T18:11:21.000Z",
-   "addedAt": "2026-12-17T18:54:30.108Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/lecce-inter-convocati-francesco-out-gandelman-scelta-gaspar-2304781",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/lecce-inter-convocati-francesco-out-gandelman-scelta-gaspar-2304781"
-    }
-   ],
-   "titleKey": "lecceintericonvocatididifrancescooutgandelmanlasceltasugaspar",
-   "club": "altro",
-   "clubLabel": "セリエA",
-   "confidence": "official",
-   "confidenceReason": "招集名簿・公式発表",
-   "headline": "レッチェ、インテル戦招集名簿発表。ガスパルは回復、ガンデルマンら出場不可",
-   "summary": "レッチェのエウセビオ・ディ・フランチェスコ監督は、18日に行われるインテル戦（20時45分キックオフ）の招集名簿を発表した。ディ・フランチェスコは試前会見でガスパルについて「筋肉の問題があるが楽観視している」と語っており、同選手は招集メンバーに含まれた。一方、ガンデルマン、ベリシャ、イリチ、ピエロッティ、カバらは怪我のため除外された。レッチェはディフェンダー、ミッドフィルダー、フォワードにおいてそれぞれ複数の選手を招集している。",
-   "publishedAt": "2026-12-17T17:45:00.000Z",
-   "addedAt": "2026-12-17T18:54:54.953Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/milan-attenzione-all-ipotesi-kalimuendo-cagliari-aumenta-pressing-camarda-2304585",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/milan-attenzione-all-ipotesi-kalimuendo-cagliari-aumenta-pressing-camarda-2304585"
-    }
-   ],
-   "titleKey": "milanattenzioneancheallipotesikalimuendoilcagliariaumentailpressingpercamarda",
-   "club": "milan",
-   "clubLabel": "ミラン",
-   "confidence": "medium",
-   "confidenceReason": "交渉進行中で未確定",
-   "headline": "ミラン、エンドリック獲得へ積極展開。カリムエンドを代替案検討",
-   "summary": "ミランはエンドリック獲得に向けて強気で交渉を続けており、会長カルディナーレがCEOクロッシェに加速を指示している。モウリーニョ監督は抵抗姿勢を示しているが、ミラン幹部は高額条件での獲得可能性を信じている。ただし確実性が不透明なため、ノッティンガム・フォレストのカリムエンド獲得も代替案として検討。同時に若手ストライカー・カマルダについてはカリャリが圧力を高めている。",
-   "publishedAt": "2026-12-17T12:30:12.000Z",
-   "addedAt": "2026-12-17T12:44:20.230Z"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjI3VXZ4blpvMk1TaU96blRBSUhDS2RNQnJWS3lCNWdtVVUyaW81bE85c09JT2plT3FzMDYyTUMtMUlGcDZ0OGFqYWZvMmJNWjJuVF9ya3daS3VwOGRYRXdvQ1p3VUZfcFhkMVFzUXhZOVp3S0pTTHdGRlFNTGhPNkRlZDNJcWJHUzNOYTZwd1NGbHhmazhRQVdwaGwzeDVV0gGmAUFVX3lxTFBJdU5UdXJsYm0teVR6WHRsT0d2VGtQYmxvaFhTbThEYU9CejVMN2xUREtrZ21RV2RGV2luZUNDcWV3TXdFR2t6dzdOWEtnWG4xTXlXcTF2NldjSFk0OHA5WG55aFZ5LWd3NldDUDFnck5rYzV4N3U2cWZDRTA5QUN1ZlZHOFRkZ3p5SzJiRmxXNjd1eUlUOGttV014dE5pZVAxZGI2Y2c?oc=5",
-   "source": "La Gazzetta dello Sport",
-   "sources": [
-    {
-     "name": "La Gazzetta dello Sport",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjI3VXZ4blpvMk1TaU96blRBSUhDS2RNQnJWS3lCNWdtVVUyaW81bE85c09JT2plT3FzMDYyTUMtMUlGcDZ0OGFqYWZvMmJNWjJuVF9ya3daS3VwOGRYRXdvQ1p3VUZfcFhkMVFzUXhZOVp3S0pTTHdGRlFNTGhPNkRlZDNJcWJHUzNOYTZwd1NGbHhmazhRQVdwaGwzeDVV0gGmAUFVX3lxTFBJdU5UdXJsYm0teVR6WHRsT0d2VGtQYmxvaFhTbThEYU9CejVMN2xUREtrZ21RV2RGV2luZUNDcWV3TXdFR2t6dzdOWEtnWG4xTXlXcTF2NldjSFk0OHA5WG55aFZ5LWd3NldDUDFnck5rYzV4N3U2cWZDRTA5QUN1ZlZHOFRkZ3p5SzJiRmxXNjd1eUlUOGttV014dE5pZVAxZGI2Y2c?oc=5"
-    },
-    {
-     "name": "Sky Sport",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1NmN2xmRGhFekpIcF91M2E3TE5EWnZrcWhhWXN5ZmxVbTd5Yko3RndGNnM3T2JWT3k2a2F1bGxCNVQ0Q09WZ0FSZ21PQnAzcnE2Tk1jTjFtbE1BUnFQOFJnSml4UElMWUFldjZVMXY1YldEUlNzTVRxcXRuTTBBcE9HMzJZdTlJQ1lmcVUtUFFSX1h5eUN5MnBn?oc=5"
-    }
-   ],
-   "titleKey": "lumorenerodiadlilruolodiranieriicostidellesoneronapoliconallegriancheabergamopoi",
-   "club": "napoli",
-   "clubLabel": "ナポリ",
-   "confidence": "high",
-   "confidenceReason": "見出しのみで本文確認不可",
-   "headline": "ナポリ、アッレグリ監督でアタランタ遠征へ。ラニエーリ就任前の対応",
-   "summary": "ナポリはアッレグリ監督のもとでアタランタ戦に臨む見通し。デ・ラウレンティス会長の機嫌が悪くなっており、ラニエーリ監督就任の準備が進む中での複雑な状況にある。エスオネーロの費用負担問題もあり、監督交代の判断が焦点となっている。",
-   "publishedAt": "2026-12-17T12:27:26.000Z",
-   "addedAt": "2026-12-17T12:44:20.230Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/inter-senso-rinnovare-calhanoglu-regia-impone-scelta-coraggiosa-2304678",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/inter-senso-rinnovare-calhanoglu-regia-impone-scelta-coraggiosa-2304678"
-    },
-    {
-     "name": "Gianluca Di Marzio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEVJNll3SjJxLVVqMlpoWS1yVGhoYnEwNWlsM0pva0pCMk14eWlmZDlQYVhpQjJpbGFhX2NObkNmcU8yVHMyRFV3VUp2dTJjY1R0QUZEYVFwd1dhQnp3WS0yOUF2ck4wRDd6YmVnQTNmSlpISE5qY1FOWGI1dVVoODY4Wmw2RUhyczJPMWVMazFkVkZkTjYwTUtEdW9odFMwblpJR2wzY1J2SS1TVXQ3UUZiYw?oc=5"
-    }
-   ],
-   "titleKey": "interhasensorinnovarecalhanogluilfuturodellaregiaimponeunasceltacoraggiosa",
-   "club": "inter",
-   "clubLabel": "インテル",
-   "confidence": "high",
-   "confidenceReason": "交渉中・契約更新検討段階",
-   "headline": "インテル、カルハノールの契約更新検討。新レジスタ投資か継続か",
-   "summary": "インテルがハカン・カルハノールの契約更新交渉を進めている。トルコ人ミッドフィルダーの現在の契約は2027年6月30日が満期で、ここ数週間で基本給を減らしボーナス比率を高める形での更新に前向きな姿勢を見せている。ただし、近年の怪我で複数試合を欠場していることから、クリスティアン・キヴのテクニカルスタッフは、ジェリンスキー、スタンコビッチ、スチッチら別の選手肢も検討している。インテルは32歳で再発性の怪我を抱える選手との継続を優先するか、夏に高レベルの新レジスタに投資するか重要な決断を迫られている。",
-   "publishedAt": "2026-12-17T12:23:00.000Z",
-   "addedAt": "2026-12-17T12:44:46.548Z"
-  },
-  {
-   "url": "https://www.tuttomercatoweb.com/serie-a/nero-bianco-juve-spalletti-parlera-vigilia-sfida-roma-2304675",
-   "source": "TUTTOmercatoWEB",
-   "sources": [
-    {
-     "name": "TUTTOmercatoWEB",
-     "url": "https://www.tuttomercatoweb.com/serie-a/nero-bianco-juve-spalletti-parlera-vigilia-sfida-roma-2304675"
-    },
-    {
-     "name": "Tuttosport",
-     "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/19-153400191/roma-juve_diretta_formazioni_e_risultato_in_tempo_reale_spalletti_contro_gasperini_senza_yildiz/"
-    }
-   ],
-   "titleKey": "piùnerochebiancojuvespallettinonparleràallavigiliadellasfidaconlasuaexroma",
-   "club": "juventus",
-   "clubLabel": "ユベ",
-   "confidence": "official",
-   "confidenceReason": "試合予定・監督方針は公式",
-   "headline": "ユベ、スパレッティ監督が試前会見実施せず。ローマ戦へ異例の対応",
-   "summary": "ユベのルチアーノ・スパレッティ監督は、土曜夜20時45分にオリンピコで行われるローマ戦の前夜会見を開催しない。スパレッティはモンツァ戦前も会見を開いていないが、ユベは通常シーズンを通じて試前会見を頻繁に開催するクラブ。この判断が注目される背景には、直近のモンツァ戦での2-1敗戦とアリアンツ・スタジアムでの観客による抗議がある。敗戦でローマとの勝ち点差は9ポイントまで広がった。スパレッティはローマで2度指揮した過去があるが、会見がないため彼の言及は聞かれないことになる。ユベは2026年の最後の公式戦をこのダービーで迎え、1月3日のボローニャ戦へ向かう。",
-   "publishedAt": "2026-12-17T12:15:19.000Z",
-   "addedAt": "2026-12-17T12:44:46.548Z"
   }
  ],
  "seenUrls": [
-  "https://www.tuttomercatoweb.com/serie-a/sarri-atalanta-mjallby-conference-league-dichiarazioni-conferenza-stampa-2304633",
-  "https://www.tuttomercatoweb.com/serie-a/lecce-francesco-risponde-fischi-sassuolo-servirebbe-sostegno-fiducia-2304741",
-  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/summit-mercato-casa-milan-endrick-kalimuendo-nomi-tavolo-2304762",
-  "https://www.tuttomercatoweb.com/serie-a/lazio-gattuso-per-neanche-serie-c-migliori-mondo-2303373",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmgxbzNfMHliTXVyVlJBaTlmSUJXTFFFZFBKQmxoRjQzVW55SnQzU2t2eEFZMGEzbEkyR3JUeDlTRmhPdnFpVTdYRFg0UDJTcmdJZ2tsc21ycXNULWY2VXlDeHc0LVp0SVpjeUNUb2k2OEE0VGhEbXY1RTNFQmI5eFk1YkQzQkI3ZVNsZXlodDVYWFJKaXlZc0pVbDVYU0pCaUxiR3JNTmc?oc=5",
-  "https://www.tuttosport.com/news/calcio/serie-a/lazio/2026/12/13-153270112/gattuso_risponde_a_gasperini_mano_netta_si_vede_bene_lazio_la_festa_a_-1/",
-  "https://www.tuttomercatoweb.com/serie-a/lazio-rovella-cauto-salvezza-1-qualcosina-leicester-e-2303365",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/13-153268498/gattuso_si_gode_la_lazio_e_non_risponde_a_gasperini_sull_arbitro_se_lui_l_ha_vista_in_un_altro_modo_va_bene_/",
-  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/gasperini-annullare-il-nostro-gol-e-da-criminali-del-calcio_5c335910-275d-41b2-8de1-e7dc0ec87650.html",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVlVaDQ1X0xsMXU5UWVPT0RJVjRtd2JiRXpZVnlSN0hnbnZrVVNFV2gzeUx1SUoyQ05QVUxlUE41clR1Sy1PeEkyZUtVZkpHc0RiT0RNeUlSS1Z6bU5HcVZhUWE3WnJWemNyVFpHam8tZlZxaVBITGlKZlZxQS1KdjRrU2NsOGtDX0hKMGVpNl83OGZXb1hV?oc=5",
-  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-lazio-gattuso-1-dalla-salvezza-poi-guarderemo-avanti_39ed20d0-80b0-40d6-82fa-0ca85294f9c7.html",
-  "https://www.tuttomercatoweb.com/editoriale/de-laurentiis-difenda-allegri-giugno-scommetta-alvini-galliani-conosce-calcio-milan-real-psg-impari-2303118",
-  "https://www.tuttomercatoweb.com/serie-a/lukaku-finita-fenerbahce-via-prestito-gennaio-juventus-osserva-2303366",
-  "https://www.tuttomercatoweb.com/serie-a/roma-resiste-candidatura-gittens-spunta-l-idea-carreras-2303319",
-  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/serie-a-lazio-roma-2-1-diretta_3f9d8680-b893-492f-8446-e3c88000071c.html",
-  "https://video.gazzetta.it/video-leao-a-che-tempo-che-fa-ibrahimovic-avrei-voluto-giocare-piu-anni-con-lui/27d763cd-66ca-463a-92f7-bb6ba2477xlk",
-  "https://www.gazzetta.it/Calcio/Serie-A/Milan/29-01-2024/milan-giroud-e-i-rigori-leao-si-offre.shtml",
-  "https://www.gazzetta.it/calcio/squadre/monza/notizie/29-01-2024/monza-palladino-siamo-stati-impeccabili-empoli-ci-ha-fatto-riflettere-galliani.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/29-01-2024/fiorentina-inter-i-voti-gazzetta-sommer-7-nico-gonzalez-4-5.shtml",
-  "https://www.gazzetta.it/Calcio/altri-campionati/29-01-2024/serie-c-torres-che-batosta-a-carrara-padova-e-cesena-non-rallentano.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Inter/28-01-2024/fiorentina-inter-la-moviola-bastoni-ranieri-il-rigore-ci-stava.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Inter/28-01-2024/inzaghi-allegri-non-ho-visto-maleducazione.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Inter/28-01-2024/fiorentina-inter-0-1-gol-di-lautaro-martinez-sommer-para-un-rigore-a-nico-gonzalez.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Lazio/28-01-2024/lazio-napoli-le-pagelle-lobotka-tra-i-migliori-con-6-5.shtml",
-  "https://www.gazzetta.it/calcio/squadre/monza/notizie/28-01-2024/monza-sassuolo-le-pagelle-gazzetta-carvalho-da-7-ferrari-da-5.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Napoli/28-01-2024/mazzarri-zielinski-e-osimhen-diano-il-massimo-altrimenti-fuori-dopo-20.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Sassuolo/28-01-2024/sassuolo-dionisi-chi-ha-esperienza-deve-dare-di-piu-nuovo-modulo-l-ho-provato-ieri.shtml",
-  "https://www.gazzetta.it/Calcio/coppa-d-africa/28-01-2024/coppa-d-africa-i-risultati-guinea-equatoriale-guinea-0-1-ora-egitto-rd-congo.shtml",
-  "https://video.gazzetta.it/video-donnarumma-festeggia-la-vittoria-di-sinner/5cef2555-dac5-4eec-a848-68918f5fbxlk",
-  "https://www.gazzetta.it/Calcio/Serie-A/Verona/28-01-2024/verona-frosinone-le-pagelle-gazzetta-suslov-6-5-kaio-jorge-7.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Lazio/28-01-2024/lazio-napoli-0-0-le-occasioni-migliori-per-i-biancocelesti.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Genoa/28-01-2024/genoa-lecce-le-pagelle.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-B/Sampdoria/28-01-2024/serie-b-cittadella-sampdoria-1-2.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Verona/28-01-2024/verona-baroni-il-pareggio-e-positivo-la-squadra-ha-dato-una-risposta-importante.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Bologna/28-01-2024/milan-bologna-fenucci-interviene-primo-rigore-molto-dubbio.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Frosinone/28-01-2024/frosinone-di-francesco-era-una-gara-insidiosa-soddisfatti-del-punto.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/28-01-2024/fiorentina-inter-le-probabili-formazioni-diretta-serie-a.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Lecce/28-01-2024/lecce-d-aversa-sconfitta-c-e-rammarico-dopo-il-primo-tempo-manca-lucidita-mentale.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/28-01-2024/lazio-napoli.shtml",
-  "https://www.gazzetta.it/calcio/squadre/monza/notizie/28-01-2024/monza-sassuolo-1-0-gol-di-colpani.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Verona/28-01-2024/verona-frosinone-1-1-gol-di-suslov-e-kaio-jorge.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Genoa/28-01-2024/genoa-gilardino-siamo-riusciti-con-grande-atteggiamento-e-spirito-a-ribaltarla.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Genoa/28-01-2024/genoa-lecce-2-1-retegui-e-la-rovesciata-di-ekuban-fanno-volare-il-genoa.shtml",
-  "https://www.gazzetta.it/calcio/squadre/monza/notizie/28-01-2024/tappo-live-monza-sassuolo.shtml",
-  "https://video.gazzetta.it/de-rossi-sinner-ci-fa-sentire-orgogliosi-di-essere-italiani/801548b6-ee93-4781-b755-9dda1d073xlk",
-  "https://www.gazzetta.it/Calcio/Serie-A/Genoa/28-01-2024/alle-12-30-genoa-lecce-gilardino-punta-sulla-coppia-retegui-gudmundsson.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Bologna/28-01-2024/orsolini-mi-mancava-segnare-al-milan-maignan-e-forte-non-l-ho-guardato-negli-occhi.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Napoli/28-01-2024/matri-sgancia-la-bomba-osimhen-potrebbe-andare-alla-juve.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Milan/28-01-2024/loftus-cheek-anche-con-sarri-facevo-tanti-gol-perche-mi-trovo-bene-in-questo-ruolo.shtml",
-  "https://video.gazzetta.it/video-de-rossi-squadra-di-banditi-mi-piace-come-slogan/4519124f-faf8-4515-a2ee-40a627591xlk",
-  "https://www.gazzetta.it/Calcio/Serie-A/Roma/28-01-2024/de-rossi-sabatini-un-rapporto-speciale-che-non-si-spezza.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Roma/28-01-2024/salernitana-roma-de-rossi-dybala-e-al-100-su-sinner.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Milan/28-01-2024/milan-loftus-cheek-ora-e-un-leader-gia-5-gol-fatti.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/28-01-2024/pronostico-lazio-napoli-per-sarri-e-mazzarri-spareggio-champions.shtml",
-  "https://video.gazzetta.it/fiorentina-inter-probabili-formazioni-centrocampo-inedito-per-inzaghi/6f38d4ab-fc27-469e-a544-a5a971a70xlk",
-  "https://www.gazzetta.it/Calcio/Serie-A/Inter/28-01-2024/asllani-frattesi-la-grande-chance-nella-notte-in-cui-l-inter-puo-tornare-prima.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/28-01-2024/carlo-conti-fiorentina-vola-con-beltran-nel-calcio-serve-la-serenita-di-sinner.shtml",
-  "https://www.gazzetta.it/Calcio/28-01-2024/gigi-riva-un-rosario-di-gol-nella-prima-domenica-senza-rombo-di-tuono.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Juventus/28-01-2024/sacchi-juve-manca-qualita.shtml",
-  "https://www.gazzetta.it/calcio/squadre/bari/notizie/28-01-2024/tifosi-del-bari-in-rivolta-dopo-l-ultimo-ko-de-laurentiis-vattene.shtml",
-  "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/28-01-2024/fiorentina-inter-dazn-o-sky-sport-dove-vederla-in-tv-e-in-streaming.shtml",
-  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/26-153519017/roma_dorgu_ha_gi_indossato_la_maglia_giallorossa_il_retroscena_con_dybala/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/26-153518732/dove_vogliono_vivere_de_bruyne_e_la_moglie_dopo_napoli_il_limburgo_tra_natura_borghi_e_tanta_privacy/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/26-153518097/marotta_e_la_frecciata_a_scaroni_dopo_le_elezioni_figc_avevamo_un_accordo_poi_/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/26-153517990/tiago_gabriel_il_gioiello_del_lecce_piace_a_mezza_europa_dal_milan_al_benfica_conoscete_tutta_la_sua_storia_/",
-  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/2026/12/26-153518080/lukaku_senza_pace_pronto_a_lasciare_la_turchia_ecco_dove_potrebbe_andare_e_no_non_sono_top_club/",
-  "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/26-153517526/dove_vedere_avellino-juve_stabia_in_tv_dazn_o_prime_video_orario/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153517170/taylor_svela_i_segreti_della_lazio_gattuso_si_butterebbe_nel_fuoco_poi_svela_i_retroscena_della_loro_litigata/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507440/countdown_roma_wesley_a_tutto_gas/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/",
-  "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/26-153507950/ansia_dimarco_il_28_il_verdetto_linter_ha_i_big_da_gestire/",
-  "https://www.tuttosport.com/news/calcio/calcio-estero/liga/2026/12/26-153519319/flick_carica_il_barcellona_e_fissa_l_obiettivo_per_il_2027_senza_dubbio_la_champions_league/",
-  "https://www.tuttosport.com/news/calcio/2026/12/26-153518101/super_lazio_dominio_premier_real-bara_in_top_5_la_juve_ecco_le_50_rose_pi_preziose_al_mondo/",
-  "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/24-153503487/calciomercato_juve_da_zhegrova_a_douglas_luiz_e_il_futuro_di_ekhator_c_un_incastro_ragionato/",
-  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/juve-per-milik-vacanze-di-natale-a-dubai_a0eb5d6c-f410-42b6-ba52-1c7ad7a0d094.html",
-  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQklGUlZSQ3JUYU5oU3NuMmg3RTNWcFducW44Sk51bnBvRnUxUnVMUVVVUzR2SnNXRmg0bTZ4VklOWnotbjNuQ2VsNHRFZEZVVTFaejZ0V1VtM3F0T0I1S19SMXlhMWoyWG5sWERHUXpMaWZCTEpJYVVrWU1MenZxUFlIc2hwUEVBUDY2cHQxTmNidlBMczJEbTUxQ2NvVDZmZWlYS0phalh2dDFTbXkwbWY5UmowOVpaUjBTajloZUxuYjltU0Utc19fS2Z3NmhiTkFqS1c2d0E2SEp4dzd2bVhmMDYzUlFYeUNUeXp0eklodw?oc=5",
-  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQV2NzMEwxckF5bldfV0h4dC1HdUxORG9EVDZacGl1ZWtnV3pNWjZxU2xXNVJyM3Z5U05GNUR3Ti1Ncy1UeEtWX1JUOU5GOEhFNVB0dWFVeG05YWNxS1FYSUhjVWNTRXE4MUh0c2xpbnVTMF9VOERhVmJPaVVTUkJESkJER0VYcGF2b1pxcWJqNkpnTm5lTlQyZFhTY01zUE01akpNVU5nTDRIN25UdEpaZ1RhQ3dPQ2k3M3Z3OGtEVXFQaWdXZWtqMS1WQ2J3YXd2VHhTNENfU3F4Y0k0TF9pSWN1N1VEcF9HeGF0dGVhUjNONGJSdXBzSHp5alBCbTVfZnZpRU00R2NLck3SAZACQVVfeXFMUFBqVjdxUVFtN3YxQkRReElxa0dRNFMyYXFfT1VrQUZzelJQanN3OUJ6cTl1QUFaVUJ4cjVUX1FHVEN1aHZhRTZPeVppdDZpbW1VaTZ2bXdhcUFPRWhReUFYa3o4X1ZSYnB5ZGdHSzAyN242QkhWdDMzNUFDMmI1U19GQlV6QzFKZ1JNQ0gwZzdlaFBCVElsejNNd3dWTGo0cjllM2NhMFdKM2RQbjdTaFZaNk5iRnplRWhLci1zNTVkcDh1Qm9uSXVPamgtWlRuZHVBVGpTcDlXNWVBc21aeWtXMjBmQTRSNXFmYWFkcEdUd3lJRERvNGdVazk2TTlhX1hOZGppZ1ZESXp2cDhwWUw?oc=5",
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzRYczJBYWtJd095Xzh1cXRsek9PZmNkQUVGaURDcmNDUVpUZ0M1UDcyLXFVNVA1WU1hR2pZTVBCei1fQ2JMTEJFZXV5cnhBOU81a1hmQktIR3hLSnVlbHZHalgwRG80ajAzaDJPdDVzM3FTdjdPUXFjOFF6SFhLallqN1dCWjMzMEgtX2ZQRi1VLUVUSVp2emdvdkpGOVNSNW53dVpMZjZhdjBDYlVuNnkwOA?oc=5",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejFIRjU0eUJGX2RkSnpWRjJTanlRS1FBQ1hESllQX294dVpxcGoyalppcXJFaHp4R0tYZUY1MmMzU1JQTTZGU0N2VVFwN2J0d1BTMVFmYjVqTmsxaXhnZ2NvS1pmY0VfbUNZRUhVdEo1N3FINl9mR1lsb2NjaHNPZzBtODBuQVZHTndtZHpMMGh2aXF6M1RZQVVaVmU?oc=5",
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMjRhanI3bHBKckt4QWN2cHlGTXB1WEpzaWcyVTlPdzV2c2dfQWdRSEpfbzk2azhRRGcyQ0dJYlhfcjlMUDB4RVpxYTJTWDNRQjBwRm5ISG9ZSWpXXzBQcXRoeFhmZ0ZZMlItd3BlYS1YUktLbHkxSnh3OGlYaWhjVFFXMHR6Q1FPZmpEZ0xGMXRUczZKMTFqZjJBVU1tckd5Znc2cVhvNXVmV0lRdTVfNlJaUXJzMG5nWm1xQlRRM3YxMEVRUC1DTFk5ZVZBc21UVngyaTNR0gHbAUFVX3lxTE9PYkJmLTJPN3NidktXUHA4NklqMmQ0NUF0RTYzcTdOc1FwU3BvZUtObkpNMWlOaEdXa0lrczdoSFd1NEJ3ejBGcTBHLTZQeGVmRG1fbzhENWY1YmVfXzVQalZLVEtuR0hhY0QxLWhKdE8zeUpqY0VjMVFfbUU0ejJXSUJkd3ZDdmgzM0QzNXl5RkVtSEpWa1c3UDN2X293U3FqNlU4NTlLcGlQQ0FRTVlMbHFjdmU4UmE3amhuLWxwYldRQlBEbTBORHFxbkI5RU5KOU1ERng0LUQwbw?oc=5",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEVZLTBoWHQ4LWlFak40YlFOWnY4Ymp1VzVHcVhteG1BQTVKOV9YQzlkY0FURUNXUGlVUWlINzBORGpVOTlzeV80bGRxblZQT0tUMDBGazl2MTZLRHRLaUhRMTFXTlpnZTZRYlkyR3Q4NHJhTnMzM0V3UDh1R1B4blRtTXBxeFR5RFBMWVdublNLWEk1enc?oc=5",
-  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcTI2UTZxVlRwX0UzOVk1eTJmRm5BbzZLZU1tZG5nQXdNNm1Xb0tOSGVhM0NtRnJoRFpJYnh1ZUMxbmFvell3RWJBSHFjNzVoeUpEazNWTGV3eDEySVhPallxalI4X1FzT0NSdHFlcm1pRE5QZURKamxPQWJhOTd5eHlGeGwxaHlHS29FT05uYVZXQzdlR2tOekdnR3E2cnZmS0lxSEZPYWphdUlqdVdsTy1OcU1UXzNXazBFZ0s4UEFYYnZySXUxcHlOdnI4OEhtOThfWXdMWXZnR25XeENaX2xNeVR2bVROVFpJMm5BdXFtRExyLWc?oc=5",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXBtSjh4eU9UeDFVelYtQnB3WlIydlVkdjhtRnpYeEVYRzhkUFNIdzdjYkdqT2tCSmwzeXNaZm1Oc2paMjl1b1FIV014QUtnVXJybG1Kc2wzM0J2UEJhMW1SRC1SYmNqMFNzb2VmYmJhT1JLQk5GR1NVOElfY1RTNFNvb2NJQzROZGpNYnU1TW16N1hWQUVaM3RXUTdwYnVCNVltZmxrRWw?oc=5",
-  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTRnRHI2OE5YOUk5Y0FvNk9NbzhtZmtVZnNmTVZOOGp1cEZUZ3Z0UWtqT1NsRUlVVTljZ2tMdklNRHFoZy1QWkZGQjdjRWxfNXRkMUQ4bDlWN0d4QTN4YVBnc1Ryb3ZkaDNHOWVFXzVnalE5ckxjdlAyelFlRHJ6T1dpWnVHc0otNEVUWmFzZFBvS0ZvZnZjaG1oZjUtNXdXbEtiTHlsSzFYUktIdnVOdUp3ZmhzT0tfS1Q5LWszdmJkUkpwdi1VRkpwdGtkU1BERkVjSUc0S19hUFBPdUFiaWpzQTRGZHJ5T1E?oc=5",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNEdfb2lTQjc1NUZXX2FieE55UWMyNE5rS3c1ZFY0eDFUcmFTWi1BaWRhNU5SWGlHSEFtMmw3U2JhRk9Vcl9iSWVKODM0ZVJ0aVIyeFp5NFRjeVZQRG1YWGxTZXlmWGdpNTkyQkNuZlNEeHJpVkdQdFBnWlZ3Z3MwTXAzT3h1VDk5MVBxSw?oc=5",
-  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGVuOThuTmZ2UC1aMzEyczBKb2w2bkYzZ3UtNHNzN3JOWjF5c0lkT2V1b1FqLUs4MEY0aWlJa2FHTWJDenI2T0lSRjdHNmh3WjhhOEtaXzYtM2xZT2JsdFhxUTd0dllGR3hLcmRBY1Q3WDJQWWc5YVZZdlNvZGxVcVlYZG5lYU9uMEx5NFhkVktwdVBBcEsxd1dKWkVMVTJwM0NfbDdHal9oS0VjcHlFdXJzc2dvS2JrVTZEQjhsOUFwaVZidGpPUmY5WUJKdVRPWW1za0VfSnZsR0NMM3gyMXdn?oc=5",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0VCcnhPWEZaSDFwYnIzUGNvRFRJckxoSi1JeU1vdnEtaHlXaUhFUW1xT2FOOHFJQmQtQ2dPWFVZOEp2cVZQMnlHdVVWdUZUem5YZG1nM3psWUdibUo4QTZISXdqbk1ISXRCZW5jNFFwUWttSHJ5bnNKc1RBY3YzTmJ2TkZ4czR2V2Y1dTk0ZEloNGozT1VYUThmMTFOUW5yMHRrQ0JXTFVNdk1VaTIyVFZYUjVqV1E?oc=5",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdVpkY3owRVFKZi1XcGZjb1JrQmJCUDJQdWY0Nloxa1M2Y3A4dHF0UU1qd09mSDJXQ1pZeW9kaWcxMzhGdE81UUYwMEZPRTBnWmNmU3pFaUFmVXJxNERvV1E3aGxrekw4WHFmWlRmV1gxOUZoeHFRSy1MT0JUV09iSDdrM1JTakRaRW9GWm9ta2llT3lRWkhOUXNRSUNWRU1lV1Y3b3hVdlptdnNpdS1HbG1VM0E?oc=5",
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0w5Ulp0S2N5SEhvUW9CT19mQVYxcHdscEhDaTg3TnFLaV9EWXdTaC1NbHh1eVJvUEpsazNfeHZOVDI5dU5ucXd2V2MzeFFhQXVkRHEyMnJSSjNGcXpVeGZVUXAwZFVub3pVU09KOV8yX3UtRWZiTW1lYTAzbTFINnhjX0F6dmp5M3RRVmhpX1NDdkdlel9fUVhBZUpCZU5HOGlYeDh2d3JoVjM5bXg3VnRhalpZSDNZY2R3TWRlNkRTSlItR091NWhSRVNCZUVDSGZyeVpoQ2oxWTNmU240ZDFEZ9IB6AFBVV95cUxOdmk4ODZfbF8xNVhZbklCZENGbGQ5MGdHck54LUxuSFdlbUhqQUFfTGxEd1VmS1FER3RvLXIwR00xbkRqZ2xMS0xuNHRkZFEyY2ZoME9tN2VLLUlmbm5xUkpBQjF3OW9EdkN0azNiTDR2XzRHYWJKdm9UZ2NsU0g2NVZkZjM0czdlc1Itc2ZTb2hGMjhEc0c4UkUwOVc2RVltbDRhZnd5OW1SMHFkNTRXdGJibDJNZXJlcHNyOGFTaVdEb3BlZFRwb1JEaDNwMTNrejlCVFozeVVQNW1ON2toZTYwbFFpNTR0?oc=5",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObEl0UFFPcW5oVE93bHRkZ2hlOUFnVXUyeUlJOHFlNVpfbEhlOUYyUEs4UzJzUmMtV3otVlVoZk5oRGY3U2RZSTFLWkE1b3NJOV9SWkxleWg5Z29DSGExWXAzeE1vTExwbUNhLV9sVkZ2ZEF0ZGlCVFR0SkNxS3prVE9Ma1U0eXNGX3NFalNYR2cyVTdrSTJfcjMyVVRTX3QxS3M4R1ZPS3NRS0dBOXZ3TE0zWFlwbzRKeTV2bll3cVhFTHNjRlVmbzlqajNkR2UyVFHSAdYBQVVfeXFMTWtuTmxNVEVNQ2F0TnZDNFlVQ0lzbDFoSVJJdU90azg5cTlOc2FMTC01enhIRHZRbElUbkI1NWZnVTF2bERERnk1M3djYWZHTGdSNUg2aFZWdmlyVDRNZU5fRWRUcTFKZ2NqV211YmlzMmRmNnM3a0xxNmZtOC1FY0ZPVGZIZnBRTzR4SGEya3JVSmxldVozY0poZTlzS1NWNEFoU0Q0R3ZFUlJTLXFuLWtuV0xrTmx0Q3RTQXRiZ011ZUwzY2xDSkhubnlUTmdfYXpqMVFUQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkpiT044dG9wUGRFaVJUZ192RUdXN0lEcFZZVHFPU2w3dVQwZTFRazNZSnRCWDFkbl9VUDZPck1FRlQ2OWxyNmF2UERZUVQ5UE4tbk1Lb1JPaHpEcExFR2pVbkxmR0szbE1hZFNRU3EtQ0tYcVFPSXFsVVNxSnZDSGtnSi02TlF0LXljYXVNUEJTcFAwa0MxSnJ2aDBoc1FBa1JUcHBkMEJESmZ4ekVRcA?oc=5",
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb25EbTJHb1dXbW5STEFJblZRbUJTUF8tQVBuVUFLZVlvYVVqeGdMSmo5X0hQUTZOSzBCbzJfMTN6RHk3NWdPOTZMSHo3Q1lQdmw1WG5hbHRDVTdnR2FtOW9iWWoxRy0zVV8yV2xYM3RmLVpoZEJXQWRtc0g5YmNkQ29BQzB1ZldzRDVmUndmVUl1X2pVcjZtOHBTTjhoRTlTWTNxWm5XQVp4QzBJTGZib3NXaFJ6TkNhbjRqOVcxSlJWS19qWUZSRnJQbHNHQk1TWW9RTm8tcw?oc=5",
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeWhHb2JVTmhSanFNdjU1TDF4YWhEU0FqazNaYkZjVDVyaHNReTVYLWhFQ2NLRGZiaDVBM0ljU3VSODhqa2cxcXBiRlJ3V3VmazZzU1RXNEw1dXU0OS1WcWc2T0dRTERNS0RfYklOY0REREJZMk5ZRmxldW5XVjRfUy00cnIxZWdHZWkxcWIyMl9HMUQ0NFhYcm1kczRuRUZaazAyaTNsRmZRaGVTLTV3THNOMVlQOU1zanEtcEdMbkxRU0VmTkdwYThPYjFpYThESkQ0QlNnWWR1UVhjTm1WQ9IB5AFBVV95cUxPeWFoRUtZTi1sZFY3eVpCakR0R0Myb2RqMEMxUWdKNGY4MlZyWVppQVFkc2FrWlZoWTlNdjhMcV90UUc4NDVJd2J6TDZvZWNHVUNKUU50UXNGS2VPR0IzNVEtQVRMWXRaRUxOaGg0cHUycnJsRjdtRFBYQ3k0SzVYNVlPUVlSZjY2Vm51dGtLYW04Wk5vZ3ZiTlFMTFNnXzdKejFvRTF5cER6a1JGUFltNFAtcldYSjJueHk4di1JTDVoSndjeERyalNqVEN4RVN1MjUzakZyVHVEYlFtTVF6YnlHNE4?oc=5",
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnRvV2pfZldkZmQxOE9vNGktWmtzTlNnakp6dGd3cG9udE83eFdBU2VHMjRIUU9yeUgzejJWdU11UElzamhlTlBFTldVV1VOZ2JjUGdmaWFDbjd1TUdNc2NzWDlaRlpiSmFqR0RBQVpsSHRoSG44ellpQUp5RHhWSTlueHdHQlVUV1FOZy1RS0JLS25rTkxseXQ0aXpXZWdxUWNJOXFoNWpiT2k2TURtNENQdXU0RTRXbzNPYW5WT0dybjBUUHBTRlNHd0Z5RWpaQkFnRGtNeDNkRTBFaHfSAeIBQVVfeXFMTWNhMWpKRlNaT3VlVHkxVko3Vmx0Zm16dEcwbUdIa2tuSzRGd1pvYzJFY3czdzZIYmVCZkRXYWpMU3lLOEJ3OUl6NXZHYkh4aXlrUkduYXVrUWxnWlpHUzM5NU1lYUUtWHlHMHlFazQ1dzRmMDJHWW9wY3BoT1kwMW1STmR0VEpfUUFwWU5IZWpaVGh3amhfcFkzODJqeDJaS0ZLWlpmWWJ3dm9aRlJOZlV0aEEydWprVzZ2QkJTM1JwNzQ5UkFFVnFRajdkR2Zxa3l2ZnZTeDc0UUVhUTRxTmhqQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3VoY01sX0lIVHNYLUpSVTlpRnpqblp6UWEtUDlNME13b3pKazlKSGpDbW41WVRxa2NyZE1zelgtSUI0dUlTQWFUbWhpQTdlUmVxUnBSbmM2bENjWlVCdV9iaGk3MU5iXzd3a19KYmlBU2MtNWs5bS01cFhENmtQNHd2dXphYnlPcGJJamV3?oc=5",
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcmxGNjZuelJsZFl4NTM0MDFRZXlPR0x1ZV9OZEJTbWV3V3h0bVVFa3hLOS0tNjVoMzNnU2pKZnE0cDdWZFExT0VQQ0E2NzdmMjhVam8wN1l0R3BudzM3aE1QSlpZSWVEMzdzZmNlS1NsWXkyV3FTTk9BZG1QNmx1ZVJOeDVpTlQtdDNFMWFxcUw1X0lObDQ1NGNTT3E5TTluLVJtZlYyNWJzeE56R3ZrTVNMWF9iWVV0VFNVa3VtYkMzTUxrbUlBZUR4SFR6bDTSAdMBQVVfeXFMTmVVb0Y5M2VfaElYd2NXclZCQWp1VkltanJGNzUyMEM0MzNtTTZ3TDRVU1lnSXlBZ0ZoU3ozUXljUVJmYm9ING4zWng5dThvQlNIa3hBa0JCQW83WmpSSmNqcW1VdXdVTE5WRE1zeFM1dTl2SkJjZFBkUnZieHZPQ1huWlFNZi1FLVZBbzFQRm56VXVXcGpObC1WNHc4N2JjVHNSdVU1WEIwLUFKVTh5dlB0ZEdBZXFpOFJUTDZEQTQxeWdoaXIyVzJ1ZWlpWlFvXzdhUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMigwJBVV95cUxPY0hyVUpfajRpTEQwVDhSQ2VFLTJZOThwdGRRSm5rQVdtY3ktN3VLeXl2WWRKZFR2M3ZNZThtTnBkVk80blJEVXo0ZUdRbTBtMkV2b3AzdktfekhRdER0bHhONVpNbmY0SHhHNTVGTGx5eXFWdTYyQWhKWVI5bkhFZVc0YkRDREtGeFdFTmh5OTQ5YjN4TmozWnFPRWhTNTg2NF9TUHVkY3cwT0swSW1SMWZIZWpXeGdhd2RXamJ1SURoOXZ3OHloRTBLMUpxTXVMQ001czYyc2lUMHUzSUxCQ1JjTURXWXNaLWVDbWZQbTVkUGRxd25EbWdfczJvNWdkQ0Y40gGIAkFVX3lxTE44dERIOHlQRjhUOWt3RlA5U041YUtjdkZtQm9OZ1NfaTZYbkp3SGZTSnJKS1JfYkhyRW53QWpheXkyLWFnR3RaZXFoOU1aOTZUcEZTU1Z2Z1lId19VYThaS01wOTBwMWREQzRja3RYc2EyREQyeWhiZklnc2hWX0g1Wi1va1U3ZUt2NTRnUWppdFoyanYwTC03LUhnemdvUVZHQ1V4MDVha0x3M2dKM1VCV1M4NzRLYjFHNkYyQ3BSVmp3OGU2T3VXbmFLcVFsb3Y5MmU3eXF5LXQ4Rzkxa3ExdmpSZVIzRWtzNnBpTW5oRmZJc2V6UC1jNUQ4alNVS0tZZlZzM0xXcA?oc=5",
-  "https://news.google.com/rss/articles/CBMivwJBVV95cUxQVjBTMEtucUZjLVZCemdGRm91MU84WU9DMEhlenN3em1RMkp4U2NJakhFLTVYZ0tnR0NqNWpfZnEybWFVcEJZMWZkYmxZb1llWEVNQzBpM1VCX0lsSFRyVk9CWkFRSGthTWx5eGNteGFTVzZlM24zTlczTXVFTFpQNFA4cTNrZHU3YnItY1labTJWaE1BdkZnOXNIcndFdHo0WTFOcEdZZ0xOcFdValktcjBId2V2VlRLWTRtV2VNX0VMSGhmSmtHQkM1Q01jNFhUVlkyUFMyLUFJQ2xjSFUzcm96aHJucHBfRlczbFozNDFmci03RklWd1lwa2tJcGNuOUFySmVieG1rc3M0YTVQWXNqRzdHTnVVbWJLV3daNHZHNFRoSnJtREhFLTYxbWRRRDFKUl9Jb2wtWkxKSTV3?oc=5",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2p6MmN5YW5QWHdVTUFtOWFqRWFtZ01rSkVqdUxMZUNPYUdnOGlHeEpVN21UeExXamhzOXdickJDS3NMQnJuNktGTW5zSGg3UmJDQmZ5QlVUaXAwUllUWEQwa2hncHduTkl2b3AxRWFKUlFSZ0t1c0JSZzlJNjk2SlNnaGJBaWRCQXRJTnh5VGh3SXBjSnk3ZFRB?oc=5",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkJPZGRQUmU5M1VndWVQQ2h3ZFJTTWRoN1YxUVBDeGxON1Nha0JKc2hrLTM2al9ldlBENGxuUXBndkYxOUI2azluWnFjZFMyLUZGUUtvY21OeW9jTW95ZFdKaEJHQk1wOTdZUXRtcFlaUGJ3OG1sNlM0TzlUZHJuZWt4TXZmMi1PelFqcFp1WG5nQ1dHR19TUU56WWUzUGFacmlrZWtLam4tOUY3ZW00TVlIZjRlVTNOa25vRkhpVDdod9IBxgFBVV95cUxNWnB1VnVLeV82bFJKWTltaTRFYTJYNl9fS2JyQ1h5bS1GcHhZaFROMy1ibGpkLUF4ZDFkajEyZlVOcUFiNjlmdGpaWlhDWklEY0NaZEZMNXVkeElLMUxFc0ZQRTE3TVp3ZlBhQjAxb1htYWVXMEYxUGNBUjlfSF84SWM2LUJldnFUb0VWNVJpWEgyZDVNWkVCX0lCS0Z3LVR1X0FKNHpPQ1o5cnY5Y0JjZ0Y1NWdOd1dnbm9tLW5NVXdFNzB3MFE?oc=5",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWVOWEtLV3pnWmk1RXdQUGppRlBTYlY0cVRfN2ZBWE9CdWY4bUp6bThJR1dtbG1BSUhiaWZBbmF6RjM2UklCZTBuUXdTbHRUY1FackRIdnM0TTRvcGwyeTh3WW15RnVXZ2JuR2Nvc0FYWDZXdHZHcy1JLVBmM2kzMHRjTW5zbENSTmdvaEI2NFNlWWF5ZElENldhYlV1Zw?oc=5",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYmNndjNLcjNNZlpMQXpvYnFhVE92LUlQaHc0c1hpYl9Hd2tmcENrYmpWcVpDcmcwS2p5MjJ1UEsza2NDRGtmdEs3TDltbEN6ajc3Q3o1N0EyU3Q5dWZMakN1azk5Rzc3TEFneEFORVEwdHlsbDZPV09tbU1CWUp1c2pMSVVMVFhXMU1oQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmRfcWhMMk0tbkdUcXZYMXRrbDZRc1JxMC10MURwMkUwc01OTjd0dHBxNjc5Z3hWMFZXOFk2ZEp1OGt6TVJMQXV6dVgzUzJrLU1GTUF4SjFQbzdYZjJRcEVwdWtsTXNHU0JFYVotV3FXRnlDcVRtaHp4aks0NEhpYjZmYWpJeFBDczM1N25lb2Y5MXZkRU43Tkc4cw?oc=5",
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzR1eGJmZkNIc19vODVXVm1sSDZSNTVPR3hNamZsSWVwa0gxNXBHMzN1SW15THhZcDhwRFhQaDc1N2hhUWNXLVNoLXZvYmhoNWEyQnI0ZEpRM1JKUTVLV2lhb0c3VDZ5WEVhR3RMZ2hfMWZvQ3NNRE5wUWp4eXpCekhzMHFBbGdaY0ktSHpRY1VUSU5KYXhXUGYxY0hkbXR2cU1sWEVlWTBKaTdCX19HUmlwZ20wTm1VTzFuZnVCU0s2YUd6UFJDWWVkQ2czWkgz0gHXAUFVX3lxTE5RT2JQOGlNZmZ4Zm1XamVOWWFiU19pbkVFX1JzV1lNWG15cjFpb2lHYjBsWEJ0VU1XTnN0SzV1eGdiZy1QTlZiZzVlVWtSXzV5cC1pV2Y0cHRmUHF0OUYtZ2VXc215TXhLNGFOOWFrUmNmdlRxUU9DaU1yMEQyTkg0MzkzZ1BhR0ZoN0lzS0ZZUlc4V2ZjRktScVI3ZXlWTEI2WHVsVVdyYlhHZlpyNkxqd0txN1NqQy1kWC1oUVkzX2lrcWNZVTNSU0h0Mk13d2lhVHREZnJN?oc=5",
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFdhNFR4REtXNk1ZZ29SX0s3S1FuYkdCT0VZTWpzQ2xjdzFfQnkydHlaX3ZKNUplc2NHak1jUTFWUnlLYUNuM3p3Nl8yR25hLVZTQ00wSjgybmEyZTloWTl6UXdEeWYtVS1zV3o0WVZzcXk3dTJBclhOeWZaak0zQ1A1SEdTWVNtY3Vzc3FuWHIzWTZic0l6M3lGR3hsTnoySXM3QXBBaU1ISXgyTGt6OV92YURPQ0QzMTFEdktwZWd6RWtSZ2l2M283cVpLWTA?oc=5",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHc2WTgxWFk0b1lrTVVLTW0wM0hPdlMtVkZ4bUVOVGRDNks3ZnBNRVdoOVdqQW9RcmxlcHRtNXUybVNUV1NFNjEwdXRudlBVZURUdEx1MDFpeDlYcE9qTnYtbkpwLXU3OWdtbFBDejBENm5obUtaOWVpb0xyZ25jVWVON1RnTGZKazdmNWdKamwyZGVfRDZGSUp3?oc=5",
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnh1OWRUZnUzMjF3bXdScmJSS21SVU5YeUI0M1JaT3FlRWp1TGZfbzBZLWpVRkZBZ21rcHViaU1MZDVLUXNOUWlyZXo3b2tLc2MwLUxQQU9JMURNaVlDdmpKcnNRbDJieFBIYXZKRlIwd3RDSzlfSHAwbEdlY0plUjh6bFpLT1FLU2s5dDJydm9sTXI1bHVxX0toRUJWb0tPdlZabWRBajRKSVdLM3UzaVJONC1FVXNkUmZIcE80S1lDM3RweVlXUlY0R2Y?oc=5",
-  "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYXE3NzJxTHRtckoxNkt2Umk0M2xRTWsxVHRaQkY3ZFhZZkZaOGp6MDBIRnlZZHI4b2lzYllSeENkUEl3emNIMDBVUk1Sb2JZU3IyY0tmX2lRZ1E5LUg4Ry11TG1iOGY2OHA0OGRfVXNtbnpQalpRM0FMbUZkN3UtckxLdG8tMmo4OXVhY1kzSlBsUW5WYUNHSGJDenFrUElnaXZ3ZENHRW1OYTk1bUlYRVFFVjlUTWFVQ3JoSjQzMV9Wc0Y0TnJ1bG1UZmdPLUZkZ2tPeHQ5MFp5NjRVcktYTWpoS1lXMURiaWFzUlZBQnNOcU9UVXE4RGtTa1JhOTRVUmlSWXQyWEstQm5YU0pRLXNTZHVvUE9TM1RlazNYeUlYcVFjLUtNLUhHZnpCd9IBsAJBVV95cUxNd1pLdmMtbWRUbkNFWHVaU1BrSk5hNkoyTXRNb2hoZmpTbjBqck1ZM3M1c3cwS0k5ZDNNNEJ3clhoZW5ZMXVIakwxVHhFMlFScDFaaEVEUWVoU3hUZ1A4QjRKakdCTmxySUg3SmxpbkZKbHpSUXhsNUtoVTI1X21pa1NYTWt4WFNTZmxVV21DaHNsOEdsalhfTkw0OG83SE5ZcVF5eEZoU3N2ZmlKcjRkMThkMVlHakRmcVczaFdzWUV2Q1ZBajlhQ21aUmVXR2pJcnloYlQzVEE1MWhiZVA0SHhyRXVybjlhZ1ZsVk1VQmFRYVd5SnpXU3Z5MlVNNm56TktXaC1Fd2o0eFJqc0dIeDZtNmQ1MGpNTG5XUGdtcW9iOFczczBLTGt6Uy1uNEJo?oc=5",
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeGoyaWZ3bGNBSmUyRGxHRGRkZUF2eVJmbldLV1hFQU1Wa3JuckZUNjdSeW9icmM4NkJaTzB4Mm94UmpwN055WUwtM1g4dG11dDVhZ0dSaTZwckdkUnplYnM1aWRVZUh1R3RDX0ZHejJGSXJkeGJiQXRqdkk5ZzYtNHFSTWZCc0N4TFFJSXhaNzNrc0dpcGprcWd3U1lJNnBfSlk5OFB5QXpzaWpoZU1nNThyanJKU185SXppNldHQkROSzIwNjQ3b2NZSVRJdXRUeEhVaTF5cWxqOGlDWGfSAeABQVVfeXFMTVRjYXlUc2VOOUlBczNDVGZqT3VpZWVOeUtqN0NIS2F0N3BnS01PTzVzRU9QZDRlY1NIQzdINDVUc0QwZVFLdHlDZnJvQmdUY1dYcmZzbXJaTGRNSlNwZ3F5bmF2S2pDb2VpRTY1WU5LSmhDcWh3SFF1amd3TE41eDA0Q2g4Nkx3dGYxU21TVkJtR3RXSHRONlVnUGRnREVKaHJMVng2UWYtVVVUTjNvRFd6ajNtSXhhSkFvLUxibHhmWDFhS1d2ZTdXZWRPYkpMblFESlBTc2NkV2FSNTFqZDM?oc=5",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q1VUdm5iWE5MN0JUdFowVlhISlZHQU9kc0ZfV3hrMEI3X1hSV1RNMGRLa292MXZiWjhrU1hna1BzU1NCU0FJclhMd1dya0dsNXFaUHJlM0RiN1pkQi1JcVE1dk1SUnVkZHZlS2todmRadVRQQmFNSk12SGdoQVU?oc=5",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODEwNThjNm9MWm5tUzgtcEdpUUJLMTNfbnRJYUVWZUdjTi1YUks4UjNSVXBNMDFTZVB0b3FaODJ0VG9sVmF6Qm9MQ1RJVFBpOGVrUzZoVkxXVG82SDFPVlJxalpBZWgxQmF6VUtYTk9vdUNjZHliS0lmWDBFR2N3M0IwSHVadF9WSkR5UklVS1ZvSFhZWEZlaGxhZ2FxOG1Sa2Y4Rm1xV3RkNVJSY1dEbUtTMHhqYWV6bDRCRUI2eGR3QkJiQWRjUDFLWHRBUkdHbjFMVTZiYWtULXdWRG5R?oc=5",
-  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZXB3MEduR1JJMFdUbU1JT0xVd1VGUzlFUnJIZWdzN0ZHQjRDbDlMMG5EaWZmWFlyTklJT2RrT1U5TW96X3VuQ2ItUi1WLTNyRnZoZjNEaHRpMU1FNVBSM19QTnFVZFVqQmUxLUJSbDVzTHQ1N3RkZjhWVkM5Ql80NHZVMHZWdm9heC1EV1RBczZYZ2NVYzFPYi1PSWJkWFNKVjY3bzhpQWxxRmgyVFZsckdzR3VVZm9DNlh6RERxUE44eXNqb2tKa1dHSm52aTFxSXJSTU9EdW9FbDVoWGhBYUVkTEU2ZEXSAesBQVVfeXFMTS11YTlUZHRxYXVLLTZYaDBoZmwteXhUOVdDNWNaYWVueFVxWEItaWF2enJvMWR5bUMwbDNqWjdGbXBBOWh5U0t5N1diblhfclZUazJ6RUFsSUh0OUxDZXp4RHBiZHZKdlNNT29xTUdfS3BpNVA3OFNDeTduQmo3b3pEUDhLNjdZYTNRRlQ0UVZCN09kT081WUhab2lQZGFIcmlDSjcxbDNsYjgyREQtVXhQSmpUVTlManl4a0xMMmwzTkxkV0Vndk9jZDFFQkZ3Y0M4RGVZNnR1YXAzSnVwVUVFbjgxQTBJalltRQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSDN5Mk4yai1iVFVnckw0MlBaUUlfUTRQVk9idEZ1bDNDY3JKX0E0Y00ybVc2ajNoRVZxLTJYTVVESmIteXpneG5tZUttdHg4R2dYcG1uc0Y4OUNJY1VRSkpiVVc3Um13QTFQSWtIaGhYXy1nc25venBvTU00OFhGM0xTV01EYmQ3dkkwSEFRRVowX01kN3RtdGJqbG9NV0RoRTVwRnpVRllueFZ1QW9NTG01RGVFQXZ1Yng0aV9NRG8?oc=5",
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVZHc2ZIY3pDZFY0dl9Ya2kzNGVoMG4wanBHRERidDU0Sy1ndW9Bak1TRkcyOTh4ZUxTX2JILUhhYnVMTjlmbTRybER6alhBNVgxNFhSeTJvVG91QmUxaEs2UmJfdml3Y3d6VlFwZkVIcmxNcXZlUkZ6d3RaX0ptNjVqRWJpQVFuU2hsY3VrYS1WVkVnU25DSXRZZDYtZFFUVjBGMmJUam8xZThBVEJ2RnJEQ1VtSWRzbWtIUm9kQk9LS3N1cXfSAXhBVV95cUxNZXhoelNNV1IwV3JVcnp2OG9lX2lzUHJ0UUQ5Q0gwV3JyTWcyQkQwdWgtOWRtOUVpN0l3VVduZk44NmUxZW5DdjlsSVV6c2tPRE92T2pySl9sazE5emhCbUVEVDk0QXQzNlRreDFSNWVxbTNibWNxWlk?oc=5",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQVY4TjZ4NERMVlpBNHhYaXhDRGtwaVpsQzE1ZU5EUkU0VnFqYlFVVEZ1LVpDVGk2WTVTZDFuTG9YODh0NGF6MkpmeGFydXBoeDQzXzZNWXBsZDRCOG05cVJhVDFlNVAwX0xxNmpMVWtsTkJDYTRfS2xlWm4zMDc4eDlkRlE4Tm5uQUdvc09lV2pENzJWU2c5bHo3eFJnOHR5cjBMcDg4aUJXb2ViUUZsQm5rajFqekdkNVpIMTFwYW4wRG1iNDVSaW54R2NXdjdlcGc?oc=5",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZVV4NmlIajZvc1VmU004aUJyV3pobEQwR2VWWldoS3FXOU9Wc0duNHBRVzhIeDNRUFVfajdzd1l0OExsLWhMUHIyM3o4X2NpbTdRYV85emlYOEd2QXB5ODBwaDFXSFRaekJhT3I2cU8yb2hIVURMcllOem1ZS0ZTX0Z0M1N1TDZIcnplR3pWSmRabHctQ21YcFduYWN4UVZsY25oTVJ5Z0xxREZlT3RlNVMyRzE1RjlNMUtVSTVPSmZQVXUtaHlv0gF4QVVfeXFMTVZaUy1TYm5hcDZVa3BocUF3eGo0SjhGb1V1Nm0xUDRVbVJidGdjd3lOVlhiSEtjLXdUNlJhb3p3NVQyR2QtbGpzd3lmQ01LZ0tUQUNJQnRBdVRZbEQ4OHNwZFlha1NyYXpRWUkyeWM1NDlieGJVRUV0?oc=5",
-  "https://news.google.com/rss/articles/CBMiowJBVV95cUxNVEFwOTlvQVhURFQ1ZkhCdGRpWldzT19kd3RlSVAxR0dVWTRQTjBqT3ZRMG5uempTb1p4aWlDWXJwUll3bjh1Q29RVG1mRlFCMnIwdU1YbXFELTBXOEtXV1JwZTdTQnd6elJSWXN1TmhwZEJUVG5tLXBvOHpJT3d3SWFkLThiOUdYNHppU3NBV293NktDd1NONFNaa0ZqVTlNTVJTQi0zWWVIaTJXa0tiM2JkV0tGVmIwMjRqUUx3MURTcjVRTUlDTDRMMmRuRWV0SnEwajIyem1tOG1QeGNVcy0wU1ZWSGRBWmljOVE2LUZ6ajFIRnE3Wnd5eWNUS05hckNMX1ZBQlIxT3U4ZFo5RzByS1NVYU83OGw1UUpjb2lrQ1XSAagCQVVfeXFMTXl0N2x6VTlaMlRqeVdiRUQzTHhsVDgxZzVyUXV6VGZRaEdZR1hmQTRLejlRTG5FTWNzcGJ1RFdpQ3hxWjRySl9TeVZ2d1JUWHpFbVp0bFdzR3VvVjRBMHNGWGlrcV9qVk4wVVd0Wjczbm92ekd6TDdNOEFMWEs2aDlVZ2FHcFNlUHJ3NF9rYkJFOWhlcWVDMmltcmJmeVkxb2twVExLTlgzNWZ5VHBmelZUczl2UWNlb08zWlR3Y19kUFR2a2duV2JGUmFCOW5iNV9LY3ZMNnZGYlVWc2VDcllqLWRVRG5CcHBsQkhKS05nRWlUMUJYRzRwUVVBaEZDcTFSZUlZdVRwVDNNbk50ODJxeWFfMkFqUDJueU1IeU4xNjBrelhGTUo?oc=5",
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeUg0S0F4U0FyaTF2bnB0RC1HMFdVTXBUTk5fTkxaWDVjTzBMd0QtejNfeDNJb0JQTHE5TVgyamtPb3RNRk5OMTBvZU5NMF9aOTFYWllXZEJrdUJDZGN2SGU4cW02OUlsVGRZN0tpX2Y5SzZ2TTJfWk1KaWZOVG5rdjBrV1lwMGExa2k2bHpTU3k2Z3QwamRzdFR5WnNmVlJMRHVpeDM5TDBDVG1KZklhbTVNZGsyLUZyZUNnVmlkTHVsNmMtTk5LdEdRdw?oc=5",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWlSdTM1MlpSYnpoTF9SN3h6dlQyNGFWQzJmYUpoa0doLV8yU2ZoN3FVNUNvQTdhV1dxNHJoaVJReU8zRE5wcVNJVnlDOFh3dlRMSExnTVdIQVdidFZiS0VnQXVWejlLN1h0bWZ1M21tVC1CeWRvcHgtZzc3XzZQdXVPcDczaWZwclZOS3g2MA?oc=5",
-  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQVhHWVc5b2JyTVE0QWdyX2RBTFZKMzd0bzhNZDBTUnRIVzhTNDdVVF8tcFJUVkJGVW5DcGhfc0ZBcE1VQXVDbHA0LU9FbXZtX3k2SnhKQUZHWlpGeUl4SDhtT2xOOTc3Wm9MaThVel9IUmR5cXQ3UnBrZXFUZG5wVmdQa0FvTlp4TDFEM0FXZ2s0dUthc3gtVmJfSGQxVnJXaks2dWhHNURqY01ncERYZjB0WEY1NUkxWExBQWYxeEszZ2FMcy14VkwwaVpqTWg4VERDZFBfYmkwbEVRenpBTzVTR09BbVJGdC1CUFdn?oc=5",
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSUFjSng2MllHWEtlUklUOEd2NXlmdng2NGwxMFBQSHVaWkVhemFYNXd4WEZBMzgybVNoRHZuQjM1X0FBY1VzcnlINXNoSWQtZDJyVC13aVpzdEFHZnRKeE5ncHhFc3lXV0hPYWNNZzVzekFMWmVVTFFFbUdSak9ZVHNIbTVsSzNUeGktWnVwQjdZOWgxaWVYcDZGYWJCWkdZbkFXVWI1clF0akJOdTVpYXlTc0xZeFhSUlJuTXZwdnZDSnpBMENxWWNfeTVqa3RpQ2dsVUg3TDE3ZkNJQ2t1NUkta19VSDRhS0w3U1cyM0drdVc4bUZHeVUway3SAf8BQVVfeXFMTTFESFlFM2EtcWtCV0VGQk5OWF92VUVHbHRFcGthZzZudlRrNDZfVEEzbDVEVWhQRUtBQm00WmpCRDhKWXM0ZTBXYUhfeGJJTHZLU1BMRkFjT0xDRzZDZ0Z5SkQxTHVFTmhrWmFGamhwTm5MRWExYlYwam9QM2NBLXljMUhvdUE1bXc3VHpmUG85U3JtTUxJOVZDNzgySzlVM2ZrUHVlNDlNeGFKaHdMWWJiVktlWDExNmhqcGFuODdXUjg4RDVMeHhpanMzSkpYcEdIWHJXNS1mYkFZMXhLZGR4ekkwbDBxb1ZjZWRPaHhZZ3FHbkI2Z1l1MmQ4YmEw?oc=5",
   "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcTNjX2xDMEJzV25yVE5vRTRfOG1PSmpDdzZ1bldpUHljN1pSU0tadXZPTmZFUkVhMEN5QXI5dlpoUUxBckg0STkwU3Q3d3QtYjZ4OVA5bEEydGRSNUZaY195bWUtUkIyUGoyYnFDY1JGUVhNQk5kMjhEaDMtdzJCbjhSOFlzTDNqVjhLU0prLUphMXBmN0p5azkzcnA3TGF2UzdwZ29RcU9HUDVseXl2UHgzLThrTzVXaDJwVVg5M25ORlJUNlQ4QjZrSmI3aHc1N0FKU3NlOU5Nc3hLc2dpenJjOXV2eFFHdURLdjdvYTAwVkNfMzZkb1VoWjF2dC1Q?oc=5",
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc0JnMUtUSHc5bTdtOGVtMmdOSW1rS3dHcWJmRmRLbk5XRkNmWFA3NkZwNGFPVkVHb3NNZXFxcG5pSmltLTJycFNUenJxVmI1Ukd4ZWdaM05uQUd1a2tCeEo5MngwRWpRc1E5TVQ2MTlnajZ4bHdWZGpUWDVlRHhqMXhsXzYzMk9KX3R1VUtiNk1HRUdmY2xORXpkMXd1TmQ0d010VnZIaGJlZG1fWW55eUFRbmZtTXlmLVFUM2FYY2kyem9JeTVmTHJDVU91VUJDWXNFekMzR1Mzd3U0S05Z0gHiAUFVX3lxTE9SZHZvWlhfd0V2c1dLRmkxRTNjYnlQOE43V1pab0tjel90OFlKYmgzSU5mZ0Q5M1I4YlZ5Mk02VWc5aWl4S05PcXV5LTJzeE9RUnYyazRiUjFsaG1FVHRIdEV3NkhPTWIyVXJXM1BDbnJYS0FDVV9lUDUxN0E5NTlHTElueG9DdmV5S2pydGlCUi1QWnZHM09Oa2ozYmQzd01aZnpzWTFTS1ZOZFFRYTk1elF5MkQ3Mkg3YkJZVlM5ZVlkOVo0cXhpbTdfUDV3TmJQVWM5bDFvRURFbDlyaDFCbVE?oc=5",
@@ -11311,43 +11175,131 @@
   "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/30-153586859/il_dato_clamoroso_sulla_roma_la_squadra_che_ha_fatto_pi_punti_tra_coppa_uefa_e_europa_league_ma_non_le_ha_mai_vinte/",
   "https://www.tuttosport.com/news/calcio/serie-a/2026/12/30-153584703/como_secondo_posto_per_valore_della_rosa/",
   "https://www.tuttosport.com/news/calcio/serie-a/frosinone/2026/12/30-153586749/frosinone_ghedjemis_senza_paura_all_olimpico_per_vincere_cos_alvini_mi_ha_fatto_crescere/",
-  "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/30-153584700/in_difesa_c_anche_heggem/"
+  "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/30-153584700/in_difesa_c_anche_heggem/",
+  "https://www.tuttomercatoweb.com/serie-a/juventus-sporting-pensa-gatti-serve-cessione-possibile-intreccio-milan-2307216",
+  "https://www.tuttomercatoweb.com/serie-a/dumfries-ripensa-inter-a-milano-meravigliosi-volevo-necessariamente-andare-via-2307219",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1RBSm4yYnlhZkxIUjZGZm0wV0doOVdIWVBqVDRSVjlEc1loYjlyNTVnbzNvUlpocnB0SFdGbEtkY2tEaWVCQ0xOWk1la2RmNWNSMThJcURIUmU0OFhzYVdiTWdIdzBXRXE0cENEdDZkblZaZ2JoU24tSGEwaFNtUlplM2s?oc=5",
+  "https://www.tuttomercatoweb.com/serie-a/conference-league-4-possibili-avversari-atalanta-insidia-greca-evitare-2306989",
+  "https://www.tuttomercatoweb.com/serie-a/parma-gilardino-dato-scossa-sfide-gennaio-decisive-2307011",
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcUtacEx5ekoxOW15cDE1NVFxNkJWeWJoVmZ6OF95Yms4bTV1NUZyQl9DNERIN0ZRMUZaeFdDMS0yOE1ycTZDY0VLZlRUd0ZxYVpFMTZyaUExNWh5cC1PS3NVTTdaMnp0UXFpVmlNOWVVTXpzZTRneFNXaENiNVZqM1BFaUFCUmVUQXBBdTRvcWdJQWRvY19hb21LMHcwQXpvN0lWTlNpNTkxM1lHcm1fYjZyZUxMN3hTLTBJZkdTZ1ItWWZXTjM1Q2Yxa2ZhRVZKSkpkaXI1bHJEVWtkcFBUbU9n0gHPAUFVX3lxTE5tX2FJd2w2SDBSdDdUM3VhcjdoZk5saXRDb1RDSDRQYjNPQWhYSlVTaHBwb0ZHbnlCT0h4WDd4RDhTWnZlUmhhUENXd0VnMWljMTNjNUtDTWdScGpaaXJ6dUlGWEV1SnJaVHZndVZ2MlVVTmlfbndvbWJNQ1l6ajlYNklfZjF1cS1Fd0pRcXhlV3UzWVhXa3lYbU5sZkJjTDVBRzk4LVN2QmR2Z3QxZHRlOFNMWFhvbzFyX0FfM1lmMXdrcThUNjhfd0NRNUJRTQ?oc=5",
+  "https://www.tuttomercatoweb.com/calciomercato/como-assalto-emegha-italia-piace-comuzzo-2307203",
+  "https://www.tuttomercatoweb.com/serie-a/migliori-portieri-serie-a-domina-mandas-telefonata-cambia-2306961",
+  "https://www.tuttomercatoweb.com/editoriale/roma-sale-pressing-udogie-attenzione-all-ipotesi-dorgu-kone-real-madrid-milan-priorita-difensore-cen-2307135",
+  "https://www.tuttomercatoweb.com/serie-a/monza-colpani-cambiare-aria-gennaio-club-serie-tracce-2307181",
+  "https://www.tuttomercatoweb.com/serie-a/torino-kulenovic-partire-anno-croato-scivolato-gerarchie-2307180",
+  "https://www.tuttomercatoweb.com/serie-a/milan-camarda-partire-prestito-gennaio-possibile-ritorno-athekame-2307179",
+  "https://www.tuttomercatoweb.com/serie-a/roma-obiettivo-esterno-trequartista-mercato-nomi-2306947",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdnZLS054T3A0YXlwcGdnRGxhSFJNQlJDeTQ4TlZfUEpUVkhLM2RsNDM0QldqUTV3RDJjeXgxRWFPQUV3cGJiQ1FTQmN3Qk1IS1VtS3dvaWhhRGNYMThZeWdvVXRBN1diLUlielJfd3FBazhMT205THpwaE0tbDZ0ZzVGcUJ6cnBGMEUwN2t6UVdYWVRhNFppZEgxVzNKNVJrbktqUjUxOGU?oc=5",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2t0dVExWDkycUNUN3FCZktFdnlMTVdwTk9jWEQyTjY0aXhZM1Bocy0xbThzUU56dnJNR0hRNVV1WkxDN0ZBdWNyRVhOY1NFczlpWUk4VGVOaFhmYmFvdUlCN01haWo2cWRpOEt3aHExOWl4V2VVYzJZZGZ2aDRwOGJRSEtMeVJVUUdSQTNiTEtyRUUtU1ZuT3FxeURLLXloOXBDWXpFZmVUUlpFQjg3M1J3?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTENkUFh4UDF1bTE4anVfYnhRclEzQ0hyZkVWREVNWjNfc2xDb2lyaUNySVdMWHZtOUJyQkxib3VxdTgwOGNjUkpQM1ZibktBQm03ZFc3bDJ1TWJzelhkWjd1R2dSUEw1Y1A2d3M5SEduclFvSk80S1I1cld5MWN2NC1NSENCOTlxcEhaMWJUdHFpSkxKVF9yWnpsYkVYQ1BHTkJNeEV2amFLdkREb09xN3BzZjAyN2p2TXfSAb8BQVVfeXFMT1lWMm1JTWZLZUNuUTVVb1lqSW91WDFmUlB3Z0ZIN2xFS2MxOS1NRTVUcF9LaE5XT0ZHcE1NMmQ4SnFWWXpOZXNTQlA0eWRNcUFpUUdkbHduUUp5bzdLb0w2RHdRWEhUQS1uT1JuVXFEWmF5cUttRUx3QXdRN3VILVZoRHNwUEJKcVVtRzlkTjd6VFFrNkMtNzNGRlQzWWVYRExZRkdseVFIYk9Zdk1acHg0NlFWNHhKUDd0TS1rTjA?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1pRMmg1aW9DVWczNlVRSm1YZi1ydXU3N2dNby1MNF9hcVFzQmxZYm5EczJ5bXFWLW9FOGFjdkM0ZGNEX1JydUJmZVJyQ2lUZmh2LXFLWUhsU1BiTGFmMjNaV0FtRG5QWjlFZk4zU2VpbzJOVmRKUlhnQm16cjJFZTNWZXBhTjNzVnlZWWlYQUoyYVBFNjd3eEtXSGh6bjl5M3RzeWRtOGtNNF9EUU9Qd1RHb1A0czMxbVVXang0TXZDZ0owRGNj?oc=5",
+  "https://www.tuttomercatoweb.com/serie-a/difesa-milan-club-rossonero-chiesto-informazioni-palma-2307189",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeDZhN2lpRVlNSzRLVXl5RnFXVElYMzNnM2RqQnBCNmtmc1R5WldRZ1dEM0tkMGoyRWtiZ3lTZUVya0t0NU5CbW94SXlnRUZsb2dFX3k2WURsME1HX3FKeHVuZ042VWgxS29OQ2hyVHdDU3FGNlRfZXRZZGd0MFlZdl9OLXZneVpaRGlVLXY1OGdfWUxndERmMUxodDVtYXlaRERab2lLcmVrWkgyRGp4b2FTcw?oc=5",
+  "https://www.tuttomercatoweb.com/serie-a/yuri-alberto-occasione-zero-serie-a-sondaggi-atalanta-roma-napoli-como-2306212",
+  "https://www.tuttomercatoweb.com/serie-a/napoli-andre-siamo-inizia-scambio-documenti-corinthians-2306230",
+  "https://www.tuttomercatoweb.com/serie-a/napoli-lucca-saluta-ancora-stavolta-resta-serie-a-genoa-2306227",
+  "https://www.tuttomercatoweb.com/serie-a/parma-obiettivo-difesa-caleb-okoli-leicester-city-2306228",
+  "https://www.tuttomercatoweb.com/serie-a/napoli-torna-rao-verra-interrotto-prestito-pisa-2306226",
+  "https://www.tuttomercatoweb.com/serie-a/udinese-paolo-zanetti-missione-risalita-percorso-lungo-tracciato-solco-2306221",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHNPRGR1QlpCd1dYblZNM0w4Qm9iUTNWMGpCUy1LWUtEeV9EZWhTVS1fcWdNQm1Eb2dWZm9aejBvWW5mWnYwNGpnZEo3YWt0eHU2NVRIVmkzU1g1RGpyRjBSQy02Qld6QXVQTHI4VHpKOUc2Sm92bE9HbS1CSTVhalFPRVpRTnhEdkxHVXN6N3piajF5T3FyMWkzUXJ5ZXItVzVDMU5YZG8xekZFb1FaMVo1Sm8ya3VIUkFid3c4STc4NkFFRXJUTzlFSGZCUzjSAdQBQVVfeXFMT3lUcldWZGVCMHBKV3ctNXFmbVo0UU5BZFBQYjNaOUxLOWRDUXNMby0xRE1KX1ZMcEdQNFlYZ3NZS1ZhektfUk0zcXR6QVJsRWNBb3Jfd192NEpwMGZUTFFYMzFFZVB6M29XRVVCYzA0N2Z4aFdPZ1JHNktsdzdJWkJZbnVpeUVOT19EOGFBd292dS1vbjNpakU0R3B2NTRoUWxHdTBBLUg3NFBwZ3FwRFdOb0Z0YTJzRUFTR295M050bTkwUFBTSnpsb2RCYllxc29qSlc?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHFzYXAwNnpSaWxpU0J1dmZoVzNsLWVKRVQzUl9laVlya1NQeFFjSnNibEJFcVBkSWlpYUYyYWpsTFZFb3Z6cHdpZW5LZ2hLMFhLQWZZLTJmZUx0SWFZU3BhSy0wdW5VcklmWmo0OVhHLW9NYkpubUhIOE5HdGJqOU5lRGNFRU8xaVF3?oc=5",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjNBcXE3UnprbzhCYzN1SXluSnBoRl82b1loT3NiMERUdzViYXB1Qk5zTGRBMjNCbXBLOEh1XzlMUDlvMzlzdVRQUHYxZGFWUDlmVHdfR0N1aXEyUmExZUlBbXFJUFk3MDk5RmkxODNOb0cwdzNVNm5IQkNVbVpoaDBTTUFCYmx2b0U1cGhENUxUSFk?oc=5",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/allegri-gioca-atalanta-comanda-ritiro-napoli-consola-andre-2304846",
+  "https://www.tuttomercatoweb.com/i-fatti-del-giorno/attaccanti-serie-pronti-partire-dovbyk-lucca-possono-incrociarsi-2304872",
+  "https://www.tuttomercatoweb.com/serie-a/rabiot-rinnovo-milan-cardinale-lo-faremo-certo-giusto-2304853",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNENKV0YzS21hVkdUQ0YyaFppYlBmSXVWOF9WV3hqUUVUeERjSnN0bkRLLXVRMExEYmltclNqNTNjbVYyMmVfRW5aVHVTdGdtdkNUNnRQU0hBNEUtR2RZSDl1dWE1WXRiTzFwTFNFdGZQV1pkWngtdjA1cDUxdl9odXJ6TDJEaDRzRm1mb09KNVFlODNuSGVDOVFrQmc2c2NWOU1YRXhfTThPVFYwQjlvRQ?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGtndkpSckU5anpvSFhUMEZpNTlzRHpRSk1uT2lzUlE2QlZqX0FZWHRUaUwtMlNSQVlHTmx5MWtQNXFVa3ZqaWZwUzJQRjZnUURRR25iX1FGT3pMOUlhVWsyV3A1cWxha2w2c25tS3I4WHI3d214a1dMUzJZcXNqcm1VZngtbGpITWdPcTlTelA1YmJvVUdTN2dVcGJJX3MybHU2b3dqMjB0OVZj?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjdyOUxfZE04bFhiNjFFZHRSMWhnRzhLOUNSRzh5OG1sN05wbk14WjAtMm04ZU1vdlIxbTFJaHUwRUQzLURVdlN3YzlWTjRUQzJMR3ZhTzBsb2lUaGhYbmQ3VjNWUzQ5OG9sVFAxZi1QZk53WmVPVlZtUUNQSENOckpXR3VocXlxYTNyRmhqcG1DR3FndlI0ZjUwZGg3NElDMFVSQWNjSlhkMXVZT0ZyRGhSM29XcWNHWjY1eG5wQTB5bnh4Z1hDbW1TNW13enBTV1dGUjNn0gHbAUFVX3lxTE5fUU5JLWh5bUNnVXdfSHlEZk9Rc25jSEkwcXBYdk5vRlQ2UnItTXhBR1Z6cGNsNTZJZlVuTUNBdmZoSDlqbEo2Z01pZDA1TV92LU90RlVycjI2anB2U2h3WEhwT21DZFpmNWw2cjI3NE5WNzdfNGlDZmJVYzg4VmhDWXlXWE9MbHptMC1PbS1QZmotczZrbmFMWmlxNU0ycFdFMHppUlpXSlRGc0QzWktDUE1EWHFFZmhTbXJSakJSdlZxNk9xV0UxLXdrZ2tJSUxxQjN2UG5ncXhrNA?oc=5",
+  "https://www.tuttomercatoweb.com/serie-a/conference-league-possibili-avversarie-atalanta-ottavi-finale-2304871",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMm5wM3FqUjNXVGNrd3NCN2M0aDRHSEJKRXF0dGFvNDBoWXBteHZKS2t5Sm5wbHRxWTNxNTMtUXMyR2dXZ2FxQVlkU05TMFdxZzFtWW9UTHZSWTJBOWRPREZqWUxGNy1KQ1pQa0d4bk1VUmo0MmJDSlA3ckI3X3Z4U01sOVNod0Ryb3JzU091LXBJLVZlbzBmaFNNOGVLWk5PSVdmNU9yZGk3M0d6a3lMMktucnNLak1tcVlibmxEeEs?oc=5",
+  "https://www.tuttomercatoweb.com/serie-a/giovanni-galli-gattuso-miracolo-gestione-motivarlo-2304732",
+  "https://www.tuttomercatoweb.com/serie-a/milan-spaccatura-totale-endrick-real-decisione-chiara-palla-cardinale-mourinho-2304875",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1FfVTFLdEtPYnRPRzN4RHJ0U0VwNHhzSXY3WDExTjhBZ1hPSmJsYWZ5cFkxaHBwdVdfREFzSmxuOW5lb0JORGppWFJCUk5qZWRUMzdINTVLVlVUbnpFVXZYbkRWb1NUVFh2eXpZb0s2eUcxRlAtemJMUTJENUFYTE5qOUxQSkRyLTRIaVVtNW5hbmhaMHFxZnZSWmw5UU55Mlc3WUdfRHFpdGh3U0U3VHhoa1RDYWY3bzFqZWNDcm45SkUxS0VrYXRGTm9YYmI1RnlPMGk3VdIB3AFBVV95cUxQV1paM24tSmxLMU1WN1pGUmNJeW9WeUY5YjlIbDgxRTIzYVgyWjR4dkZaVnhhZGNkLXEwR0RQdnpyWGtyQk5aYnVVQXNQUW0yRGxTVEZyZ0FHblRtT2xta25KT3Y1NUR6MDBfR0dPa25tSEMtNEhQZUI4eU1vWVdna29fb0FUbTZjOXBvdkUxMzE3eDU3YXpSbzBlVmo2T1FBOGVtZmZyVHY4ZVdubTNuZVZVRldpdVI4cTAxZUJ1TmdZamtxVzVMUklvYzF4WnAtR0ctSms2dUt6M0x5?oc=5",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/endrick-esce-allo-scoperto-voglio-andare-via-dal-real_4d52ba7f-5253-4ee6-91b3-abef9c45b903.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-sarri-ottima-interpretazione-del-match-inglesi-favorite_1bfda290-f14a-4726-8d16-5fa3dbbd38f1.html",
+  "https://www.tuttomercatoweb.com/serie-a/ghoulam-controcorrente-la-reazione-mctominay-rosa-mollato-allegri-2304753",
+  "https://www.tuttomercatoweb.com/serie-a/vero-scamacca-minotti-il-gol-suoi-attacco-registrato-sarri-2304860",
+  "https://www.tuttosport.com/news/calcio/conference-league/2026/12/17-153369456/sarri_atalanta_piedi_per_terra_scamacca_in_difficolt_6_gol_e_ha_giocato_poco/",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDdla0VaNTM2UzFsQjJscW5Lb1g5VWt3MjhSTGtvVzdyejk0bWp5T2IzQnhtNy1NcGZWUW0wLW5yZk8xTWVQODEyVDBrZ0ROOXZad0lLeDF3cDc4Z2xXY0tWTGtEcEI0c2JFVmFLdmlpQi0yak9meUxYaUFNX3pNTkN1MG5iRGRmWVZQaldBWTVCcGNmZ2NzR2lmeXloZGNX?oc=5",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-unatalanta-da-poker-si-qualifica-agli-ottavi-di-finale_7e527700-5e44-40a6-85db-b52972cc3b31.html",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWlrSFFENldmQ01uTmVfcnlBR0xEN3NNbnZWdXFzdUNSMzdEelppbmQzU1FQRHgzaFBJRW5SV2FBdHM5SEtFWnVlMzVselh3ZzN3V1RLUlVlczVoeVlsZ0JHTmJfd3h5cVU4ZDR3elV6T1phYzgzdnk4Qjc0VEFRSFMyclprQTlo?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUVFaHk4MG5GNjRFNkxUbWFDNTFPc3F4QmpHckdtTHN2aXJ1T1lnanpudFRXSGJveVpJOE9MZ08tTk9TWVh1enQyNWtoRnBtMXhTYVE5UlRmOTV2M0lTYWVMb2xuZHlLSlBkSzN1WF83MUdsM3dUQVM5UVJtcGFOcWZmdW9rU0JENXBwbVdfQS1rRGIxVDNET1A1bmJFUkZMUWNmXzUxNA?oc=5",
+  "https://www.corrieredellosport.it/news/calcio/conference-league/2026/12/17-153365656/atalanta_agli_ottavi_di_conference_league_monaco_primo_ajax_agli_spareggi_tutti_i_verdetti/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/bologna/2026/12/30-153585884/vitik_saluta_il_bologna_e_va_in_prestito_in_germania_affare_in_dirittura_d_arrivo/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/30-153585885/non_andremo_a_firenze_ma_saremo_tutti_a_termini_la_scelta_dei_tifosi_della_lazio_anche_per_la_sfida_contro_l_inter/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/12/30-153585380/ghedjemis_punta_la_roma_grande_rispetto_ma_proveremo_a_vincere_su_alvini_/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/cagliari/2026/12/30-153584305/stagione_disastrosa_divorzio_inevitabile_il_cagliari_e_mina_si_lasciano_dopo_tre_stagioni/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/30-153584303/le_idee_di_palladino_per_l_attacco_del_bologna_spunta_la_soluzione_a_triangolo/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/real-madrid/2026/12/30-153584308/real-bellingham_rinnovo_stellare_fino_al_2032_e_clausola_rescissoria_monstre/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/30-153584288/douvikas_a_como_mi_sento_a_casa_che_connessione_con_nico_paz_e_poi_elogia_fabregas/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/30-153584007/fagioli_e_la_chance_lazio_la_fiorentina_conta_di_ritrovare_la_guida_del_suo_centrocampo/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/milan/2026/12/30-153582617/il_milan_su_diallo_lo_united_chiede_45_milioni_e_con_amorim_/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/30-153582521/federico_coletta_esclusivo_dalla_roma_a_lisbona_al_benfica_per_crescere_e_con_bellingham_come_modello/",
+  "https://www.corrieredellosport.it/news/calcio/serie-c/2026/12/30-153582153/colantuono_torna_ad_allenare_dopo_due_anni_ingaggiato_dalla_sambenedettese/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2026/12/30-153581971/il_rinnovo_di_calhanoglu_le_riflessioni_su_akanji_e_il_bonus_bastoni_linter_deve_sistemare_qualche_contratto/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga-portugal/2026/12/30-153582154/portogallo_solo_il_benfica_tiene_il_passo_di_farioli_fonseca_stecca_nel_derby/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/30-153581870/dramma_santos_neymar_supporta_i_soccorsi_in_elicottero_disperso_diogenes_da_silva_dopo_un_incidente_in_barca_morti_la_mad/",
+  "https://www.corrieredellosport.it/news/calcio/2026/12/30-153581681/marko_rog_lintervista_esclusiva_dico_basta_al_calcio_dopo_tre_crociati_sono_grato_ma_ho_anche_un_rimpianto/",
+  "https://www.corrieredellosport.it/news/calcio/2026/12/30-153581192/rotture_di_contratto_la_fifa_cambia_stop_condotte_abusive_e_trasferimenti_ponte_tutte_le_novit/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/30-153581089/con_lucca_al_genoa_il_napoli_va_allassalto_di_varela_e_sebastiano_esposito/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/30-153580723/per_il_napoli_il_giorno_di_andr_subito_le_visite_mediche_a_roma_e_poi_lannuncio_ufficiale/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2026/12/30-153580997/le_normand_il_cambio_di_modulo_per_linter_cosa_c_nella_testa_di_chivu/",
+  "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/30-153585782/la_red_bull_valuta_lacquisto_del_toro_i_tifosi_si_accendono/",
+  "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/30-153585382/torino_scoppia_il_caso_comert_non_gioco_e_non_so_perch/",
+  "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/30-153584993/tragedia_nel_calcio_partita_interrotta_dalla_violenza_sparatoria_sugli_spalti_e_un_morto/",
+  "https://www.tuttosport.com/news/calcio/calcio-estero/bundesliga/2026/12/30-153584701/il_nuovo_tresoldi_chi_marino_l_attaccante_2004_conteso_da_germania_e_italia/",
+  "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/30-153584318/il_celta_su_lukaku_dovbyk_s_al_valencia/",
+  "https://www.tuttosport.com/news/calcio/serie-a/como/2026/12/30-153583173/douvikas_connessione_como_l_importanza_di_fabregas_e_il_legame_con_nico_paz_contro_la_juve_/",
+  "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/30-153583727/roma_mercato_sotto_traccia_le_due_richieste_di_gasperini_vecchio_pallino_e_nomi_nuovi/",
+  "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/30-153583080/calciomercato_serie_a_il_valzer_degli_attaccanti_tutte_le_trattative/",
+  "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/30-153581402/da_pio_esposito_a_thuram_lex_ausilio_preoccupa_linter_i_milioni_che_possono_cambiare_tutto/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153581401/koopmeiners_dalle_valigie_pronte_alla_juve_sulle_spalle_la_profezia_di_spalletti_e_quel_98_9_/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153581387/thuram_finalmente_ci_siamo_la_data_cerchiata_in_rosso_dalla_juve_e_tutta_la_verit_sul_caso_pogba/",
+  "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/30-153581680/ganiou_palma_tiago_gabriel_il_milan_gioca_dattesa/",
+  "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/30-153581404/fattore_champions_inter_le_normand_solo_a_fine_gennaio/",
+  "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/30-153581676/ramos_pi_gol_o_panchina_al_milan_in_ogni_caso_sar_svolta_/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153581379/juve_il_terzino_solo_a_certe_condizioni_lo_spiraglio_bernasconi_e_la_strategia_per_arrivare_a_raum/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153581194/trezeguet_la_juve_non_pu_accontentarsi_il_caso_yildiz-psg_i_120_milioni_e_quel_mi_auguro_che/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153581090/douglas_luiz_dalle_favelas_al_sogno_juve_lo_scopritore_per_lui_sembrava_fosse_finito_tutto/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153580905/yildiz-psg_non_basta_convincere_la_juve_il_retroscena_sulla_famiglia_e_le_richieste_del_10/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153580722/kenan_il_giochino_di_capodanno/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153579420/calciomercato_juve_lordine_vendere_i_quattro_bianconeri_in_bilico_e_il_piano_per_fare_cassa/",
+  "https://www.tuttomercatoweb.com/serie-c/foggia-termina-esperienza-claudio-conte-heraclea-centrocampista-torna-base-2308481",
+  "https://www.tuttomercatoweb.com/serie-a/juventus-manchester-city-insiste-vuole-cessione-definitiva-ait-nouri-gennaio-2308493",
+  "https://www.tuttomercatoweb.com/serie-a/genoa-prime-parole-lucca-felice-indossare-maglia-club-antico-italia-2308472",
+  "https://www.tuttomercatoweb.com/serie-c/tordiglione-lascia-forli-torna-serie-d-giocatore-ghiviborgo-2308479",
+  "https://www.tuttomercatoweb.com/serie-a/marotta-conti-donnarumma-costare-svilar-carnesecchi-2308307",
+  "https://www.tuttomercatoweb.com/serie-a/alisson-santos-carica-napoli-siamo-convinti-poter-andare-champions-2308430",
+  "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-rigore-shock-bruno-fernandes-lento-prevedibile-butta-via-gol-2308486",
+  "https://www.tuttomercatoweb.com/serie-a/panchina-cercasi-tanti-allenatori-top-chiamata-aggiunge-runjaic-2274144",
+  "https://www.tuttomercatoweb.com/serie-c/serie-2026-2027-punto-panchine-guidi-esonerato-folgore-torna-belmonte-2304616",
+  "https://www.tuttomercatoweb.com/serie-a/riccardo-cassano-rinnovo-como-ho-sogno-bambino-2308426",
+  "https://www.tuttomercatoweb.com/serie-c/cavese-costanzo-passa-nocerina-prestito-2027-2308461",
+  "https://www.tuttomercatoweb.com/serie-a/lucci-trasferimento-calafiori-mandavamo-report-arsenal-ottobre-juve-2308460",
+  "https://www.tuttomercatoweb.com/calcio-estero/coventry-bassifondi-premier-lampard-schietto-siamo-posizione-dignitosa-2308480",
+  "https://www.tuttomercatoweb.com/serie-a/occhi-serie-bartesaghi-roma-unisce-corsa-difensore-milan-2308471",
+  "https://www.tuttomercatoweb.com/serie-b/avellino-ds-aiello-ritorno-fontanarosa-scambio-documenti-2308455",
+  "https://www.tuttomercatoweb.com/serie-a/napoli-de-bruyne-scappa-caos-addio-metabolizzato-numeri-dicono-2308458",
+  "https://www.tuttomercatoweb.com/serie-a/bologna-ricerca-centrocampista-continua-spuntano-nomi-payero-mukau-2308416",
+  "https://www.tuttomercatoweb.com/calcio-estero/ruggeri-alonso-stupisce-attacco-aston-villa-liverpool-ipswich-chelsea-formazioni-ufficiali-2308474",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-fiorentina-lazio-in-campo-il-2-gennaio-alle-15-diretta_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html",
+  "https://www.tuttomercatoweb.com/serie-b/pisa-mbambi-saluta-centrocampista-trasferisce-sint-truiden-definitivo-2308462",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-inter-sassuolo-in-campo-il-3-gennaio-alle-12.30-diretta_8e2178fb-7ad4-466b-9584-9ff4fb438458.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/genoa-ufficiale-lucca-spero-di-trascinare-i-tifosi_ec6690d2-d964-4dfd-91fa-d24d269bc7c2.html",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/30-153593891/roma_come_i_tifosi_del_valencia_stanno_commentando_l_affare_dovbyk_che_botta_e_risposta_con_i_romanisti/",
+  "https://www.corrieredellosport.it/news/calcio/calcio-mercato/genoa/2026/12/30-153595925/lucca_al_genoa_il_comunicato_ufficiale_e_i_dettagli_dell_accordo_con_il_napoli/",
+  "https://www.corrieredellosport.it/news/calcio/serie-b/pisa/2026/12/30-153595639/il_pisa_trova_l_accordo_con_stankovic_sar_il_nuovo_allenatore/",
+  "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/30-153593992/roma_ufficiale_il_rinnovo_di_hermoso_i_dettagli_del_nuovo_contratto/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/roma-hermoso-rinnova-fino-al-2028_e136703c-c222-426c-952f-0566ce7b938d.html",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/30-153593335/ufficiale_il_rinnovo_del_contratto_di_hermoso_che_potrebbe_durare_fino_al_2029_tutto_sulla_scelta_della_roma/",
+  "https://www.corrieredellosport.it/news/calcio/2026/12/30-153592657/incredibile_totti_in_vacanza_in_honduras_trova_una_sua_foto_e/",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/ansadiogenes-morto-in-mare-per-calcio-del-brasile-un-altra-fine-danno_227de6e1-f6b9-473b-acd0-af89626626de.html",
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-roma-frosinone-in-campo-il-2-gennaio-alle-18-diretta_f9a54f7c-f968-43b7-8d95-95ab92638d52.html",
+  "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/30-153591123/caos_in_somalia_invasione_armata_in_campo_durante_una_partita_morto_un_calciatore/",
+  "https://www.corrieredellosport.it/news/calcio/serie-a/sassuolo/2026/12/30-153590643/berardi_squalificato_volpato_titolare_il_sassuolo_di_d_aversa_prepara_la_sfida_con_l_inter/",
+  "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153590357/ve_lo_ricordate_stese_la_juve_allo_stadium_in_champions_ora_l_ennesimo_prestito/"
  ],
  "seenTitles": [
-  "zhegrovakoopejuvehaiunapanchinadorooltreunterzodeigolarrivanodaisubentrati",
-  "videocagliarivenezia00highlights",
-  "glihighlightsdicomobologna21",
-  "fromchievoto2007juvetherecordbreakingnewlypromotedteamsafter15matchdays",
-  "laprimaverariprendeilsassuoloè11",
-  "milanfuturoscanzorosciateseried20262027matchpreview",
-  "sgambettomilanlerossonerebattonoleviola20",
-  "dalloscontrodilondraallescintillesucalciatoriemercatocosèsuccessotraibraeallegri",
-  "grimshawkanutteilmilanva20allafiorentina",
-  "pronosticonapolimilanquoteia15giornataseriea",
-  "napoliacmilanserieaenilive20262027opponentreview",
-  "golpossessogiocoverticalecomècambiatoilmilandaallegrieamorim",
-  "amorimridisegnailmilandagilaatomoriehutchinsonleultimeversoilnapoli",
-  "quotenapolimilanseriea",
-  "paradossodewinterinsostituibilefinoraperamorimmaseagennaioarrivainaciocambiatutto",
-  "milandubbiogilainvistadelnapolioggitestdecisivo",
-  "classificaseriea",
-  "pilacaricaconpioelautarodal1lintervolailconfrontoconlathula",
-  "interpugnoduroperbisseckfuoridaiconvocatiperiltorinodopolincidenteinautoeorachivu",
-  "interbisseckesclusodaiconvocatidopoincidentestradale",
-  "romainterleinfoperchisaràaltrefontane",
-  "calciomercatointerundesaillyperchivucèloccasionehojbjerg",
-  "dybalaeiricordijuvequelgolallinterilpiùbellopallonedorosesolonel2017",
-  "interobiettivosupercoppapercalhanogluezielinski",
-  "interthuramcelafaconvocatoperlapartitacontroiltorino",
-  "interlaprobabileformazionecontroiltorinodueballotaggiperchivu",
-  "serieafemminilelintertravolgelaroma40lavettaèaduepunti",
-  "interyannbisseckesclusodaiconvocaticontroiltorinodopounincidentestradalenellanotte",
-  "leparolediscalaeteixeirafalcettadopojuventusroma01",
-  "spallettinienteconferenzastampaperjuvemonzaperchénonparlaelenovitàdallallenamento",
-  "probabiliformazionijuvemonzaspallettielunicodubbio",
-  "thuraminfluenzailmercatojuveachepuntosonoirecuperidelfranceseyildizcabalelocatelli",
-  "dovevaessereilnuovokanealchelseasièsmarritoorapuòrilanciarsijuveeccochièdelap",
-  "dalgenoaalpugnodikolomuanicosìlajuvehafattoclicimotividellasvolta",
   "probabiliformazionijuvemonzacertezzainattaccodubbiosullatrequartienovitàacentrocampo",
   "juvemonzadecideràilbomberbandierinaspallettisfruttaicornerjuriclisoffre",
   "gattièdiventatopapàperlasecondavoltaènatavittoriagliauguridellajuvecongratulazioni",
@@ -16313,6 +16265,40 @@
   "fiorentinaleultimeversolalaziogonçalvesancoraapartedubbiindifesapervanoli",
   "laziolaprobabileformazionecontrolafiorentinagattusoconfermaititolarissimi",
   "mastantuonocontesoacomoshowdimanciniconlamicopazalnapoliconla10dimaradonasullespalle",
-  "napolieccoandréilsuoarrivoavillastuartpervisitemediche"
+  "napolieccoandréilsuoarrivoavillastuartpervisitemediche",
+  "romacomeitifosidelvalenciastannocommentandolaffaredovbykchebottaerispostaconiromanisti",
+  "luccaalgenoailcomunicatoufficialeeidettaglidellaccordoconilnapoli",
+  "ilpisatrovalaccordoconstankovicsaragraveilnuovoallenatore",
+  "ufficialeilrinnovodelcontrattodihermosochepotrebbedurarefinoal2029tuttosullasceltadellaroma",
+  "incredibiletottiinvacanzainhondurastrovaunasuafotoehellip",
+  "caosinsomaliainvasionearmataincampoduranteunapartitamortouncalciatore",
+  "berardisqualificatovolpatotitolareilsassuolodidaversapreparalasfidaconlinter",
+  "romaufficialeilrinnovodihermosoidettaglidelnuovocontratto",
+  "veloricordatesteselajuveallostadiuminchampionsoralennesimoprestito",
+  "foggiaterminalesperienzadiclaudioconteallheracleailcentrocampistatornaallabase",
+  "juventusilmanchestercityinsistevuoleunacessionedefinitivadiaitnouriagennaio",
+  "genoaleprimeparolediluccafelicediindossarelamagliadelclubpiùanticoinitalia",
+  "tordiglionelasciailforlìetornainseriedèunnuovogiocatoredelghiviborgo",
+  "marottafaicontiperdonnarummapotrebbecostaremenodisvilarocarnesecchi",
+  "alissonsantoscaricailnapolisiamoconvintidipoterandareavantiinchampions",
+  "manchesterunitedrigoreshockdibrunofernandesdeboleeprevedibilebuttaviaungol",
+  "panchinacercasitantiallenatoriinattesadichiamatacolantuonositogliedallalista",
+  "seriec20262027ilpuntosullepanchinelasambsiaffidadinuovoacolantuono",
+  "riccardocassanodopoilrinnovocolcomohoquestosognofindaquandoerobambino",
+  "cavesedicostanzopassaallanocerinainprestitofinoal2027",
+  "luccieiltrasferimentodicalafiorimandavamoreportallarsenaldaottobrecerapurelajuve",
+  "coventryneibassifondidipremierlampardschiettosiamoinunaposizionedignitosa",
+  "gliocchidellaserieasubartesaghipurelaromasiunisceallacorsaperildifensoredelmilan",
+  "avellinoildsaielloperilritornodifontanarosasiamoalloscambiodeidocumenti",
+  "napolidebruynescappadalcaosaddiometabolizzatomainumeridiconoaltro",
+  "bolognalaricercadelcentrocampistacontinuaspuntanoancheinomidipayeroemukau",
+  "fuoriruggerialonsostupisceastonvillaliverpooleipswichchelsealeformazioniufficiali",
+  "pisambambisalutailcentrocampistasitrasferiscealsinttruidenatitolodefinitivo",
+  "genoaufficialeluccasperoditrascinareitifosi",
+  "serieafiorentinalazioincampoil2gennaioalle15diretta",
+  "romahermosorinnovafinoal2028",
+  "ansadiogenesmortoinmarepercalciodelbrasileunaltrafinedannotragica",
+  "seriearomafrosinoneincampoil2gennaioalle18diretta",
+  "serieaintersassuoloincampoil3gennaioalle1230diretta"
  ]
 }
